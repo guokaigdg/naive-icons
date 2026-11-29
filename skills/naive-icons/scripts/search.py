@@ -27,7 +27,7 @@ CATEGORIES = {
     'devices': '设备硬件', 'places': '建筑场所', 'tools': '工具', 'office': '办公',
     'health': '健康医疗', 'sports': '运动', 'transport': '交通工具', 'emoji': '表情', 'ai': 'AI 智能', 'dev': '开发部署'
 }
-# ── 936 枚图标：id -> (中文名, 分类) ──────────────────────────────────
+# ── 945 枚图标：id -> (中文名, 分类) ──────────────────────────────────
 ICONS = {
     'airplane': ('飞机', 'transport'), 'alert-circle': ('提示', 'interface'),
     'alert-triangle': ('警告', 'interface'), 'anchor': ('锚', 'navigation'),
@@ -802,6 +802,15 @@ ICONS = {
     'prompt': ('提示词', 'ai'),
     'queue': ('队列', 'dev'),
     'voice-prompt': ('语音提示', 'ai'),
+    'image-generation': ('图片生成', 'ai'),
+    'ai-chip': ('AI 芯片', 'ai'),
+    'http-request': ('网络请求', 'dev'),
+    'deploy': ('部署', 'dev'),
+    'percentage': ('百分比', 'finance'),
+    'slides': ('幻灯片', 'office'),
+    'memo': ('备忘录', 'office'),
+    'group-chat': ('群聊', 'communication'),
+    'text-message': ('短信', 'communication'),
 }
 # ── 同义词 / 意图映射：关键词 -> 候选图标 ──────────────────────────────
 # 按 UI 意图组织，而不是按字母表。左边可写中文、英文或常见缩写，
@@ -2104,6 +2113,40 @@ SYNONYMS = {
     'dizzy': ['dizzy'], 'sick': ['sick'],
     'coins': ['coins'], 'bitcoin': ['bitcoin'], 'coupon': ['coupon'],
     'stock ticker': ['stock-ticker'], 'ticker': ['stock-ticker'],
+    'image-generation': ['image-generation'],
+    '图片生成': ['image-generation'],
+    '生成图片': ['image-generation'],
+    '文生图': ['image-generation'],
+    'image generation': ['image-generation'],
+    'ai-chip': ['ai-chip'],
+    'ai芯片': ['ai-chip'],
+    '算力': ['ai-chip'],
+    'npu': ['ai-chip'],
+    'chip': ['ai-chip'],
+    'http-request': ['http-request'],
+    '网络请求': ['http-request'],
+    '请求': ['http-request'],
+    'http': ['http-request'],
+    'request': ['http-request'],
+    'deploy': ['deploy'],
+    '部署': ['deploy'],
+    '发布': ['deploy'],
+    '上线': ['deploy'],
+    'percentage': ['percentage'],
+    '折扣': ['percentage'],
+    'slides': ['slides'],
+    '幻灯片': ['slides'],
+    'ppt': ['slides'],
+    'memo': ['memo'],
+    '备忘录': ['memo'],
+    'group-chat': ['group-chat'],
+    '群聊': ['group-chat'],
+    '聊天群': ['group-chat'],
+    'group chat': ['group-chat'],
+    'text-message': ['text-message'],
+    '短信': ['text-message'],
+    'sms': ['text-message'],
+    'text message': ['text-message'],
 }
 # ── 检索 ──────────────────────────────────────────────────────────────
 W_EXACT_ID = 100      # 查询里直接出现完整 id

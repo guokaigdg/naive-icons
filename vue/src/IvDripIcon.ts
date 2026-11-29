@@ -11,10 +11,11 @@ export const IvDripIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 8 L30 8 L30 26 L14 26 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M14 14 L30 14', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M18 26 L18 34 C18 38 24 38 24 34 L24 26', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M33 8 L33 40 M29 40 L37 40', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M8 6 H40 M24 6 V12', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M15 12 H33 V34 C33 37 30 39 27 39 H21 C18 39 15 37 15 34 Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M16.5 24 H31.5 V34 C31.5 36.5 29.5 38 27 38 H21 C18.5 38 16.5 36.5 16.5 34 Z', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 39 V43', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '41', r: '2.5', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

@@ -19,12 +19,12 @@ export const HikingIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="22" cy="9" r="4" fill="#2A9D8F"/>
-<path d="M21 14 L19 26 L14 36 M19 26 L25 34" strokeWidth={sw(3.5)} fill="none"/>
-<path d="M21 18 L28 22" strokeWidth={sw(3)} fill="none"/>
-<path d="M28 22 L32 38" stroke="#8B5E3C" strokeWidth={sw(3)} fill="none"/>
-<path d="M19 18 L14 24" strokeWidth={sw(3)} fill="none"/>
-<rect x="17" y="15" width="6" height="7" rx="1" fill="#E76F51" stroke="none"/>
+<path d="M11 11 L37 41 M37 11 L11 41" stroke="#2A2A2A" strokeWidth={sw(3)} fill="none"/>
+<path d="M11 11 L18 19 M37 11 L30 19" stroke="#E76F51" strokeWidth={sw(5)} fill="none"/>
+<circle cx="11" cy="11" r="3" fill="#8B5E3C"/>
+<circle cx="37" cy="11" r="3" fill="#8B5E3C"/>
+<ellipse cx="33.5" cy="37" rx="3" ry="1.5" fill="#2A9D8F" stroke="none"/>
+<ellipse cx="14.5" cy="37" rx="3" ry="1.5" fill="#2A9D8F" stroke="none"/>
 
     </svg>
   );

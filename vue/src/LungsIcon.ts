@@ -11,10 +11,10 @@ export const LungsIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 8 V20' }));
-      children.push(h('path', { d: 'M24 20 C20 18 14 22 12 30 C10 38 16 42 21 38 C24 35 24 30 24 26 Z', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M24 20 C28 18 34 22 36 30 C38 38 32 42 27 38 C24 35 24 30 24 26 Z', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M24 12 L20 15 M24 12 L28 15', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('rect', { x: '21', y: '7', width: '6', height: '9', rx: '3', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M24 15 L19 22 M24 15 L29 22', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M19 20 C13 20 9 27 9 33 C9 39 14 42 19 40 C22 39 22 34 22 29 V22 Z', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M29 20 C35 20 39 27 39 33 C39 39 34 42 29 40 C26 39 26 34 26 29 V22 Z', fill: '#F4A6A4' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

@@ -715,6 +715,15 @@ ICON_CATEGORY = {
     'prompt': 'ai',
     'queue': 'dev',
     'voice-prompt': 'ai',
+    'image-generation': 'ai',
+    'ai-chip': 'ai',
+    'http-request': 'dev',
+    'deploy': 'dev',
+    'percentage': 'finance',
+    'slides': 'office',
+    'memo': 'office',
+    'group-chat': 'communication',
+    'text-message': 'communication',
     }
 
 # ---------------------------------------------------------------- 中文名
@@ -1397,6 +1406,15 @@ ZH_NAMES = {
     'prompt': '提示词',
     'queue': '队列',
     'voice-prompt': '语音提示',
+    'image-generation': '图片生成',
+    'ai-chip': 'AI 芯片',
+    'http-request': '网络请求',
+    'deploy': '部署',
+    'percentage': '百分比',
+    'slides': '幻灯片',
+    'memo': '备忘录',
+    'group-chat': '群聊',
+    'text-message': '短信',
     }
 
 

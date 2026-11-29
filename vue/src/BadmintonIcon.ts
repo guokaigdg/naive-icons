@@ -11,10 +11,9 @@ export const BadmintonIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('ellipse', { cx: '20', cy: '20', rx: '8', ry: '10', fill: '#FFFFFF', transform: 'rotate(-30 20 20)' }));
-      children.push(h('path', { d: 'M26 28 L38 40', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M15 15 L25 25 M25 15 L15 25 M20 10 L20 30', stroke: '#264653', 'stroke-width': sw(1.5), fill: 'none' }));
-      children.push(h('path', { d: 'M37 7 L41 12 L32 19 L28 14 Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M14 8 H34 L31 28 H17 Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M17 28 H31 C31 33 28 36 24 36 C20 36 17 33 17 28 Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M24 13 V25', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

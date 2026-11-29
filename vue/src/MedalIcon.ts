@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const MedalIcon = defineComponent({
   name: 'MedalIcon',
@@ -8,12 +8,14 @@ export const MedalIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M15 5 L22 17 L12 17 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M33 5 L26 17 L36 17 Z', fill: '#E76F51' }));
-      children.push(h('circle', { cx: '24', cy: '30', r: '10', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M24 24 L26.4 29 L32 29.6 L27.8 33.4 L29 39 L24 36 L19 39 L20.2 33.4 L16 29.6 L21.6 29 Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('rect', { x: '13', y: '7', width: '8', height: '17', rx: '3', fill: '#E76F51', transform: 'rotate(-25 17 15.5)' }));
+      children.push(h('rect', { x: '27', y: '7', width: '8', height: '17', rx: '3', fill: '#2A9D8F', transform: 'rotate(25 31 15.5)' }));
+      children.push(h('circle', { cx: '24', cy: '30', r: '11', fill: '#E9C46A' }));
+      children.push(h('circle', { cx: '24', cy: '30', r: '6', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
+      children.push(h('circle', { cx: '24', cy: '30', r: '2.5', fill: '#E76F51', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

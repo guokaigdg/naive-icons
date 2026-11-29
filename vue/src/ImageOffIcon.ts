@@ -11,10 +11,8 @@ export const ImageOffIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '10', width: '36', height: '28', rx: '3', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '15', cy: '19', r: '2.8', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M10 34 L18 24 L25 31 L32 22 L38 30', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M10 38 L38 10', stroke: '#264653', 'stroke-width': sw(5) }));
+      children.push(h('rect', { x: '7', y: '9', width: '34', height: '30', rx: '5', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M16 17 L32 31 M32 17 L16 31', stroke: '#E76F51', 'stroke-width': sw(4.5), fill: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

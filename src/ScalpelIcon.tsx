@@ -19,9 +19,8 @@ export const ScalpelIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M10 38 L26 22" stroke="#264653" strokeWidth={sw(4)} fill="none"/>
-<path d="M26 22 L36 10 L41 15 L28 26 Z" fill="#FFFFFF"/>
-<path d="M30 16 L36 22" stroke="#2A9D8F" strokeWidth={sw(2)} fill="none"/>
+<path d="M32 8 L18 30" stroke="#264653" strokeWidth={sw(6)} fill="none"/>
+<path d="M18 26 C14 31 11 36 9 41 C15 38 20 34 22 29 Z" fill="#FAEDCD"/>
 
     </svg>
   );

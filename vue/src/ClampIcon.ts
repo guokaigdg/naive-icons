@@ -11,10 +11,12 @@ export const ClampIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 10 L10 38', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M10 10 L26 10 L26 17 M10 38 L26 38 L26 31', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('circle', { cx: '17', cy: '24', r: '4', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M22 24 L30 24', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('rect', { x: '9', y: '6', width: '6', height: '36', rx: '2', fill: '#264653' }));
+      children.push(h('rect', { x: '9', y: '8', width: '23', height: '7', rx: '2', fill: '#264653' }));
+      children.push(h('rect', { x: '9', y: '29', width: '23', height: '7', rx: '2', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M27 36 V43', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M22 43 H32', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('circle', { cx: '27', cy: '36', r: '2.5', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

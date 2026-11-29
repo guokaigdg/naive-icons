@@ -225,7 +225,7 @@
 | `picture-in-picture` | 画中画 | `PictureInPictureIcon` | 画中画 |
 | `pie-chart` | 饼图 | `PieChartIcon` | 饼图、图表、chart |
 | `playlist` | 播放列表 | `PlaylistIcon` | 歌单 |
-| `presentation` | 演示文稿 | `PresentationIcon` | 演示、幻灯片、presentation |
+| `presentation` | 演示文稿 | `PresentationIcon` | 演示、presentation |
 | `rewind` | 快退 | `RewindIcon` | 上一段 |
 | `rss` | 订阅 | `RssIcon` | 订阅、rss、feed |
 | `scatter-chart` | 散点图 | `ScatterChartIcon` | 散点图、散点、scatter |
@@ -296,7 +296,7 @@
 | `u-turn` | 掉头 | `UTurnIcon` | 掉头 |
 | `waypoint` | 途经点 | `WaypointIcon` | 途经 |
 
-## 通信（39 枚）
+## 通信（41 枚）
 
 | id | 中文名 | 组件名 | 什么时候用 |
 |---|---|---|---|
@@ -305,6 +305,7 @@
 | `bolt` | 闪电 | `BoltIcon` | 闪电、电力、雷雨、雷电、bolt |
 | `chat` | 对话 | `ChatIcon` | 对话、聊天、消息、私信、提及、气泡、多条消息 |
 | `forward` | 转发 | `ForwardIcon` | 转发、forward |
+| `group-chat` | 群聊 | `GroupChatIcon` | 群聊、聊天群、group-chat、group chat |
 | `headset` | 头戴耳机 | `HeadsetIcon` | 耳机、头戴耳机、客服耳机、耳麦、headphones、headset |
 | `inbox` | 收件箱 | `InboxIcon` | 收件箱、未读、inbox |
 | `mail` | 邮件 | `MailIcon` | 邮件、邮箱、信封、全部回复、回复全部、邮件询问、加密邮件 |
@@ -335,6 +336,7 @@
 | `send` | 发送 | `SendIcon` | 发送、发出、提交、分享、转发、send |
 | `service-bell` | 服务铃 | `ServiceBellIcon` | 服务铃、按铃、呼叫铃、前台铃、service bell |
 | `signal` | 信号 | `SignalIcon` | 信号、移动信号、signal |
+| `text-message` | 短信 | `TextMessageIcon` | 短信、text-message、sms、text message |
 | `video-off` | 关闭视频 | `VideoOffIcon` | 关闭视频、视频关闭、videooff |
 | `voicemail` | 语音留言 | `VoicemailIcon` | 语音留言、留言、voicemail |
 | `wifi` | 无线网 | `WifiIcon` | 无线、网络、信号、wifi、network |
@@ -503,7 +505,7 @@
 | `watermelon` | 西瓜 | `WatermelonIcon` | 西瓜、watermelon |
 | `wine` | 葡萄酒 | `WineIcon` | 红酒、鸡尾酒 |
 
-## 金融（26 枚）
+## 金融（27 枚）
 
 | id | 中文名 | 组件名 | 什么时候用 |
 |---|---|---|---|
@@ -527,6 +529,7 @@
 | `ledger` | 账簿 | `LedgerIcon` | 报表、账单、会计、accounting |
 | `line-chart` | 折线图 | `LineChartIcon` | 股票、行情、stock |
 | `loan` | 贷款 | `LoanIcon` | 借贷 |
+| `percentage` | 百分比 | `PercentageIcon` | 折扣、percentage |
 | `piggy-bank` | 存钱罐 | `PiggyBankIcon` | 钱、省钱、存钱、money、saving |
 | `receipt` | 收据 | `ReceiptIcon` | 报表、账单、billing |
 | `refund` | 退款 | `RefundIcon` | — |
@@ -648,7 +651,7 @@
 | `window` | 窗户 | `WindowIcon` | 窗 |
 | `yoyo` | 溜溜球 | `YoyoIcon` | 溜溜球、悠悠球 |
 
-## 办公（30 枚）
+## 办公（32 枚）
 
 | id | 中文名 | 组件名 | 什么时候用 |
 |---|---|---|---|
@@ -667,6 +670,7 @@
 | `label-maker` | 标签机 | `LabelMakerIcon` | — |
 | `letter-tray` | 文件盘 | `LetterTrayIcon` | 文件盘、收件盘、托盘 |
 | `marker` | 马克笔 | `MarkerIcon` | 办公用品、荧光笔、马克笔 |
+| `memo` | 备忘录 | `MemoIcon` | 备忘录、memo |
 | `name-tag` | 胸牌 | `NameTagIcon` | 工牌 |
 | `notebook` | 笔记本 | `NotebookIcon` | 便签、笔记 |
 | `office-chair` | 办公椅 | `OfficeChairIcon` | 工位、办公 |
@@ -676,6 +680,7 @@
 | `scanner` | 扫描仪 | `ScannerIcon` | 复印 |
 | `shredder` | 碎纸机 | `ShredderIcon` | 碎纸 |
 | `signature` | 签名 | `SignatureIcon` | 签名、signature |
+| `slides` | 幻灯片 | `SlidesIcon` | 幻灯片、slides、ppt |
 | `stamp-pad` | 印泥 | `StampPadIcon` | 印泥、印台、stamp |
 | `stapler` | 订书机 | `StaplerIcon` | 办公用品、办公、订书 |
 | `sticky-note` | 便利贴 | `StickyNoteIcon` | 办公用品、便签 |
@@ -1017,18 +1022,20 @@
 | `wink` | 眨眼 | `WinkIcon` | 眨眼、得意、wink |
 | `worried` | 担忧 | `WorriedIcon` | 担忧、紧张 |
 
-## AI 智能（6 枚）
+## AI 智能（8 枚）
 
 | id | 中文名 | 组件名 | 什么时候用 |
 |---|---|---|---|
 | `ai-agent` | AI 智能体 | `AiAgentIcon` | AI 智能体、智能体、ai-agent |
+| `ai-chip` | AI 芯片 | `AiChipIcon` | ai芯片、算力、ai-chip、npu、chip |
 | `context` | 上下文 | `ContextIcon` | 上下文、context |
 | `generate` | 生成 | `GenerateIcon` | 生成、generate |
+| `image-generation` | 图片生成 | `ImageGenerationIcon` | 图片生成、生成图片、文生图、image-generation、image generation |
 | `llm` | 大语言模型 | `LlmIcon` | 大语言模型、大模型、llm |
 | `prompt` | 提示词 | `PromptIcon` | 提示词、prompt |
 | `voice-prompt` | 语音提示 | `VoicePromptIcon` | 语音提示、voice-prompt |
 
-## 开发部署（9 枚）
+## 开发部署（11 枚）
 
 | id | 中文名 | 组件名 | 什么时候用 |
 |---|---|---|---|
@@ -1039,5 +1046,7 @@
 | `component` | 组件 | `ComponentIcon` | 组件、component |
 | `config` | 配置 | `ConfigIcon` | config |
 | `container` | 容器 | `ContainerIcon` | 容器、container |
+| `deploy` | 部署 | `DeployIcon` | 部署、发布、上线、deploy |
+| `http-request` | 网络请求 | `HttpRequestIcon` | 网络请求、请求、http-request、http、request |
 | `localhost` | 本地服务 | `LocalhostIcon` | 本地服务、localhost |
 | `queue` | 队列 | `QueueIcon` | 队列、queue |

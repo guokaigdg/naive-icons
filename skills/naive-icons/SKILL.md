@@ -1,11 +1,11 @@
 ---
 name: naive-icons
-description: 为界面挑选并生成手绘 naive folk art 风格 SVG 图标，936 枚，每枚都有 React 组件与独立 SVG 源文件。当用户要「找个图标」「加个图标」「这个界面该用哪个图标」「图标选型」，要手绘风 / naive / 民间插画风图标，要批量生成图标组件，或要查本库设计规范与色板时使用。Use when choosing or searching icons for a UI, or generating naive folk-art style SVG / React icon components. 触发词：图标、icon、图标库、找图、手绘风、naive、民俗风、插画风。
+description: 为界面挑选并生成手绘 naive folk art 风格 SVG 图标，945 枚，每枚都有 React 组件与独立 SVG 源文件。当用户要「找个图标」「加个图标」「这个界面该用哪个图标」「图标选型」，要手绘风 / naive / 民间插画风图标，要批量生成图标组件，或要查本库设计规范与色板时使用。Use when choosing or searching icons for a UI, or generating naive folk-art style SVG / React icon components. 触发词：图标、icon、图标库、找图、手绘风、naive、民俗风、插画风。
 ---
 
 # Naive Icons
 
-手绘 naive folk art 风格的 React + TypeScript SVG 图标库。936 枚，零运行时依赖，
+手绘 naive folk art 风格的 React + TypeScript SVG 图标库。945 枚，零运行时依赖，
 MIT 协议，npm 包名 `naive-icons`。
 
 ```bash
@@ -27,7 +27,7 @@ npm install naive-icons
 | 场景 | 为什么不适合 |
 |---|---|
 | 金融 / 风控 / 医疗 / 法务 | 手绘稚拙感与这些场景要求的严肃可信直接冲突 |
-| 政企后台、数据密集型表格 | 936 枚的覆盖面撑不起复杂 B 端图标需求，且彩色描边在密集列表里会跳 |
+| 政企后台、数据密集型表格 | 945 枚的覆盖面撑不起复杂 B 端图标需求，且彩色描边在密集列表里会跳 |
 | 已有成熟 icon 体系的项目 | 混用两套图标库比统一用一套更糟 |
 | 需要线性极简 / 3D / 拟物 | 风格完全不在一个方向 |
 
@@ -60,7 +60,7 @@ python3 scripts/search.py --list-categories
 中英文都能用，接受完整句子而非关键词。输出按相关度排序，带命中理由：
 
 ```
-「购物车结算」→ 2 个候选（共 936 枚）
+「购物车结算」→ 2 个候选（共 945 枚）
 
 1. cart               购物车      objects        CartIcon                 98.0
    命中: 购物车、购物
@@ -68,7 +68,7 @@ python3 scripts/search.py --list-categories
    命中: 购物
 ```
 
-**不要把 936 枚全读进上下文**——脚本就是为此存在的。检索不到时把 `catalog.md` 翻给用户看。
+**不要把 945 枚全读进上下文**——脚本就是为此存在的。检索不到时把 `catalog.md` 翻给用户看。
 
 ### 2) 挑
 
@@ -122,18 +122,29 @@ python3 scripts/emit.py users --out src/icons --format tsx  # 批量落盘
 ```bash
 python3 <仓库根>/scripts/build_website.py        # 官网
 python3 <仓库根>/scripts/build_skill_assets.py    # skill 的 catalog.md 与 icons.json
-python3 <仓库根>/scripts/generate_vue.py         # vue/src 的 936 枚组件
+python3 <仓库根>/scripts/generate_vue.py         # vue/src 的 945 枚组件
 ```
 
 > 注意路径：`scripts/search.py` 和 `scripts/emit.py` 是**本 skill 自带的**，
 > 而 `generate_icons_add.py` / `build_website.py` 在 **naive-icons 仓库根的 `scripts/`**，
 > 只有在 clone 了仓库时才存在。
 
+**每次生成或重绘图标，动手前必须先学习采纳的风格（不可跳过）**，顺序固定：
+
+1. 读 `reference/design-spec.md` 第 10 节「全库风格基线 · AI 生成手册」——
+   量化基线（形状数、配色频次、描边宽度）+ 6 步生成决策树。
+2. 读 `reference/style-anchors.md`——用户采纳的 9 枚标杆源码逐枚解读 + 硬数值 + 自问清单。
+3. 在 `reference/catalog.md` 找 2–3 枚语义相近的已入库图标，读它们的 `svg/*.svg`。
+4. 画完与标杆并排对照，过一遍 `style-anchors.md` 第四节的自问清单。
+
+不要凭记忆画，不要照搬 emoji 或旧图。核心是：
+**1–3 块主形、1 块大实色主体、最多 1 处对比色、最多 2 条墨色细节线；物品写实、不画人物。**
+
 硬约束（违反就是破坏风格，详见 `reference/design-spec.md`）：
 
 | 约束 | 值 |
 |---|---|
-| 画布 | `viewBox="0 0 48 48"`，根节点 936 枚逐字节一致，不要改 |
+| 画布 | `viewBox="0 0 48 48"`，根节点 945 枚逐字节一致，不要改 |
 | 描边 | `#2A2A2A`，宽 `3.5`，`round` 线帽线角 |
 | 边距 | 主体距边缘 ≥3 单位，**按描边外缘算**（中心线要留到 4.75） |
 | 色板 | 只用 ink/navy/orange/yellow/pink/green/teal/brown/cream/white 十色 |
@@ -153,16 +164,17 @@ python3 <仓库根>/scripts/generate_vue.py         # vue/src 的 936 枚组件
 
 | 文件 | 内容 | 什么时候读 |
 |---|---|---|
-| `reference/catalog.md` | 全部 936 枚：id、中文名、组件名、什么时候用 | 检索脚本没命中，或要给用户列选项 |
-| `reference/design-spec.md` | 完整设计规范、构图公式、继承规则、尺寸可辨性 | 画新图标、改现有图标 |
+| `reference/catalog.md` | 全部 945 枚：id、中文名、组件名、什么时候用 | 检索脚本没命中，或要给用户列选项 |
+| `reference/design-spec.md` | 完整设计规范、构图公式、继承规则、尺寸可辨性；第 10 节是全库风格基线与 AI 生成决策树（含 936 枚统计） | 画新图标、改现有图标（必读第 10 节） |
+| `reference/style-anchors.md` | 采纳标杆 9 枚的源码逐枚解读、历史典型、硬数值表、自问清单 | 每次生成或重绘前必读（必读） |
 | `reference/patterns.md` | React/SVG 用法、属性默认值、尺寸选择、无障碍、深色模式、避坑表 | 写调用代码 |
 | `scripts/icons.json` | 全部 SVG 源码 | 不要直接读，由 `emit.py` 取用 |
 
 ## 五、事实速查
 
-- 936 枚，18 个分类。分类计数：界面基础 100、操作 46、文件与媒体 77、导航方位 47、通信 39、自然天气 40、
-  动物 42、食物饮品 66、金融 26、日常物品 109、办公 30、设备硬件 50、
-  建筑场所 54、工具 32、健康医疗 40、运动 39、交通工具 45、表情 39。
+- 945 枚，20 个分类。分类计数：界面基础 100、操作 46、文件与媒体 77、导航方位 47、通信 41、自然天气 40、
+  动物 42、食物饮品 66、金融 27、日常物品 109、办公 32、设备硬件 50、
+  建筑场所 54、工具 32、健康医疗 40、运动 39、交通工具 45、表情 39、AI 智能 8、开发部署 11。
 - 组件名 = id 各段首字母大写 + `Icon`：`user-plus` → `UserPlusIcon`。
 - 属性默认：`size=24`、`color=#2A2A2A`、`strokeWidth=3.5`、`fill=none`。
   `strokeWidth` 是相对 3.5 基准的**缩放系数**而非绝对宽度，传 7 即整体描边加倍且层次保持；
@@ -172,8 +184,8 @@ python3 <仓库根>/scripts/generate_vue.py         # vue/src 的 936 枚组件
 - 按需引入用具名导入即可，打包器会 tree-shaking（只导入 1 个约 1 KB）。
   也可以走子路径绕过顶层入口：`import { HomeIcon } from 'naive-icons/icons/HomeIcon'`。
   `naive-icons/src/*` **不可用**（`files` 不含 `src`）。
-- 需要「按名字动态取图标」时用 `iconNames`（936 个 kebab id 的运行时数组）与类型 `IconId`。
-  **不要用 `import * as icons`**——那会把全部 936 枚打进包，tree-shaking 直接归零。
+- 需要「按名字动态取图标」时用 `iconNames`（945 个 kebab id 的运行时数组）与类型 `IconId`。
+  **不要用 `import * as icons`**——那会把全部 945 枚打进包，tree-shaking 直接归零。
 - 自建图标用 `createIcon(name, body)` 工厂：根节点、无障碍属性、描边缩放与内置图标完全一致。
   `body` 可以是普通节点，也可以是接收 `sw(designed)` 的函数——把设计时的描边宽度交给 `sw()`，
   整体加粗时层次才不会散。

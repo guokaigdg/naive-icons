@@ -12,7 +12,7 @@
  * };
  * ```
  *
- * 直接 `import * as icons` 也能按名字取，但会把全部 936 枚打进包里，
+ * 直接 `import * as icons` 也能按名字取，但会把全部 945 枚打进包里，
  * tree-shaking 归零；用这个数组配动态 import 才能只拉用到的几枚。
  */
 export const iconNames = [
@@ -20,6 +20,7 @@ export const iconNames = [
   'acorn',
   'activity',
   'ai-agent',
+  'ai-chip',
   'air-conditioner',
   'air-fryer',
   'airplane',
@@ -269,6 +270,7 @@ export const iconNames = [
   'database',
   'defibrillator',
   'dentist',
+  'deploy',
   'desk',
   'diamond',
   'dice',
@@ -395,6 +397,7 @@ export const iconNames = [
   'grid',
   'grip',
   'grip-vertical',
+  'group-chat',
   'guitar',
   'gym',
   'gymnastic-rings',
@@ -427,11 +430,13 @@ export const iconNames = [
   'hotel',
   'hotpot',
   'hourglass',
+  'http-request',
   'humidifier',
   'ice-skates',
   'icecream',
   'id-card',
   'image',
+  'image-generation',
   'image-off',
   'image-plus',
   'images',
@@ -525,6 +530,7 @@ export const iconNames = [
   'medical-record',
   'medicine-bottle',
   'megaphone',
+  'memo',
   'menu',
   'message-circle',
   'message-circle-plus',
@@ -604,6 +610,7 @@ export const iconNames = [
   'pencil',
   'penguin',
   'percent',
+  'percentage',
   'perfume',
   'petri-dish',
   'pharmacy',
@@ -761,6 +768,7 @@ export const iconNames = [
   'sleepy',
   'sliders',
   'sliders-vertical',
+  'slides',
   'smartphone',
   'smartwatch',
   'smile',
@@ -839,6 +847,7 @@ export const iconNames = [
   'terminal',
   'test-tube',
   'text-align',
+  'text-message',
   'thermometer',
   'thermos',
   'thinking',

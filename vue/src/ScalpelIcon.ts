@@ -11,9 +11,8 @@ export const ScalpelIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 38 L26 22', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M26 22 L36 10 L41 15 L28 26 Z', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M30 16 L36 22', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M32 8 L18 30', stroke: '#264653', 'stroke-width': sw(6), fill: 'none' }));
+      children.push(h('path', { d: 'M18 26 C14 31 11 36 9 41 C15 38 20 34 22 29 Z', fill: '#FAEDCD' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

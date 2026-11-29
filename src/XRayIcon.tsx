@@ -19,10 +19,9 @@ export const XRayIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="6" width="34" height="36" rx="2" fill="#264653"/>
-<path d="M24 12 L24 36" stroke="#FAEDCD" strokeWidth={sw(3)} fill="none"/>
-<path d="M24 16 C18 16 15 19 15 24 M24 22 C18 22 15 25 15 30" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
-<path d="M24 16 C30 16 33 19 33 24 M24 22 C30 22 33 25 33 30" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
+<rect x="9" y="5" width="30" height="38" rx="3" fill="#264653"/>
+<path d="M24 11v26" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M24 16c-4 0-7 2-8.5 5M24 16c4 0 7 2 8.5 5M24 22.5c-4 0-7 2-8.5 5M24 22.5c4 0 7 2 8.5 5M24 29c-3.5 0-6 1.5-7.5 4M24 29c3.5 0 6 1.5 7.5 4" stroke="#FAEDCD" strokeWidth={sw(2.6)}/>
 
     </svg>
   );

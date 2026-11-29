@@ -19,9 +19,9 @@ export const PickaxeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 42 L24 18" stroke="#8B5E3C" strokeWidth={sw(4)} fill="none"/>
-<path d="M8 16 C14 8 34 8 40 16" stroke="#264653" strokeWidth={sw(4)} fill="none"/>
-<path d="M8 16 L8 12 M40 16 L40 12" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
+<path d="M6 16 C14 4 34 4 42 16 C34 14 14 14 6 16 Z" fill="#FAEDCD"/>
+<path d="M24 12 V41" stroke="#8B5E3C" strokeWidth={sw(6)} fill="none"/>
+<rect x="20" y="11" width="8" height="5" rx="2" fill="#264653" stroke="none"/>
 
     </svg>
   );

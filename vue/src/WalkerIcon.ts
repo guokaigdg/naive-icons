@@ -11,10 +11,11 @@ export const WalkerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 12 V34 C14 38 18 40 22 40 H30 C34 40 34 38 34 34 V12', fill: 'none' }));
-      children.push(h('path', { d: 'M14 20 H9 M34 20 H39', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('circle', { cx: '14', cy: '41', r: '3', fill: '#264653', stroke: 'none' }));
-      children.push(h('circle', { cx: '34', cy: '41', r: '3', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M13 12l-2.5 28M35 12l2.5 28', stroke: '#264653', 'stroke-width': sw(3.4) }));
+      children.push(h('path', { d: 'M13 12h22', stroke: '#264653', 'stroke-width': sw(3.4) }));
+      children.push(h('path', { d: 'M11.5 26h25', stroke: '#264653', 'stroke-width': sw(3.2) }));
+      children.push(h('rect', { x: '8.5', y: '10', width: '9', height: '6', rx: '3', fill: '#E76F51' }));
+      children.push(h('rect', { x: '30.5', y: '10', width: '9', height: '6', rx: '3', fill: '#E76F51' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

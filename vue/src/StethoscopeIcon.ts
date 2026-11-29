@@ -11,12 +11,12 @@ export const StethoscopeIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 8 C 12 18 15 26 21 29 C 26 31 30 30 31 26', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M33 8 C 35 15 34 21 30 24', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('circle', { cx: '14', cy: '8', r: '2.5', fill: '#2A9D8F', stroke: 'none' }));
-      children.push(h('circle', { cx: '33', cy: '8', r: '2.5', fill: '#2A9D8F', stroke: 'none' }));
-      children.push(h('circle', { cx: '33', cy: '31', r: '6', fill: '#E76F51' }));
-      children.push(h('circle', { cx: '33', cy: '31', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M12 13 V20 C12 27 18 30 24 30 C30 30 36 27 36 20 V13', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('circle', { cx: '12', cy: '11', r: '2.8', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('circle', { cx: '36', cy: '11', r: '2.8', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 30 V33', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '37', r: '6', fill: '#2A9D8F' }));
+      children.push(h('circle', { cx: '24', cy: '37', r: '2.5', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

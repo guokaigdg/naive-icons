@@ -19,10 +19,9 @@ export const UtilityKnifeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<g transform="rotate(-30 18 30)">
-<rect x="8" y="26" width="20" height="8" rx="3" fill="#264653"/>
-</g>
-<path d="M26 24 L40 12 L42 16 L30 30 Z" fill="#FAEDCD"/>
+<path d="M18 26 H30 V13 L24 6 L18 13 Z" fill="#FAEDCD"/>
+<rect x="16" y="26" width="16" height="16" rx="3" fill="#264653"/>
+<rect x="21" y="30" width="6" height="6" rx="1.5" fill="#E76F51" stroke="none"/>
 
     </svg>
   );

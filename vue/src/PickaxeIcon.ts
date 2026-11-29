@@ -11,9 +11,9 @@ export const PickaxeIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 42 L24 18', stroke: '#8B5E3C', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M8 16 C14 8 34 8 40 16', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M8 16 L8 12 M40 16 L40 12', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M6 16 C14 4 34 4 42 16 C34 14 14 14 6 16 Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M24 12 V41', stroke: '#8B5E3C', 'stroke-width': sw(6), fill: 'none' }));
+      children.push(h('rect', { x: '20', y: '11', width: '8', height: '5', rx: '2', fill: '#264653', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

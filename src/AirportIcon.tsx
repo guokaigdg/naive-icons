@@ -19,10 +19,8 @@ export const AirportIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="14" y="10" width="20" height="31" rx="3" fill="#264653"/>
-<path d="M18 16 L30 16 M18 22 L30 22" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M10 8 L22 6 L34 8" stroke="#2A9D8F" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M8 41 L40 41" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
+<path d="M24 6 C26 6 27 8 27 11 V19 L40 27 C42 28 41 31 39 30 L27 25 V34 L32 38 C33 39 32 41 30 40 L24 38 L18 40 C16 41 15 39 16 38 L21 34 V25 L9 30 C7 31 6 28 8 27 L21 19 V11 C21 8 22 6 24 6 Z" fill="#264653"/>
+<path d="M24 12 V22" stroke="#2A9D8F" strokeWidth={sw(2.6)} fill="none"/>
 
     </svg>
   );

@@ -19,10 +19,11 @@ export const WalkerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M14 12 V34 C14 38 18 40 22 40 H30 C34 40 34 38 34 34 V12" fill="none"/>
-<path d="M14 20 H9 M34 20 H39" strokeWidth={sw(3)} fill="none"/>
-<circle cx="14" cy="41" r="3" fill="#264653" stroke="none"/>
-<circle cx="34" cy="41" r="3" fill="#264653" stroke="none"/>
+<path d="M13 12l-2.5 28M35 12l2.5 28" stroke="#264653" strokeWidth={sw(3.4)}/>
+<path d="M13 12h22" stroke="#264653" strokeWidth={sw(3.4)}/>
+<path d="M11.5 26h25" stroke="#264653" strokeWidth={sw(3.2)}/>
+<rect x="8.5" y="10" width="9" height="6" rx="3" fill="#E76F51"/>
+<rect x="30.5" y="10" width="9" height="6" rx="3" fill="#E76F51"/>
 
     </svg>
   );

@@ -11,9 +11,11 @@ export const SwimmingIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '19', cy: '15', r: '4', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M13 24 C18 21 24 22 30 27', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M8 35 C12 31 16 39 20 35 C24 31 28 39 32 35 C36 31 40 39 42 35', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('rect', { x: '10', y: '18', width: '12', height: '9', rx: '4', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '26', y: '18', width: '12', height: '9', rx: '4', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M22 22 H26 M10 22 H6 M38 22 H42', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M12 21 H19 M29 21 H36', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M8 34 C12 31 16 37 20 34 C24 31 28 37 32 34 C36 31 40 37 42 34', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

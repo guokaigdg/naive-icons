@@ -19,8 +19,8 @@ export const MedicalGloveIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M15 40 L15 20 C15 17 19 17 19 20 L19 24 L19 16 C19 13 23 13 23 16 L23 24 L23 14 C23 11 27 11 27 14 L27 24 L27 17 C27 14 31 14 31 17 L31 32 C31 38 26 41 21 41 Z" fill="#2A9D8F"/>
-<path d="M15 36 L31 36" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
+<path d="M15 37 V15 C15 10 20 10 20 15 V12 C20 8 25 8 25 12 V15 V12 C25 8 31 8 31 13 V22 L34 19 C37 16 41 20 38 23 L31 30 V37 Z" fill="#2A9D8F"/>
+<rect x="15" y="33" width="16" height="7" rx="2.5" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

@@ -19,15 +19,14 @@ export const PiggyBankIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<ellipse cx="23" cy="27" rx="14" ry="10" fill="#F4A6A4"/>
-<path d="M14 18 L13 10 L21 15 Z" fill="#F4A6A4"/>
-<ellipse cx="35" cy="27" rx="4" ry="3" fill="#F4A6A4"/>
-<circle cx="34" cy="26" r="1" fill="#264653" stroke="none"/>
-<circle cx="36.5" cy="26" r="1" fill="#264653" stroke="none"/>
-<path d="M20 18 L28 18" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M13 36 L13 41 M21 37 L21 41 M28 37 L28 41" stroke="#F4A6A4" strokeWidth={sw(3.5)} fill="none"/>
-<path d="M9 23 C5 22 5 18 8 17" stroke="#F4A6A4" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="30" cy="23" r="1.6" fill="#2A2A2A" stroke="none"/>
+<path d="M8 28 C8 19 15 14 25 14 C34 14 40 20 40 28 C40 36 34 40 25 40 C15 40 8 36 8 28 Z" fill="#F4A6A4"/>
+<path d="M28 15 C27 9 34 8 35 15 C33 16 30 16 28 15 Z" fill="#F4A6A4"/>
+<ellipse cx="39" cy="28" rx="4" ry="5" fill="#F4A6A4"/>
+<circle cx="40" cy="26" r="1" fill="#264653" stroke="none"/>
+<circle cx="40" cy="30" r="1" fill="#264653" stroke="none"/>
+<rect x="19" y="13" width="10" height="2.5" rx="1.25" fill="#264653" stroke="none"/>
+<circle cx="24" cy="9" r="3" fill="#E9C46A"/>
+<circle cx="33" cy="24" r="1.4" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

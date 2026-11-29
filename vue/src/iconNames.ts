@@ -2,7 +2,7 @@
  * 所有内置图标的 id（kebab-case），运行时数组。
  *
  * IconId 只是纯类型，编译后不存在；需要「按名字动态取图标」时用这个数组，
- * 配合动态 import 别把 936 枚全打进包：
+ * 配合动态 import 别把 945 枚全打进包：
  *
  * import { iconNames } from 'naive-icons-vue';
  *
@@ -13,6 +13,7 @@ export const iconNames = [
   'acorn',
   'activity',
   'ai-agent',
+  'ai-chip',
   'air-conditioner',
   'air-fryer',
   'airplane',
@@ -262,6 +263,7 @@ export const iconNames = [
   'database',
   'defibrillator',
   'dentist',
+  'deploy',
   'desk',
   'diamond',
   'dice',
@@ -388,6 +390,7 @@ export const iconNames = [
   'grid',
   'grip',
   'grip-vertical',
+  'group-chat',
   'guitar',
   'gym',
   'gymnastic-rings',
@@ -420,11 +423,13 @@ export const iconNames = [
   'hotel',
   'hotpot',
   'hourglass',
+  'http-request',
   'humidifier',
   'ice-skates',
   'icecream',
   'id-card',
   'image',
+  'image-generation',
   'image-off',
   'image-plus',
   'images',
@@ -518,6 +523,7 @@ export const iconNames = [
   'medical-record',
   'medicine-bottle',
   'megaphone',
+  'memo',
   'menu',
   'message-circle',
   'message-circle-plus',
@@ -597,6 +603,7 @@ export const iconNames = [
   'pencil',
   'penguin',
   'percent',
+  'percentage',
   'perfume',
   'petri-dish',
   'pharmacy',
@@ -754,6 +761,7 @@ export const iconNames = [
   'sleepy',
   'sliders',
   'sliders-vertical',
+  'slides',
   'smartphone',
   'smartwatch',
   'smile',
@@ -832,6 +840,7 @@ export const iconNames = [
   'terminal',
   'test-tube',
   'text-align',
+  'text-message',
   'thermometer',
   'thermos',
   'thinking',
@@ -956,6 +965,7 @@ export type IconName =
   | 'AcornIcon'
   | 'ActivityIcon'
   | 'AiAgentIcon'
+  | 'AiChipIcon'
   | 'AirConditionerIcon'
   | 'AirFryerIcon'
   | 'AirplaneIcon'
@@ -1205,6 +1215,7 @@ export type IconName =
   | 'DatabaseIcon'
   | 'DefibrillatorIcon'
   | 'DentistIcon'
+  | 'DeployIcon'
   | 'DeskIcon'
   | 'DiamondIcon'
   | 'DiceIcon'
@@ -1331,6 +1342,7 @@ export type IconName =
   | 'GridIcon'
   | 'GripIcon'
   | 'GripVerticalIcon'
+  | 'GroupChatIcon'
   | 'GuitarIcon'
   | 'GymIcon'
   | 'GymnasticRingsIcon'
@@ -1363,10 +1375,12 @@ export type IconName =
   | 'HotelIcon'
   | 'HotpotIcon'
   | 'HourglassIcon'
+  | 'HttpRequestIcon'
   | 'HumidifierIcon'
   | 'IceSkatesIcon'
   | 'IcecreamIcon'
   | 'IdCardIcon'
+  | 'ImageGenerationIcon'
   | 'ImageIcon'
   | 'ImageOffIcon'
   | 'ImagePlusIcon'
@@ -1461,6 +1475,7 @@ export type IconName =
   | 'MedicalRecordIcon'
   | 'MedicineBottleIcon'
   | 'MegaphoneIcon'
+  | 'MemoIcon'
   | 'MenuIcon'
   | 'MessageCircleIcon'
   | 'MessageCirclePlusIcon'
@@ -1540,6 +1555,7 @@ export type IconName =
   | 'PencilIcon'
   | 'PenguinIcon'
   | 'PercentIcon'
+  | 'PercentageIcon'
   | 'PerfumeIcon'
   | 'PetriDishIcon'
   | 'PharmacyIcon'
@@ -1697,6 +1713,7 @@ export type IconName =
   | 'SleepyIcon'
   | 'SlidersIcon'
   | 'SlidersVerticalIcon'
+  | 'SlidesIcon'
   | 'SmartphoneIcon'
   | 'SmartwatchIcon'
   | 'SmileIcon'
@@ -1775,6 +1792,7 @@ export type IconName =
   | 'TerminalIcon'
   | 'TestTubeIcon'
   | 'TextAlignIcon'
+  | 'TextMessageIcon'
   | 'ThermometerIcon'
   | 'ThermosIcon'
   | 'ThinkingIcon'

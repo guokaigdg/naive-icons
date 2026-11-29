@@ -19,10 +19,11 @@ export const MedalIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M15 5 L22 17 L12 17 Z" fill="#E76F51"/>
-<path d="M33 5 L26 17 L36 17 Z" fill="#E76F51"/>
-<circle cx="24" cy="30" r="10" fill="#E9C46A"/>
-<path d="M24 24 L26.4 29 L32 29.6 L27.8 33.4 L29 39 L24 36 L19 39 L20.2 33.4 L16 29.6 L21.6 29 Z" fill="#E76F51" stroke="none"/>
+<rect x="13" y="7" width="8" height="17" rx="3" fill="#E76F51" transform="rotate(-25 17 15.5)"/>
+<rect x="27" y="7" width="8" height="17" rx="3" fill="#2A9D8F" transform="rotate(25 31 15.5)"/>
+<circle cx="24" cy="30" r="11" fill="#E9C46A"/>
+<circle cx="24" cy="30" r="6" fill="none" stroke="#FAEDCD" strokeWidth={sw(2.5)}/>
+<circle cx="24" cy="30" r="2.5" fill="#E76F51" stroke="none"/>
 
     </svg>
   );

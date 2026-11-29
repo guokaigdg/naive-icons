@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const CottonSwabIcon = defineComponent({
   name: 'CottonSwabIcon',
@@ -8,11 +8,11 @@ export const CottonSwabIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '14', y: '22', width: '20', height: '4', rx: '2', fill: '#8B5E3C' }));
-      children.push(h('ellipse', { cx: '11', cy: '24', rx: '4', ry: '6', fill: '#FFFFFF' }));
-      children.push(h('ellipse', { cx: '37', cy: '24', rx: '4', ry: '6', fill: '#FFFFFF' }));
+      children.push(h('path', { d: 'M24 43 V24', stroke: '#8B5E3C', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('ellipse', { cx: '24', cy: '15', rx: '6', ry: '8', fill: '#FFFFFF' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

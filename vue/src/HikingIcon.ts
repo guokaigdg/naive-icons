@@ -11,12 +11,12 @@ export const HikingIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '22', cy: '9', r: '4', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M21 14 L19 26 L14 36 M19 26 L25 34', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M21 18 L28 22', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M28 22 L32 38', stroke: '#8B5E3C', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M19 18 L14 24', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('rect', { x: '17', y: '15', width: '6', height: '7', rx: '1', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M11 11 L37 41 M37 11 L11 41', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M11 11 L18 19 M37 11 L30 19', stroke: '#E76F51', 'stroke-width': sw(5), fill: 'none' }));
+      children.push(h('circle', { cx: '11', cy: '11', r: '3', fill: '#8B5E3C' }));
+      children.push(h('circle', { cx: '37', cy: '11', r: '3', fill: '#8B5E3C' }));
+      children.push(h('ellipse', { cx: '33.5', cy: '37', rx: '3', ry: '1.5', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('ellipse', { cx: '14.5', cy: '37', rx: '3', ry: '1.5', fill: '#2A9D8F', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

@@ -11,9 +11,10 @@ export const ChiselIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 38 L31 21', stroke: '#8B5E3C', 'stroke-width': sw(5), fill: 'none' }));
-      children.push(h('path', { d: 'M31 21 L38 14 L42 18 L35 25 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M33 19 L37 23', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('rect', { x: '17', y: '5', width: '14', height: '18', rx: '4', fill: '#8B5E3C' }));
+      children.push(h('rect', { x: '16', y: '21', width: '16', height: '4', rx: '1', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M19 25 H29 L31 40 H17 Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M17 40 H31', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

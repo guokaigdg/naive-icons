@@ -19,8 +19,10 @@ export const WrenchIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M33 6 C 38 6 42 12 40 18 C 39 22 36 25 32 24 L29 20 L36 19 L38 14 L35 10 L31 13 Z" fill="#2A9D8F"/>
-<path d="M29 22 L9 40 L6 37 L24 19 Z" fill="#8B5E3C"/>
+<circle cx="14" cy="34" r="7" fill="#2A9D8F"/>
+<circle cx="14" cy="34" r="2.8" fill="#FAEDCD" stroke="none"/>
+<path d="M18.5 30.5l11-11" stroke="#2A9D8F" strokeWidth={sw(7)}/>
+<path d="M41 14A8 8 0 1 1 33 6" stroke="#2A9D8F" strokeWidth={sw(5.6)}/>
 
     </svg>
   );

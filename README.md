@@ -31,7 +31,7 @@
     Features
 </h2>
 
-- 936 icons across 18 categories — interface, actions, nature, animals, food, transport, emoji and more
+- 945 icons across 20 categories — interface, actions, nature, animals, food, transport, emoji and more
 - Every icon ships as both an SVG file and a React TSX component
 - Full TypeScript types plus helpers: `scaledStroke`, `createIcon`, `iconNames` and more
 - Tree-shakeable imports, `currentColor` support, and a11y titles built in
@@ -54,7 +54,7 @@ npx skills add guokaigdg/naive-icons
     Installation
 </h2>
 
-Two packages ship the same 936 icons. Pick the one that matches your framework:
+Two packages ship the same 945 icons. Pick the one that matches your framework:
 
 | Framework | Package | Requires |
 | --- | --- | --- |
@@ -153,7 +153,7 @@ Every component extends native `SVGProps<SVGSVGElement>` — pass any SVG attrib
 | title | string | — | Accessibility title, rendered as an SVG title node |
 | width / height | number \| string | follows size | Set width or height; **takes precedence over `size`**, the omitted side falls back to `size` |
 
-> The `fill` row: naive style relies on solid colour blocks — 1987 of 3170 primitives hard-code
+> The `fill` row: naive style relies on solid colour blocks — 2779 of 4255 primitives hard-code
 > their own `fill`, so a root `fill` has no effect. Recolour via `color` or `NAIVE_PALETTE`.
 
 > Vue 3 uses the same props and defaults in kebab-case (`:stroke-width="7"`); reach the DOM
@@ -201,7 +201,7 @@ const map: Record<IconId, () => Promise<unknown>> = {
 };
 ```
 
-`import * as icons` also allows name lookup, but bundles all 936 icons and kills
+`import * as icons` also allows name lookup, but bundles all 945 icons and kills
 tree-shaking. `iconNames` lets you load only what you use.
 
 For your own icons in the same style, use `createIcon` — identical root node, a11y

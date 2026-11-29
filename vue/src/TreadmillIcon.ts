@@ -11,10 +11,12 @@ export const TreadmillIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 30 H32 L40 38 H12 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M32 30 V10 H38 V28', fill: 'none', 'stroke-width': sw(3) }));
-      children.push(h('rect', { x: '34', y: '8', width: '8', height: '6', rx: '2', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M12 42 H36', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M5 31 H38 C41 31 43 33 43 35 C43 38 41 39 38 39 H9 C6 39 5 37 5 35 Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M9 35 H37', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M36 31 V15', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('path', { d: 'M26 9 H42 L40 17 H28 Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M30 13 H39', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M28 17 L19 21', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

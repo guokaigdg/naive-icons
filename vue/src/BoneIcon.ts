@@ -10,7 +10,7 @@ export const BoneIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 18 C6 18 6 12 11 12 C13 9 19 10 19 15 L29 15 C29 10 35 9 37 12 C42 12 42 18 36 18 L36 30 C42 30 42 36 37 36 C35 39 29 38 29 33 L19 33 C19 38 13 39 11 36 C6 36 6 30 12 30 Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M13 18 C10 14 5 15 5 20 C5 23 7 24 9 24 C7 25 6 27 8 29 C10 31 13 30 14 27 H34 C35 30 38 31 40 29 C42 27 41 25 39 24 C41 24 43 23 43 20 C43 15 38 14 35 18 C32 16 16 16 13 18 Z', fill: '#FAEDCD' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

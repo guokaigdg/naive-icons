@@ -11,12 +11,8 @@ export const UmbrellaIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 24 C 6 12 42 12 42 24 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M6 24 L42 24', stroke: '#2A2A2A' }));
-      children.push(h('path', { d: 'M24 24 L24 40', stroke: '#2A2A2A', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M24 40 C 24 44 28 44 28 40', stroke: '#2A2A2A' }));
-      children.push(h('path', { d: 'M16 24 L16 20', stroke: '#2A2A2A', 'stroke-width': sw(2) }));
-      children.push(h('path', { d: 'M32 24 L32 20', stroke: '#2A2A2A', 'stroke-width': sw(2) }));
+      children.push(h('path', { d: 'M6 25 C8 14 15 8 24 8 C33 8 40 14 42 25 C38 22 34 22 30 25 C27 22 21 22 18 25 C14 22 10 22 6 25 Z', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M24 25 V36 C24 41 31 41 31 37', stroke: '#264653', 'stroke-width': sw(3.5), fill: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
       return h(
         'svg',

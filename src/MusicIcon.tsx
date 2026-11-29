@@ -19,9 +19,10 @@ export const MusicIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<ellipse cx="16.03" cy="31.97" rx="7.97" ry="5.98" transform="rotate(-15 16.03 31.97)" fill="#E76F51"/>
-<ellipse cx="33.96" cy="27.98" rx="7.97" ry="5.98" transform="rotate(-15 33.96 27.98)" fill="#E76F51"/>
-<path d="M22.01 14.04 L39.93 10.06 L39.93 27.98" stroke="#2A2A2A" strokeWidth={sw(3)}/>
+<ellipse cx="14" cy="34" rx="6.5" ry="4.5" transform="rotate(-20 14 34)" fill="#E76F51"/>
+<ellipse cx="30" cy="29" rx="6.5" ry="4.5" transform="rotate(-20 30 29)" fill="#2A9D8F"/>
+<path d="M19 33 V10 L35 6 V28" stroke="#264653" strokeWidth={sw(3.5)} fill="none"/>
+<path d="M19 10 H35" stroke="#264653" strokeWidth={sw(5)} fill="none"/>
 
     </svg>
   );
