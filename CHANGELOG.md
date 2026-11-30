@@ -2,6 +2,38 @@
 
 本文件记录 Naive Icons 的每个版本变更。版本号遵循语义化版本规范（SemVer）。
 
+## 1.18.0
+
+新增
+
+- **9 枚图标**（936 → **945**），全部按既有规范手绘：48 画布、根节点逐字节一致、
+  10 色白名单、描边外缘距边 ≥ 3 单位、小色块显式 `stroke="none"`。
+  - `ai`（AI 智能）2 枚：`ai-chip`（AI 芯片）`image-generation`（图片生成）
+  - `dev`（开发部署）2 枚：`deploy`（部署）`http-request`（网络请求）
+  - `communication`（通信）2 枚：`group-chat`（群聊）`text-message`（短信）
+  - `office`（办公）2 枚：`memo`（备忘录）`slides`（幻灯片）
+  - `finance`（金融）1 枚：`percentage`（百分比）
+- **新增 `skills/naive-icons/reference/style-anchors.md`** —— 9 枚已采纳标杆的源码逐枚解读
+  （学什么）+ 硬数值表 + 自问清单；`SKILL.md` 与 `design-spec.md` 第 10 节的生成前必读流程
+  同步指向它。
+
+重绘
+
+- **45 枚按采纳风格重绘**，覆盖运动、工具、器械与医疗无障碍类：`axe` `badminton` `bird`
+  `bone` `bowling` `chisel` `clamp` `clover` `cotton-swab` `dna` `ear` `eye-chart`
+  `helicopter` `helmet` `hiking` `image-off` `iv-drip` `lungs` `medical-glove` `megaphone`
+  `music` `pickaxe` `piggy-bank` `pliers` `running` `scalpel` `soccer` `stethoscope`
+  `swimming` `treadmill` `umbrella` `utility-knife` `walker` `watering-can` `wheelchair`
+  `whistle` `wrench` `x-ray` `yoga` `zoo`。不沿用原构图、不照搬 emoji，统一为完整圆润轮廓
+  - 大实色主体 + 克制配色；运动与无障碍类只画器械本身，不画人物。
+
+修复
+
+- **38 枚 svg 文件末尾多了换行** —— 本批重绘时引入，违反「文件末尾无换行、`</svg>` 独占
+  末行」的仓库规范。已全部去掉并重跑同步链，React / Vue / 官网 / skill 资产四端同步。
+- **README 中英文版的图元统计是陈旧数字** —— `1987 of 3170 primitives` 自
+  `feat(icons): add 418 icons` 之后两批都没更新，现按全库实测改为 `2779 of 4255`。
+
 ## 1.17.0
 
 新增
