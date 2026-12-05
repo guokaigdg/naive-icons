@@ -8,7 +8,7 @@
   <img src="assets/logo.svg" alt="Naive Icons" width="132" height="132">
 </p>
 
-<p align="center">Hand-drawn "naive folk art" style SVG icon library, built for React and TypeScript</p>
+<p align="center">Hand-drawn "naive folk art" style SVG icon library for React, Vue and TypeScript</p>
 
 <p align="center">
   <a href="https://github.com/guokaigdg/naive-icons/stargazers"><img src="https://img.shields.io/github/stars/guokaigdg/naive-icons?style=flat-square&color=E9C46A" alt="GitHub stars"></a>
@@ -23,6 +23,10 @@
 </p>
 
 <p align="center">
+<a href="https://atomgit.com/guokaigdg/naive-icons"><img alt="AtomGit G-Star" src="https://atomgit.com/guokaigdg/naive-icons/star/new_badge.svg"></a>
+</p>
+
+<p align="center">
   <b>🤖 AI Agent Skill</b> — <code>npx skills add guokaigdg/naive-icons</code> &nbsp;·&nbsp; <a href="#ai-agent-skill">See details &rarr;</a>
 </p>
 
@@ -32,7 +36,7 @@
 </h2>
 
 - 945 icons across 20 categories — interface, actions, nature, animals, food, transport, emoji and more
-- Every icon ships as both an SVG file and a React TSX component
+- Every icon ships as an SVG file plus React and Vue 3 components
 - Full TypeScript types plus helpers: `scaledStroke`, `createIcon`, `iconNames` and more
 - Tree-shakeable imports, `currentColor` support, and a11y titles built in
 - Official Agent Skill: one command lets your AI agent pick icons by meaning and emit code
@@ -165,7 +169,7 @@ Every component extends native `SVGProps<SVGSVGElement>` — pass any SVG attrib
     Using the SVG Directly
 </h2>
 
-Not using React? Use the self-contained SVGs in `svg/` — no external references.
+Using another framework? Use the self-contained SVGs in `svg/` — no external references.
 
 ```html
 <img src="naive-icons/svg/home.svg" width="24" height="24" alt="Home" />

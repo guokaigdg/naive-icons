@@ -8,7 +8,7 @@
   <img src="assets/logo.svg" alt="Naive Icons" width="132" height="132">
 </p>
 
-<p align="center">手绘 naive folk art 风格的 SVG 图标库，为 React 与 TypeScript 打造</p>
+<p align="center">手绘 naive folk art 风格的 SVG 图标库，支持 React、Vue 与 TypeScript</p>
 
 <p align="center">
   <a href="https://github.com/guokaigdg/naive-icons/stargazers"><img src="https://img.shields.io/github/stars/guokaigdg/naive-icons?style=flat-square&color=E9C46A" alt="GitHub stars"></a>
@@ -23,6 +23,10 @@
 </p>
 
 <p align="center">
+<a href="https://atomgit.com/guokaigdg/naive-icons"><img alt="AtomGit G-Star" src="https://atomgit.com/guokaigdg/naive-icons/star/new_badge.svg"></a>
+</p>
+
+<p align="center">
   <b>🤖 AI Agent Skill</b> — <code>npx skills add guokaigdg/naive-icons</code> &nbsp;·&nbsp; <a href="#ai-agent-skill">看详情 &rarr;</a>
 </p>
 
@@ -32,7 +36,7 @@
 </h2>
 
 - 945 枚图标，覆盖 20 个分类——界面、操作、自然、动物、食物、交通、表情等
-- 每枚图标同时提供 SVG 源文件与 React TSX 组件
+- 每枚图标同时提供 SVG 源文件、React 与 Vue 3 组件
 - 完整 TypeScript 类型，并导出 `scaledStroke`、`createIcon`、`iconNames` 等工具
 - 支持按需引入、`currentColor` 跟随文字色，内置无障碍标题
 - 官方 Agent Skill：一条命令装好，AI 助手即可按语义挑图标、生成代码
@@ -162,7 +166,7 @@ import { HomeIcon } from 'naive-icons/icons/HomeIcon';
     直接使用 SVG
 </h2>
 
-非 React 项目可直用 `svg/` 下的源文件，全部自包含、无外部引用。
+用其他框架的项目可直用 `svg/` 下的源文件，全部自包含、无外部引用。
 
 ```html
 <img src="naive-icons/svg/home.svg" width="24" height="24" alt="首页" />
