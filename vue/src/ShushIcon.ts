@@ -15,7 +15,7 @@ export const ShushIcon = defineComponent({
       children.push(h('circle', { cx: '30', cy: '20', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '30', r: '3', fill: '#2A2A2A' }));
       children.push(h('rect', { x: '21', y: '31', width: '6', height: '9', rx: '3', fill: '#F4A6A4' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

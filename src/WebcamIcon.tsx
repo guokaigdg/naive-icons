@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const WebcamIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -22,7 +22,7 @@ export const WebcamIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 <circle cx="24" cy="20" r="11" fill="#264653"/>
 <circle cx="24" cy="20" r="5" fill="#FAEDCD" stroke="none"/>
 <circle cx="24" cy="20" r="2" fill="#2A2A2A" stroke="none"/>
-<path d="M24 31 L24 38 M10 38 L38 38" stroke="#2A2A2A" fill="none"/>
+<path d="M24 31 L24 38 M10 38 L38 38" stroke={props.color ?? '#2A2A2A'} fill="none"/>
 
     </svg>
   );

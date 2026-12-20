@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const RopeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -19,11 +19,11 @@ export const RopeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<ellipse cx="24" cy="19" rx="15" ry="7" stroke="#2A2A2A" strokeWidth={sw(8.5)} fill="none"/>
+<ellipse cx="24" cy="19" rx="15" ry="7" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(8.5)} fill="none"/>
 <ellipse cx="24" cy="19" rx="15" ry="7" stroke="#8B5E3C" strokeWidth={sw(5)} fill="none"/>
-<ellipse cx="24" cy="28" rx="15" ry="7" stroke="#2A2A2A" strokeWidth={sw(8.5)} fill="none"/>
+<ellipse cx="24" cy="28" rx="15" ry="7" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(8.5)} fill="none"/>
 <ellipse cx="24" cy="28" rx="15" ry="7" stroke="#8B5E3C" strokeWidth={sw(5)} fill="none"/>
-<path d="M37 31 C 40 33 40 37 38 39" stroke="#2A2A2A" strokeWidth={sw(8.5)} fill="none"/>
+<path d="M37 31 C 40 33 40 37 38 39" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(8.5)} fill="none"/>
 <path d="M37 31 C 40 33 40 37 38 39" stroke="#8B5E3C" strokeWidth={sw(5)} fill="none"/>
 
     </svg>

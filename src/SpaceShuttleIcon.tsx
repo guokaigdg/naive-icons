@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const SpaceShuttleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -23,7 +23,7 @@ export const SpaceShuttleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
 <path d="M21.5 11 C 22.3 7.5 23.2 5.8 24 5.5 C 24.8 5.8 25.7 7.5 26.5 11 Z" fill="#2A2A2A"/>
 <path d="M20.5 25 L10 37 L20.5 35 Z" fill="#E76F51"/>
 <path d="M27.5 25 L38 37 L27.5 35 Z" fill="#E76F51"/>
-<path d="M24 21 V32" stroke="#2A2A2A" strokeWidth={sw(2.2)} fill="none"/>
+<path d="M24 21 V32" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.2)} fill="none"/>
 <circle cx="24" cy="18" r="1.6" fill="#2A9D8F" stroke="none"/>
 
     </svg>

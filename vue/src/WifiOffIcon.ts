@@ -14,8 +14,8 @@ export const WifiOffIcon = defineComponent({
       children.push(h('path', { d: 'M9 21 A 19 19 0 0 1 39 21', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M15 28 A 11.5 11.5 0 0 1 33 28', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '35', r: '4', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M8 40 L40 8', stroke: '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M8 40 L40 8', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

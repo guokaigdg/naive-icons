@@ -15,7 +15,7 @@ export const QueueIcon = defineComponent({
       children.push(h('rect', { x: '19', y: '17', width: '10', height: '14', rx: '2', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '31', y: '17', width: '10', height: '14', rx: '2', fill: '#E76F51' }));
       children.push(h('path', { d: 'M10 22 H14 M10 26 H14 M22 22 H26 M22 26 H26 M34 22 H38 M34 26 H38', stroke: '#FFFFFF', 'stroke-width': sw(1.8), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

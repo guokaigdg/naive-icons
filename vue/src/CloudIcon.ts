@@ -13,7 +13,7 @@ export const CloudIcon = defineComponent({
       children.push(h('path', { d: 'M14 30 C 8 30 6 22 12 20 C 12 14 20 12 24 16 C 28 10 38 14 36 22 C 42 22 42 30 36 30 Z', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '20', cy: '24', r: '1.5', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '28', cy: '24', r: '1.5', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,8 +14,8 @@ export const NeutralIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '18', cy: '20', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '30', cy: '20', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M18 31 L30 31', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M18 31 L30 31', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

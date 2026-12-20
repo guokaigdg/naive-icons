@@ -17,7 +17,7 @@ export const CottageIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '28', r: '4', fill: '#264653' }));
       children.push(h('path', { d: 'M24 24.6 L24 31.4 M20.6 28 L27.4 28', stroke: '#FAEDCD', 'stroke-width': sw(1.6), fill: 'none' }));
       children.push(h('rect', { x: '17', y: '31', width: '7', height: '10', fill: '#8B5E3C' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

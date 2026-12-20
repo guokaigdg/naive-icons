@@ -20,9 +20,9 @@ export const CactusIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '12.82', r: '2.43', fill: '#F4A6A4', stroke: 'none' }));
       children.push(h('circle', { cx: '23.03', cy: '20.11', r: '1.26', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '25.95', cy: '20.11', r: '1.26', fill: '#2A2A2A' }));
-      children.push(h('path', { d: 'M23.03 23.03 Q 24.49 24.49 25.95 23.03', stroke: '#2A2A2A', fill: 'none', 'stroke-width': sw(1.5) }));
+      children.push(h('path', { d: 'M23.03 23.03 Q 24.49 24.49 25.95 23.03', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.5) }));
       children.push(h('path', { d: 'M14.28 43.45 L33.73 43.45', stroke: '#8B5E3C', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

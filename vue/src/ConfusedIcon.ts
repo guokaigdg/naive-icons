@@ -14,9 +14,9 @@ export const ConfusedIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '18', cy: '22', r: '1.7', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '30', cy: '22', r: '1.7', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M13 16 L21 19 M35 16 L27 19', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M18 33 C22 30 26 36 30 33', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M13 16 L21 19 M35 16 L27 19', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M18 33 C22 30 26 36 30 33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

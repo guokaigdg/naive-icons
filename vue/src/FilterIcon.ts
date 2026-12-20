@@ -12,7 +12,7 @@ export const FilterIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M6 8 L42 8 L29 23 L29 41 L19 34 L19 23 Z', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M6 8 L42 8 L38 14 L10 14 Z', fill: '#FAEDCD' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

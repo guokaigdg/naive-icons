@@ -16,7 +16,7 @@ export const FileCodeIcon = defineComponent({
       children.push(h('path', { d: 'M20 24 L16 29 L20 34', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M28 24 L32 29 L28 34', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M26 22 L22 36', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

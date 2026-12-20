@@ -15,7 +15,7 @@ export const YogaIcon = defineComponent({
       children.push(h('ellipse', { cx: '34', cy: '29', rx: '1.8', ry: '3.5', fill: '#E76F51', stroke: 'none' }));
       children.push(h('rect', { x: '8', y: '9', width: '12', height: '9', rx: '2', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '18', y: '20', width: '4', height: '18', rx: '1', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

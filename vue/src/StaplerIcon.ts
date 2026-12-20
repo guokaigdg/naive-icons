@@ -13,7 +13,7 @@ export const StaplerIcon = defineComponent({
       children.push(h('rect', { x: '6', y: '29', width: '32', height: '8', rx: '3', fill: '#264653' }));
       children.push(h('path', { d: 'M10 29 L36 15 L39 20 L13 34 Z', fill: '#E76F51' }));
       children.push(h('circle', { cx: '37', cy: '29', r: '3', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

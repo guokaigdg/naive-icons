@@ -17,7 +17,7 @@ export const FireTruckIcon = defineComponent({
       children.push(h('path', { d: 'M12 12 V18 M20 12 V18 M28 12 V18 M36 12 V18', stroke: '#264653', 'stroke-width': sw(2.5) }));
       children.push(h('circle', { cx: '14', cy: '36', r: '4.5', fill: '#264653' }));
       children.push(h('circle', { cx: '34', cy: '36', r: '4.5', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -18,7 +18,7 @@ export const ClownIcon = defineComponent({
       children.push(h('circle', { cx: '19', cy: '22', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '29', cy: '22', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('path', { d: 'M16.5 30.5 C 19 37 29 37 31.5 30.5', stroke: '#E76F51', 'stroke-width': sw(3.2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

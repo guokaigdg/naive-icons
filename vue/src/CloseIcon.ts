@@ -14,7 +14,7 @@ export const CloseIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M17 17 L 31 31', stroke: '#E76F51', 'stroke-width': sw(4.5) }));
       children.push(h('path', { d: 'M31 17 L 17 31', stroke: '#E76F51', 'stroke-width': sw(4.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

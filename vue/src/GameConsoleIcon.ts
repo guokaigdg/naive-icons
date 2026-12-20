@@ -17,7 +17,7 @@ export const GameConsoleIcon = defineComponent({
       children.push(h('circle', { cx: '36', cy: '21.5', r: '2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '30', y: '30', width: '4.5', height: '3', rx: '1', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '36', y: '30', width: '4.5', height: '3', rx: '1', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -11,12 +11,12 @@ export const MaximizeIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 16 L6 6 L16 6', fill: 'none', stroke: '#2A2A2A', 'stroke-width': sw(4.5) }));
-      children.push(h('path', { d: 'M32 6 L42 6 L42 16', fill: 'none', stroke: '#2A2A2A', 'stroke-width': sw(4.5) }));
-      children.push(h('path', { d: 'M42 32 L42 42 L32 42', fill: 'none', stroke: '#2A2A2A', 'stroke-width': sw(4.5) }));
-      children.push(h('path', { d: 'M16 42 L6 42 L6 32', fill: 'none', stroke: '#2A2A2A', 'stroke-width': sw(4.5) }));
+      children.push(h('path', { d: 'M6 16 L6 6 L16 6', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5) }));
+      children.push(h('path', { d: 'M32 6 L42 6 L42 16', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5) }));
+      children.push(h('path', { d: 'M42 32 L42 42 L32 42', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5) }));
+      children.push(h('path', { d: 'M16 42 L6 42 L6 32', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5) }));
       children.push(h('circle', { cx: '24', cy: '24', r: '3', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

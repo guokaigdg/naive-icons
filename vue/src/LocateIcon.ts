@@ -14,11 +14,11 @@ export const LocateIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '13', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '24', cy: '24', r: '7', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '24', r: '2.5', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 6 L24 11', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M24 37 L24 42', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M6 24 L11 24', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M37 24 L42 24', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 6 L24 11', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M24 37 L24 42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M6 24 L11 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M37 24 L42 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

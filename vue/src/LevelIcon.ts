@@ -13,7 +13,7 @@ export const LevelIcon = defineComponent({
       children.push(h('rect', { x: '6', y: '20', width: '36', height: '8', rx: '2', fill: '#E9C46A' }));
       children.push(h('rect', { x: '20', y: '22', width: '10', height: '4', rx: '2', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('circle', { cx: '25', cy: '24', r: '1.5', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

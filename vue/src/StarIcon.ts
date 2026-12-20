@@ -13,7 +13,7 @@ export const StarIcon = defineComponent({
       children.push(h('path', { d: 'M24 6 L29 18 L42 19 L32 28 L35 41 L24 34 L13 41 L16 28 L6 19 L19 18 Z', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '20', cy: '22', r: '1.3', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '28', cy: '22', r: '1.3', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

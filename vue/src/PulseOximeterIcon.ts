@@ -15,7 +15,7 @@ export const PulseOximeterIcon = defineComponent({
       children.push(h('rect', { x: '16', y: '18', width: '16', height: '8', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M19 22 L23 22 L25 19 L27 22', stroke: '#E76F51', 'stroke-width': sw(1.8), fill: 'none' }));
       children.push(h('path', { d: 'M18 32 L18 38 M30 32 L30 38', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

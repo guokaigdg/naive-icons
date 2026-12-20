@@ -18,7 +18,7 @@ export const PeacockIcon = defineComponent({
       children.push(h('circle', { cx: '36', cy: '27', r: '2.5', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('ellipse', { cx: '24', cy: '34', rx: '5', ry: '7', fill: '#264653' }));
       children.push(h('circle', { cx: '24', cy: '27', r: '3.5', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

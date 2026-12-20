@@ -17,7 +17,7 @@ export const TreadmillIcon = defineComponent({
       children.push(h('path', { d: 'M26 9 H42 L40 17 H28 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M30 13 H39', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M28 17 L19 21', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

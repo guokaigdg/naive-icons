@@ -17,7 +17,7 @@ export const ElephantIcon = defineComponent({
       children.push(h('path', { d: 'M24 30 C24 36 22 40 28 41 C31 41 32 39 32 37', stroke: '#264653', 'stroke-width': sw(5), fill: 'none' }));
       children.push(h('circle', { cx: '20', cy: '21', r: '1.4', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('circle', { cx: '28', cy: '21', r: '1.4', fill: '#FFFFFF', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

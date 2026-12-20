@@ -15,7 +15,7 @@ export const LionIcon = defineComponent({
       children.push(h('circle', { cx: '20', cy: '23', r: '1.3', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '28', cy: '23', r: '1.3', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('path', { d: 'M21 29 L27 29 L24 32 Z', fill: '#2A2A2A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

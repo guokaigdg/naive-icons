@@ -16,9 +16,9 @@ export const UfoIcon = defineComponent({
       children.push(h('circle', { cx: '13', cy: '26', r: '1.7', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '27.5', r: '1.7', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '35', cy: '26', r: '1.7', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 15 L24 11.5', stroke: '#2A2A2A', 'stroke-width': sw(2.4), fill: 'none' }));
+      children.push(h('path', { d: 'M24 15 L24 11.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.4), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '10.5', r: '1.5', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

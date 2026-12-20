@@ -14,7 +14,7 @@ export const BusinessCardIcon = defineComponent({
       children.push(h('rect', { x: '5', y: '13', width: '38', height: '22', rx: '3', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '15', cy: '24', r: '4', fill: '#E76F51' }));
       children.push(h('path', { d: 'M23 20 L37 20 M23 25 L35 25 M23 30 L30 30', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

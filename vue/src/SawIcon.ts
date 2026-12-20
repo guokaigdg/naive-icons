@@ -13,8 +13,8 @@ export const SawIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M8 26 L32 18 L34 18 L34 32 L8 30 Z', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '34', y: '16', width: '8', height: '18', rx: '3', fill: '#8B5E3C', stroke: 'none' }));
-      children.push(h('path', { d: 'M10 30 L14 26 L18 30 L22 26 L26 29 L30 26', stroke: '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M10 30 L14 26 L18 30 L22 26 L26 29 L30 26', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

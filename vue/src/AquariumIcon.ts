@@ -22,7 +22,7 @@ export const AquariumIcon = defineComponent({
       children.push(h('circle', { cx: '34', cy: '18', r: '1.5', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('circle', { cx: '36', cy: '15', r: '1.2', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('path', { d: 'M8 13 L40 13', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

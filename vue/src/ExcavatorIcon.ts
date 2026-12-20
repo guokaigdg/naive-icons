@@ -17,7 +17,7 @@ export const ExcavatorIcon = defineComponent({
       children.push(h('path', { d: 'M30 22 L39 13', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M39 13 L43 27', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M43 27 L38 34 L34 30 L39 26 Z', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

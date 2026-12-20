@@ -16,7 +16,7 @@ export const GuitarIcon = defineComponent({
       children.push(h('path', { d: 'M19 6.5 H16.5 M29 6.5 H31.5', 'stroke-width': sw(2.2), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '32', r: '3.4', fill: '#264653', stroke: 'none' }));
       children.push(h('rect', { x: '21', y: '38', width: '6', height: '2.6', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

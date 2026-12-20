@@ -13,10 +13,10 @@ export const KeyIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '14.4', cy: '24', r: '9.6', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '14.4', cy: '24', r: '3.84', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M24 24 L41.28 24', stroke: '#2A2A2A', 'stroke-width': sw(4) }));
-      children.push(h('path', { d: 'M29.76 24 L29.76 29.76', stroke: '#2A2A2A', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M35.52 24 L35.52 29.76', stroke: '#2A2A2A', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 24 L41.28 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M29.76 24 L29.76 29.76', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M35.52 24 L35.52 29.76', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

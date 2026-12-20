@@ -17,7 +17,7 @@ export const CourthouseIcon = defineComponent({
       children.push(h('path', { d: 'M19 38 L19 30 C19 26 29 26 29 30 L29 38', fill: '#264653', stroke: 'none' }));
       children.push(h('path', { d: 'M7 38 L41 38', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M11 41 L37 41', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

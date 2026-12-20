@@ -11,13 +11,13 @@ export const TelescopeIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M9 25.5 L33 13', stroke: '#2A2A2A', 'stroke-width': sw(10), fill: 'none' }));
+      children.push(h('path', { d: 'M9 25.5 L33 13', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(10), fill: 'none' }));
       children.push(h('path', { d: 'M9 25.5 L33 13', stroke: '#264653', 'stroke-width': sw(5.5), fill: 'none' }));
       children.push(h('circle', { cx: '34.5', cy: '12', r: '5', fill: '#2A9D8F', 'stroke-width': sw(3) }));
       children.push(h('circle', { cx: '7.5', cy: '26.5', r: '3.2', fill: '#E9C46A', 'stroke-width': sw(2.6) }));
       children.push(h('path', { d: 'M22 19 L12 42 M22 19 L32 42 M22 19 V30', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M8 43 H38', 'stroke-width': sw(2.6), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

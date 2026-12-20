@@ -12,9 +12,9 @@ export const PlusIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M24 15 L 24 33', stroke: '#2A2A2A', 'stroke-width': sw(4.5) }));
-      children.push(h('path', { d: 'M15 24 L 33 24', stroke: '#2A2A2A', 'stroke-width': sw(4.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 15 L 24 33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5) }));
+      children.push(h('path', { d: 'M15 24 L 33 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -16,9 +16,9 @@ export const YachtIcon = defineComponent({
       children.push(h('rect', { x: '15', y: '20', width: '16', height: '9', rx: '2', fill: '#264653' }));
       children.push(h('rect', { x: '17.5', y: '22.5', width: '4', height: '3.5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '23', y: '22.5', width: '4', height: '3.5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 20 L24 12', stroke: '#2A2A2A', 'stroke-width': sw(2.8), fill: 'none' }));
+      children.push(h('path', { d: 'M24 20 L24 12', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.8), fill: 'none' }));
       children.push(h('path', { d: 'M24 12 L33 14.5 L24 17 Z', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

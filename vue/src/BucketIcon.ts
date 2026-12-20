@@ -14,7 +14,7 @@ export const BucketIcon = defineComponent({
       children.push(h('path', { d: 'M9 16 L39 16 L35 41 L13 41 Z', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M12 16 C12 6 36 6 36 16', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M9 24 L39 24', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

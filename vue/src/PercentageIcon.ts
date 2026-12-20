@@ -14,7 +14,7 @@ export const PercentageIcon = defineComponent({
       children.push(h('path', { d: 'M11 37 L37 11', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('circle', { cx: '15', cy: '15', r: '5', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '33', cy: '33', r: '5', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

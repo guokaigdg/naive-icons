@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const FoodProcessorIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -27,7 +27,7 @@ export const FoodProcessorIcon = forwardRef<SVGSVGElement, IconProps>((props, re
 <path d="M33 21 C 35.8 21.4 36.8 23.6 36.4 26.2" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
 <rect x="12.6" y="13.4" width="22.8" height="4.4" rx="2.2" fill="#E9C46A"/>
 <rect x="19.6" y="9" width="7.2" height="5" rx="2.1" fill="#FAEDCD"/>
-<path d="M22.4 19.4 V 27.4 M 22.4 23.4 L 26.4 25.8" stroke="#2A2A2A" strokeWidth={sw(1.6)} fill="none"/>
+<path d="M22.4 19.4 V 27.4 M 22.4 23.4 L 26.4 25.8" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(1.6)} fill="none"/>
 <path d="M17.4 25.4 C 18.6 26.6 19.8 27.2 21 27.4" stroke="#2A9D8F" strokeWidth={sw(1.6)} fill="none"/>
 
     </svg>

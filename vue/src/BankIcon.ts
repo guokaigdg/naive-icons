@@ -13,9 +13,9 @@ export const BankIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M8 18 L24 8 L40 18 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M10 20 L38 20 L38 38 L10 38 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M15 24 L15 34 M21 24 L21 34 M27 24 L27 34 M33 24 L33 34', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M7 40 L41 40', stroke: '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M15 24 L15 34 M21 24 L21 34 M27 24 L27 34 M33 24 L33 34', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M7 40 L41 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

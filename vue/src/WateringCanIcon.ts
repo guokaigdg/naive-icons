@@ -17,7 +17,7 @@ export const WateringCanIcon = defineComponent({
       children.push(h('ellipse', { cx: '41', cy: '20', rx: '3.5', ry: '2.5', fill: '#264653', stroke: 'none' }));
       children.push(h('circle', { cx: '40', cy: '20', r: '1', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '42', cy: '20', r: '1', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

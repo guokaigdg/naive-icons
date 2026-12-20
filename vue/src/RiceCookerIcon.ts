@@ -16,7 +16,7 @@ export const RiceCookerIcon = defineComponent({
       children.push(h('path', { d: 'M8 22 L40 22', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M15 32 L26 32', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('circle', { cx: '33', cy: '32', r: '2.5', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,8 +14,8 @@ export const SubwayIcon = defineComponent({
       children.push(h('rect', { x: '14', y: '12', width: '20', height: '12', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '16', cy: '30', r: '2', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '32', cy: '30', r: '2', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M14 36 L10 42 M34 36 L38 42', stroke: '#2A2A2A', fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M14 36 L10 42 M34 36 L38 42', stroke: props.color ?? '#2A2A2A', fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

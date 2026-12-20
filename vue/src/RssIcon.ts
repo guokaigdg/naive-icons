@@ -14,7 +14,7 @@ export const RssIcon = defineComponent({
       children.push(h('circle', { cx: '12', cy: '37', r: '3.5', fill: '#E76F51', stroke: 'none' }));
       children.push(h('path', { d: 'M12 26 A11 11 0 0 1 23 37', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M12 14 A23 23 0 0 1 35 37', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

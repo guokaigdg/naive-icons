@@ -16,8 +16,8 @@ export const BlushIcon = defineComponent({
       children.push(h('circle', { cx: '30', cy: '20', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '14', cy: '28', r: '4', fill: '#F4A6A4', stroke: 'none' }));
       children.push(h('circle', { cx: '34', cy: '28', r: '4', fill: '#F4A6A4', stroke: 'none' }));
-      children.push(h('path', { d: 'M19 28 C21 32 27 32 29 28', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M19 28 C21 32 27 32 29 28', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

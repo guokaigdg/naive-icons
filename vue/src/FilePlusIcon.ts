@@ -14,7 +14,7 @@ export const FilePlusIcon = defineComponent({
       children.push(h('path', { d: 'M12 6 L12 42 L36 42 L36 18 L24 6 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M24 6 L24 18 L36 18', fill: '#F4A6A4' }));
       children.push(h('path', { d: 'M24 25 L24 34 M20 29.5 L28 29.5', stroke: '#2A9D8F', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

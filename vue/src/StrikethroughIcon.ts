@@ -13,7 +13,7 @@ export const StrikethroughIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M31 14 C28 9 18 10 18 16 C18 21 30 23 30 29 C30 35 19 36 16 31', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M12 24 L36 24', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

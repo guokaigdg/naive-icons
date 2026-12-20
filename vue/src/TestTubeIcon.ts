@@ -17,7 +17,7 @@ export const TestTubeIcon = defineComponent({
           h('rect', { x: '16.5', y: '5', width: '15', height: '4.5', rx: '2', fill: '#264653' }),
         ]),
       );
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

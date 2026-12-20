@@ -16,7 +16,7 @@ export const MedicalRecordIcon = defineComponent({
       children.push(h('rect', { x: '13', y: '13', width: '22', height: '25', rx: '2', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M24 17 V25 M20 21 H28', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M17 29.5 H31 M17 33 H27', stroke: '#264653', 'stroke-width': sw(1.8), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

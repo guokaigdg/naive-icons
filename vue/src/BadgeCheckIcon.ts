@@ -14,7 +14,7 @@ export const BadgeCheckIcon = defineComponent({
       children.push(h('path', { d: 'M17 32 L17 43 L24 38.5 L31 43 L31 32 Z', fill: '#E76F51' }));
       children.push(h('circle', { cx: '24', cy: '20', r: '13', fill: '#264653' }));
       children.push(h('path', { d: 'M18 20 L22.5 24.5 L30.5 15.5', stroke: '#E9C46A', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

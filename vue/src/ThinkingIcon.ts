@@ -14,10 +14,10 @@ export const ThinkingIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '26', r: '14', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '19', cy: '23', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '29', cy: '23', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M19 31 C22 33 26 33 29 31', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M19 31 C22 33 26 33 29 31', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '38', cy: '12', r: '3', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '33', cy: '17', r: '2', fill: '#FAEDCD' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

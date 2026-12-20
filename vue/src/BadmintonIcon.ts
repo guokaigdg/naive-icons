@@ -14,7 +14,7 @@ export const BadmintonIcon = defineComponent({
       children.push(h('path', { d: 'M14 8 H34 L31 28 H17 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M17 28 H31 C31 33 28 36 24 36 C20 36 17 33 17 28 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M24 13 V25', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -15,7 +15,7 @@ export const SunriseIcon = defineComponent({
       children.push(h('path', { d: 'M13 33 C13 26 18 22 24 22 C30 22 35 26 35 33 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M24 12 L24 16 M10 18 L13.5 21 M38 18 L34.5 21', stroke: '#E76F51', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M14 39 C18 37 21 41 25 39 C29 37 32 41 36 39', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

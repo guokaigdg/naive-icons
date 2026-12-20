@@ -19,7 +19,7 @@ export const PowerPlantIcon = defineComponent({
       children.push(h('path', { d: 'M30 41 C 29 34 31 28 34 24 H38 C 41 28 43 34 42 41 Z', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '26.5', cy: '20', r: '2.6', fill: '#FAEDCD', 'stroke-width': sw(2.4) }));
       children.push(h('circle', { cx: '34', cy: '18', r: '2.4', fill: '#FAEDCD', 'stroke-width': sw(2.4) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

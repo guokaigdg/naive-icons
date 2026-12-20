@@ -17,7 +17,7 @@ export const DentistIcon = defineComponent({
       children.push(h('rect', { x: '20', y: '30.5', width: '8', height: '10.5', fill: '#264653' }));
       children.push(h('rect', { x: '11', y: '29', width: '5.5', height: '6.5', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('rect', { x: '31.5', y: '29', width: '5.5', height: '6.5', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

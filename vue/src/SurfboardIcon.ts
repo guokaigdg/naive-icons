@@ -14,7 +14,7 @@ export const SurfboardIcon = defineComponent({
       children.push(h('ellipse', { cx: '24', cy: '24', rx: '8', ry: '18', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M24 7 L24 41', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M19 29 L29 29', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

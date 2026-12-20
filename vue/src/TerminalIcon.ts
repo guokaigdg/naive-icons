@@ -15,7 +15,7 @@ export const TerminalIcon = defineComponent({
       children.push(h('rect', { x: '9.5', y: '13.5', width: '29', height: '21', rx: '1.5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M15 21 L19 25 L15 29', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M23 30 L32 30', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

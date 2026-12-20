@@ -15,7 +15,7 @@ export const SolarPanelIcon = defineComponent({
       children.push(h('path', { d: 'M8 18 H34 M8 24 H34 M14 12 V30 M22 12 V30 M28 12 V30', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M14 30 V38 M28 30 V38', 'stroke-width': sw(3) }));
       children.push(h('circle', { cx: '38', cy: '36', r: '4', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

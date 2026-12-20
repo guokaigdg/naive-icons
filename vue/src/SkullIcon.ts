@@ -15,8 +15,8 @@ export const SkullIcon = defineComponent({
       children.push(h('circle', { cx: '19', cy: '21', r: '3.2', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '29', cy: '21', r: '3.2', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('path', { d: 'M24 26 L26 30.5 H22 Z', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M20 33.5 V38.5 M24 33.5 V38.5 M28 33.5 V38.5', stroke: '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M20 33.5 V38.5 M24 33.5 V38.5 M28 33.5 V38.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

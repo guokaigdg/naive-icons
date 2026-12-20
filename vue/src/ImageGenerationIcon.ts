@@ -16,7 +16,7 @@ export const ImageGenerationIcon = defineComponent({
       children.push(h('path', { d: 'M10 31 L18 22 L24 28 L29 23 L33 31 Z', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M37 8 V18 M32 13 H42', stroke: '#E76F51', 'stroke-width': sw(2.8), fill: 'none' }));
       children.push(h('path', { d: 'M39 26 L40.5 30 L44 31.5 L40.5 33 L39 37 L37.5 33 L34 31.5 L37.5 30 Z', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

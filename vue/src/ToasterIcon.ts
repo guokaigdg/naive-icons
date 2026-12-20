@@ -15,7 +15,7 @@ export const ToasterIcon = defineComponent({
       children.push(h('path', { d: 'M14 20 L14 10 C14 7 20 7 20 10 L20 20 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M27 20 L27 8 C27 5 33 5 33 8 L33 20 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M12 34 L36 34', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

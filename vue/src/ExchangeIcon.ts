@@ -18,7 +18,7 @@ export const ExchangeIcon = defineComponent({
       children.push(h('path', { d: 'M19 22 L29 26', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M19 22 L23 21 M19 22 L20 26', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M29 26 L25 27 M29 26 L28 22', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -13,7 +13,7 @@ export const SpoonIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('ellipse', { cx: '24', cy: '15', rx: '7', ry: '9', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M24 24 V40', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

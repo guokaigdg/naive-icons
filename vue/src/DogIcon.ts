@@ -18,7 +18,7 @@ export const DogIcon = defineComponent({
       children.push(h('circle', { cx: '18.24', cy: '24.96', r: '1.25', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '29.76', cy: '24.96', r: '1.25', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('ellipse', { cx: '24', cy: '31.68', rx: '3.84', ry: '2.88', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

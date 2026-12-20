@@ -14,7 +14,7 @@ export const CurrencyPoundIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M31 14 C27 10 20 12 20 19 L20 33', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M16 24 L30 24 M20 33 L31 33', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

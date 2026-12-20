@@ -20,7 +20,7 @@ export const RobotIcon = defineComponent({
       children.push(h('rect', { x: '15', y: '28.5', width: '18', height: '14', rx: '3', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M15 32 H9.5 V39 M33 32 H38.5 V39', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('rect', { x: '20', y: '32.5', width: '8', height: '6', rx: '1.5', fill: '#E9C46A', 'stroke-width': sw(2.2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

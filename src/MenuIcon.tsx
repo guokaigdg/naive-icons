@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const MenuIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -19,9 +19,9 @@ export const MenuIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<line x1="10" y1="15" x2="38" y2="15" stroke="#2A2A2A" strokeWidth={sw(3.5)}/>
-<line x1="10" y1="24" x2="38" y2="24" stroke="#2A2A2A" strokeWidth={sw(3.5)}/>
-<line x1="14" y1="33" x2="34" y2="33" stroke="#2A2A2A" strokeWidth={sw(3.5)}/>
+<line x1="10" y1="15" x2="38" y2="15" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
+<line x1="10" y1="24" x2="38" y2="24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
+<line x1="14" y1="33" x2="34" y2="33" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
 
     </svg>
   );
@@ -30,4 +30,3 @@ export const MenuIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 MenuIcon.displayName = 'MenuIcon';
 
 export default MenuIcon;
-

@@ -15,7 +15,7 @@ export const ChurchIcon = defineComponent({
       children.push(h('path', { d: 'M10 26 L24 12 L38 26 Z', fill: '#E76F51' }));
       children.push(h('rect', { x: '12', y: '26', width: '24', height: '15', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M24 32 C21 32 20 34 20 37 L20 41 L28 41 L28 37 C28 34 27 32 24 32 Z', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

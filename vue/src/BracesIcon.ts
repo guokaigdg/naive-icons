@@ -12,7 +12,7 @@ export const BracesIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M18 9 C13 9 14 18 12 24 C14 30 13 39 18 39' }));
       children.push(h('path', { d: 'M30 9 C35 9 34 18 36 24 C34 30 35 39 30 39' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

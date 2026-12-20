@@ -11,10 +11,10 @@ export const HeadphonesIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 31 L 10 25 C 10 11 38 11 38 25 L 38 31', stroke: '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('path', { d: 'M10 31 L 10 25 C 10 11 38 11 38 25 L 38 31', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('rect', { x: '6', y: '27', width: '8', height: '12', rx: '3.5', fill: '#E76F51' }));
       children.push(h('rect', { x: '34', y: '27', width: '8', height: '12', rx: '3.5', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

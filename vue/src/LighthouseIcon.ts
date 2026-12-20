@@ -15,7 +15,7 @@ export const LighthouseIcon = defineComponent({
       children.push(h('path', { d: 'M19 26 H29 M18 34 H30', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('rect', { x: '18', y: '8', width: '12', height: '8', rx: '2', fill: '#E76F51' }));
       children.push(h('path', { d: 'M14 12 L18 10 M34 12 L30 10', stroke: '#E9C46A', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

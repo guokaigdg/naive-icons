@@ -17,7 +17,7 @@ export const JellyfishIcon = defineComponent({
       children.push(h('path', { d: 'M31 29 C 32 34 29 37 31 42', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('circle', { cx: '19', cy: '21', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '29', cy: '21', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -11,11 +11,11 @@ export const SunglassesIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 18 L40 18', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M8 18 L40 18', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M8 18 L8 23 C8 29 12 32 16 32 C20 32 21.5 28 21.5 23 L21.5 18 Z', fill: '#264653' }));
       children.push(h('path', { d: 'M40 18 L40 23 C40 29 36 32 32 32 C28 32 26.5 28 26.5 23 L26.5 18 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M24 18 L24 21', stroke: '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 18 L24 21', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

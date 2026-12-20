@@ -13,7 +13,7 @@ export const StopSignIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M18 6 L30 6 L42 18 L42 30 L30 42 L18 42 L6 30 L6 18 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M14 24 L34 24', stroke: '#FFFFFF', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

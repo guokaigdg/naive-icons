@@ -18,7 +18,7 @@ export const ForestIcon = defineComponent({
       children.push(h('rect', { x: '23', y: '34', width: '4', height: '5', fill: '#8B5E3C', stroke: 'none' }));
       children.push(h('rect', { x: '34', y: '34', width: '4', height: '5', fill: '#8B5E3C', stroke: 'none' }));
       children.push(h('path', { d: 'M6 40 H42', stroke: '#8B5E3C', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

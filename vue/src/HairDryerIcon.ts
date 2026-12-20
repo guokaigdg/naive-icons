@@ -16,7 +16,7 @@ export const HairDryerIcon = defineComponent({
       children.push(h('path', { d: 'M8 18 V26', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M12 18 V26', stroke: '#FAEDCD', 'stroke-width': sw(2) }));
       children.push(h('path', { d: 'M16 18 V26', stroke: '#FAEDCD', 'stroke-width': sw(2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

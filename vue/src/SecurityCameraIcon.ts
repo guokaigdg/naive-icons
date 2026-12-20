@@ -18,7 +18,7 @@ export const SecurityCameraIcon = defineComponent({
       children.push(h('circle', { cx: '36', cy: '26', r: '3', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '36', cy: '26', r: '1.3', fill: '#264653', stroke: 'none' }));
       children.push(h('circle', { cx: '19', cy: '21', r: '1.1', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

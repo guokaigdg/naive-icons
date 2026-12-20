@@ -16,7 +16,7 @@ export const CastIcon = defineComponent({
       children.push(h('path', { d: 'M8 27 A 13 13 0 0 1 21 40', stroke: '#2A9D8F', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('path', { d: 'M8 20 A 20 20 0 0 1 28 40', stroke: '#2A9D8F', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('circle', { cx: '8', cy: '40', r: '2.2', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -15,7 +15,7 @@ export const RocketIcon = defineComponent({
       children.push(h('path', { d: 'M14 28 L8 34 L8 40 L14 36 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M34 28 L40 34 L40 40 L34 36 Z', fill: '#E76F51' }));
       children.push(h('circle', { cx: '24', cy: '20', r: '5', fill: '#2A9D8F' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

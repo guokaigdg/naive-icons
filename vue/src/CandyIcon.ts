@@ -15,7 +15,7 @@ export const CandyIcon = defineComponent({
       children.push(h('path', { d: 'M15 24 L6 17 L8 24 L6 31 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M33 24 L42 17 L40 24 L42 31 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M19 19 L29 29 M19 29 L29 19', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

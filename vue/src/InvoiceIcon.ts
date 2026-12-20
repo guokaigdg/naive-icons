@@ -12,10 +12,10 @@ export const InvoiceIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M11 5 L30 5 L37 12 L37 42 L11 42 Z', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M30 5 L30 12 L37 12', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M30 5 L30 12 L37 12', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M16 18 L32 18 M16 24 L32 24 M16 30 L26 30', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '31', cy: '36', r: '4', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

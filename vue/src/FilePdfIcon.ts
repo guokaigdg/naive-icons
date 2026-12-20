@@ -15,7 +15,7 @@ export const FilePdfIcon = defineComponent({
       children.push(h('path', { d: 'M24 6 L24 18 L36 18', fill: '#F4A6A4' }));
       children.push(h('rect', { x: '16', y: '23', width: '16', height: '13', rx: '2', fill: '#E76F51', stroke: 'none' }));
       children.push(h('path', { d: 'M20 33 L20 25.5 L25 25.5 C28.2 25.5 28.2 30 25 30 L20 30', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -18,7 +18,7 @@ export const ScrewIcon = defineComponent({
       children.push(h('path', { d: 'M17.5 9.5 H30.5', stroke: '#264653', 'stroke-width': sw(2.4), fill: 'none' }));
       children.push(h('path', { d: 'M24 6.5 V12.5', stroke: '#264653', 'stroke-width': sw(2.4), fill: 'none' }));
       children.push(h('path', { d: 'M22.8 17 V31', stroke: '#FAEDCD', 'stroke-width': sw(1.6), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

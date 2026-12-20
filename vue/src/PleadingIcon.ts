@@ -18,9 +18,9 @@ export const PleadingIcon = defineComponent({
       children.push(h('circle', { cx: '31', cy: '22.5', r: '2.2', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '18.2', cy: '21.2', r: '0.9', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('circle', { cx: '32.2', cy: '21.2', r: '0.9', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('path', { d: 'M12 15 C14 12.5 18 12.5 20 14 M28 14 C30 12.5 34 12.5 36 15', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M21 33 C23 31.5 25 31.5 27 33', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M12 15 C14 12.5 18 12.5 20 14 M28 14 C30 12.5 34 12.5 36 15', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M21 33 C23 31.5 25 31.5 27 33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

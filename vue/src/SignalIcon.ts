@@ -16,7 +16,7 @@ export const SignalIcon = defineComponent({
       children.push(h('circle', { cx: '15', cy: '35', r: '1.7', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M28 14 A 12 12 0 0 1 28 34', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('path', { d: 'M34 8 A 20 20 0 0 1 34 40', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -13,8 +13,8 @@ export const PharmacyIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '10', y: '10', width: '28', height: '30', rx: '3', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M24 16 L24 30 M17 23 L31 23', stroke: '#588157', 'stroke-width': sw(5), fill: 'none' }));
-      children.push(h('path', { d: 'M8 40 L40 40', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M8 40 L40 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

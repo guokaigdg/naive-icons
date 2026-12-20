@@ -13,7 +13,7 @@ export const SinkIcon = defineComponent({
       children.push(h('path', { d: 'M5 22 H43 C43 31 36 36 24 36 C12 36 5 31 5 22 Z', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M24 22 V14 C24 11 29 11 29 15', fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '30', r: '2.5', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

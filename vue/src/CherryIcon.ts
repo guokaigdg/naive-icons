@@ -19,7 +19,7 @@ export const CherryIcon = defineComponent({
       children.push(h('circle', { cx: '33', cy: '35', r: '8', fill: '#E76F51' }));
       children.push(h('circle', { cx: '11', cy: '30', r: '2', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('circle', { cx: '30', cy: '32', r: '2', fill: '#FFFFFF', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

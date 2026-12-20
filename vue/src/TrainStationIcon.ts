@@ -17,7 +17,7 @@ export const TrainStationIcon = defineComponent({
       children.push(h('path', { d: 'M24 24 V21 M24 24 H27', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('rect', { x: '18', y: '31', width: '12', height: '9', fill: '#264653', stroke: 'none' }));
       children.push(h('path', { d: 'M8 40 H40', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const MushroomIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -26,7 +26,7 @@ export const MushroomIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
 <path d="M18 26 L 18 37 C 18 41 30 41 30 37 L 30 26 Z" fill="#FAEDCD"/>
 <circle cx="22" cy="31" r="1.4" fill="#2A2A2A"/>
 <circle cx="26" cy="31" r="1.4" fill="#2A2A2A"/>
-<path d="M22 34 Q 24 36 26 34" stroke="#2A2A2A" fill="none" strokeWidth={sw(1.8)}/>
+<path d="M22 34 Q 24 36 26 34" stroke={props.color ?? '#2A2A2A'} fill="none" strokeWidth={sw(1.8)}/>
 <path d="M10 42 L38 42" stroke="#588157" strokeWidth={sw(3)}/>
 
     </svg>
@@ -36,4 +36,3 @@ export const MushroomIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
 MushroomIcon.displayName = 'MushroomIcon';
 
 export default MushroomIcon;
-

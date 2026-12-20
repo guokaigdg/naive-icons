@@ -19,7 +19,7 @@ export const ShowerIcon = defineComponent({
       children.push(h('path', { d: 'M24 25 V29', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M28 25 V33', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M32 25 V29', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

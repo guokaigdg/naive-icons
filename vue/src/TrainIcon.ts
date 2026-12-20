@@ -22,7 +22,7 @@ export const TrainIcon = defineComponent({
       children.push(h('circle', { cx: '13.7', cy: '38.99', r: '1.4', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '38.99', r: '1.4', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '34.3', cy: '38.99', r: '1.4', fill: '#2A2A2A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

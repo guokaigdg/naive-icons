@@ -112,3 +112,11 @@ describe('createIcon 的 displayName', () => {
     );
   });
 });
+
+it('内置与自建图标都尊重 aria-labelledby 和显式 aria-hidden', () => {
+  for (const Icon of [HomeIcon, createIcon('example', <path />)]) {
+    const label = { 'aria-labelledby': 'caption' };
+    expect(render(Icon, label).props['aria-hidden']).toBeUndefined();
+    expect(render(Icon, { ...label, 'aria-hidden': true }).props['aria-hidden']).toBe(true);
+  }
+});

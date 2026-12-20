@@ -16,7 +16,7 @@ export const EggplantIcon = defineComponent({
       children.push(h('path', { d: 'M22 13 C 25 11.5 28.5 11.5 31.5 13.5 C 29 15.5 27 19 26 22 C 24.5 18.5 23.5 15.5 22 13 Z', fill: '#588157' }));
       children.push(h('path', { d: 'M17 26 C 19 22 23 20 27 20', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('circle', { cx: '20', cy: '31', r: '1.3', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

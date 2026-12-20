@@ -16,7 +16,7 @@ export const MailQuestionIcon = defineComponent({
       children.push(h('circle', { cx: '35', cy: '34', r: '5.5', fill: '#E76F51' }));
       children.push(h('path', { d: 'M33 32.5 C33 30.5 37 30.5 37 32.5 C37 34 35 34 35 35', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('circle', { cx: '35', cy: '37', r: '1.2', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

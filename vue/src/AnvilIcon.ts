@@ -13,7 +13,7 @@ export const AnvilIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M8 16 L40 16 L36 24 L30 24 L32 32 L16 32 L18 24 L12 24 Z', fill: '#264653' }));
       children.push(h('path', { d: 'M7 38 L41 38', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

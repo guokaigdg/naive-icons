@@ -14,7 +14,7 @@ export const UserMinusIcon = defineComponent({
       children.push(h('circle', { cx: '19', cy: '16', r: '8', fill: '#264653' }));
       children.push(h('path', { d: 'M5 42 C 5 33 11 29 19 29 C 26 29 31 31 34 36 L 34 42 Z', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M32 33 L42 33', stroke: '#E76F51', 'stroke-width': sw(4.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,7 +14,7 @@ export const VideoPlusIcon = defineComponent({
       children.push(h('rect', { x: '4.8', y: '14.4', width: '26.88', height: '19.2', rx: '3.84', fill: '#264653' }));
       children.push(h('path', { d: 'M31.68 21.12 L43.2 14.4 L43.2 33.6 L31.68 26.88 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M18.24 19.2 L18.24 28.8 M13.44 24 L23.04 24', stroke: '#FAEDCD', 'stroke-width': sw(3.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

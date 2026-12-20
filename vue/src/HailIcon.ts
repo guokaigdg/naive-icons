@@ -15,7 +15,7 @@ export const HailIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '35', r: '2.5', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('circle', { cx: '34', cy: '31', r: '2.5', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('circle', { cx: '20', cy: '41', r: '2.5', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

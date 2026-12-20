@@ -14,7 +14,7 @@ export const CrownIcon = defineComponent({
       children.push(h('circle', { cx: '16', cy: '28', r: '2', fill: '#E76F51', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '28', r: '2', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('circle', { cx: '32', cy: '28', r: '2', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

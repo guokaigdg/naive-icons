@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const GoatIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -26,7 +26,7 @@ export const GoatIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 <ellipse cx="33" cy="20" rx="3" ry="2.8" fill="#FAEDCD"/>
 <circle cx="20" cy="26" r="1.5" fill="#2A2A2A" stroke="none"/>
 <circle cx="28" cy="26" r="1.5" fill="#2A2A2A" stroke="none"/>
-<path d="M22 36 L21 42 M26 36 L27 42" stroke="#2A2A2A" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M22 36 L21 42 M26 36 L27 42" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
 
     </svg>
   );

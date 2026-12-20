@@ -16,7 +16,7 @@ export const CurtainIcon = defineComponent({
       children.push(h('path', { d: 'M7 8 H41', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('circle', { cx: '7', cy: '8', r: '2.2', fill: '#E9C46A', 'stroke-width': sw(2) }));
       children.push(h('circle', { cx: '41', cy: '8', r: '2.2', fill: '#E9C46A', 'stroke-width': sw(2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

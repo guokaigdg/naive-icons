@@ -11,9 +11,9 @@ export const RedoIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 10 A 14 14 0 1 0 36.1 17', fill: 'none', stroke: '#2A2A2A', 'stroke-width': sw(4.5) }));
+      children.push(h('path', { d: 'M24 10 A 14 14 0 1 0 36.1 17', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5) }));
       children.push(h('path', { d: 'M31 10 L24 5.5 L24 14.5 Z', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

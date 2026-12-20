@@ -15,7 +15,7 @@ export const PromptIcon = defineComponent({
       children.push(h('path', { d: 'M12 20 H31', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M12 28 H22', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('rect', { x: '25', y: '24.5', width: '3.5', height: '7', rx: '1', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

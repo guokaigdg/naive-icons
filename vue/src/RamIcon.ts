@@ -18,7 +18,7 @@ export const RamIcon = defineComponent({
       children.push(h('rect', { x: '36', y: '20', width: '6.5', height: '8', rx: '1', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '7', y: '32', width: '34', height: '4.5', rx: '1', fill: '#E9C46A', 'stroke-width': sw(2) }));
       children.push(h('path', { d: 'M23.5 32 V36.5', stroke: '#264653', 'stroke-width': sw(2.2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

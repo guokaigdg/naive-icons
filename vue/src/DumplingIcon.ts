@@ -13,7 +13,7 @@ export const DumplingIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M8 32 C8 24 14 18 24 18 C34 18 40 24 40 32 C40 37 33 40 24 40 C15 40 8 37 8 32 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M12 27 L17 22 L22 25 L27 21 L33 27', stroke: '#E9C46A', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -19,7 +19,7 @@ export const FoxIcon = defineComponent({
       children.push(h('circle', { cx: '18', cy: '22', r: '1.6', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '30', cy: '22', r: '1.6', fill: '#2A2A2A' }));
       children.push(h('ellipse', { cx: '24', cy: '37.5', rx: '2.5', ry: '2', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

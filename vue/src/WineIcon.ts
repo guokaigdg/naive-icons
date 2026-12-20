@@ -14,7 +14,7 @@ export const WineIcon = defineComponent({
       children.push(h('path', { d: 'M19 6 L29 6 L29 12 C34 14 35 18 35 22 L35 42 L13 42 L13 22 C13 18 14 14 19 12 Z', fill: '#264653' }));
       children.push(h('rect', { x: '17', y: '25', width: '14', height: '10', rx: '1', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M22 30 L26 30', stroke: '#E76F51', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

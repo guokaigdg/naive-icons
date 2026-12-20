@@ -17,7 +17,7 @@ export const StampPadIcon = defineComponent({
       );
       children.push(h('rect', { x: '8', y: '26', width: '32', height: '15', rx: '3', fill: '#264653' }));
       children.push(h('rect', { x: '12', y: '30', width: '24', height: '8', rx: '1.5', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

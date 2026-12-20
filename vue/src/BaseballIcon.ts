@@ -16,7 +16,7 @@ export const BaseballIcon = defineComponent({
       children.push(h('path', { d: 'M34 12 C29 18 29 30 34 36', stroke: '#E76F51', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M14 18 L17 20 M14 24 L17 24 M14 30 L17 30', stroke: '#E76F51', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M34 18 L31 20 M34 24 L31 24 M34 30 L31 30', stroke: '#E76F51', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

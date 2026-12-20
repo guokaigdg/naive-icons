@@ -17,8 +17,8 @@ export const MonkeyIcon = defineComponent({
       children.push(h('ellipse', { cx: '24', cy: '26', rx: '7', ry: '8', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '21', cy: '24', r: '1.3', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '27', cy: '24', r: '1.3', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M21 30 C23 32 25 32 27 30', stroke: '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M21 30 C23 32 25 32 27 30', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

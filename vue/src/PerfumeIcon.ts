@@ -16,7 +16,7 @@ export const PerfumeIcon = defineComponent({
       children.push(h('rect', { x: '11', y: '16', width: '26', height: '27', rx: '6', fill: '#F4A6A4' }));
       children.push(h('rect', { x: '15', y: '22', width: '18', height: '11', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '27.5', r: '2.6', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

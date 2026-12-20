@@ -16,7 +16,7 @@ export const WashingMachineIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '26', r: '6', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('path', { d: 'M13 11 L35 11', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '33', cy: '11', r: '2', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

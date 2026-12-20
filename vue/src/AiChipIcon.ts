@@ -14,7 +14,7 @@ export const AiChipIcon = defineComponent({
       children.push(h('rect', { x: '11', y: '11', width: '26', height: '26', rx: '4', fill: '#264653' }));
       children.push(h('rect', { x: '18', y: '18', width: '12', height: '12', rx: '2', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M16 11 V6 M24 11 V6 M32 11 V6 M16 37 V42 M24 37 V42 M32 37 V42 M11 16 H6 M11 24 H6 M11 32 H6 M37 16 H42 M37 24 H42 M37 32 H42', stroke: '#8B5E3C', 'stroke-width': sw(2.2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

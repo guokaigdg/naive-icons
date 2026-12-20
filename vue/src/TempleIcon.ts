@@ -15,7 +15,7 @@ export const TempleIcon = defineComponent({
       children.push(h('rect', { x: '13', y: '26', width: '22', height: '14', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '19', y: '30', width: '10', height: '10', fill: '#264653', stroke: 'none' }));
       children.push(h('path', { d: 'M8 40 H40', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

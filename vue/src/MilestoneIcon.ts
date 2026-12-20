@@ -14,7 +14,7 @@ export const MilestoneIcon = defineComponent({
       children.push(h('path', { d: 'M24 6 L24 42', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M9 12 L33 12 L39 18 L33 24 L9 24 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M14 18 L28 18', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

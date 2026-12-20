@@ -17,7 +17,7 @@ export const AmbulanceIcon = defineComponent({
       children.push(h('circle', { cx: '34', cy: '37', r: '4', fill: '#264653' }));
       children.push(h('circle', { cx: '14', cy: '37', r: '1.3', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '34', cy: '37', r: '1.3', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

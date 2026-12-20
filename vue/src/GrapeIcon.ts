@@ -20,7 +20,7 @@ export const GrapeIcon = defineComponent({
       children.push(h('circle', { cx: '27', cy: '25', r: '4.2', fill: '#264653' }));
       children.push(h('circle', { cx: '24', cy: '31', r: '4.2', fill: '#264653' }));
       children.push(h('path', { d: 'M17 17 C 18 15 19 15 20 16', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -16,7 +16,7 @@ export const BirdIcon = defineComponent({
       children.push(h('path', { d: 'M14 24 C18 21 26 22 29 27 C25 31 18 31 14 27 Z', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '33', cy: '20', r: '1.5', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('path', { d: 'M20 38 V42 M28 37 V42', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -12,7 +12,7 @@ export const PictureInPictureIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '6', y: '9', width: '36', height: '28', rx: '2', fill: '#264653' }));
       children.push(h('rect', { x: '22', y: '22', width: '16', height: '15', rx: '1', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

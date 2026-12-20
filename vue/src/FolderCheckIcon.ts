@@ -13,7 +13,7 @@ export const FolderCheckIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M7 14 L19 14 L22 18 L41 18 L41 38 L7 38 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M15 28 L22 34 L32 24', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

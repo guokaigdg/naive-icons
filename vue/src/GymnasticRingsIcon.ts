@@ -11,11 +11,11 @@ export const GymnasticRingsIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 7 H40', stroke: '#2A2A2A', fill: 'none' }));
+      children.push(h('path', { d: 'M8 7 H40', stroke: props.color ?? '#2A2A2A', fill: 'none' }));
       children.push(h('path', { d: 'M16 7 V15 M32 7 V15', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '16', cy: '26', r: '9', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('circle', { cx: '32', cy: '26', r: '9', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

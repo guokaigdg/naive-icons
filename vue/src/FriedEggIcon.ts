@@ -12,7 +12,7 @@ export const FriedEggIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M10 26 C10 19 16 17 20 19 C22 13 30 12 33 17 C39 17 41 23 37 28 C40 33 36 39 30 38 C27 42 19 42 17 37 C11 37 9 32 10 26 Z', fill: '#FFFFFF' }));
       children.push(h('circle', { cx: '25', cy: '28', r: '7', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

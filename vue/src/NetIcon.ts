@@ -11,11 +11,11 @@ export const NetIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 9 V40 M40 9 V40', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('path', { d: 'M8 9 V40 M40 9 V40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('rect', { x: '8', y: '18', width: '32', height: '15', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M8 23.5 H40 M8 28.5 H40', stroke: '#2A2A2A', 'stroke-width': sw(1.6), fill: 'none' }));
-      children.push(h('path', { d: 'M16 18 V33 M24 18 V33 M32 18 V33', stroke: '#2A2A2A', 'stroke-width': sw(1.6), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M8 23.5 H40 M8 28.5 H40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.6), fill: 'none' }));
+      children.push(h('path', { d: 'M16 18 V33 M24 18 V33 M32 18 V33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.6), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

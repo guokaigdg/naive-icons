@@ -17,7 +17,7 @@ export const SaltShakerIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '14.8', r: '1.3', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '28', cy: '15.5', r: '1.3', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M16.5 24 L31.5 24 M17.5 30 L30.5 30', stroke: '#FFFFFF', 'stroke-width': sw(2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

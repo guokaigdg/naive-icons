@@ -13,7 +13,7 @@ export const ShirtIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M15 10 L6 16 L10 24 L15 21 L15 40 L33 40 L33 21 L38 24 L42 16 L33 10 C 30 16 18 16 15 10 Z', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M19 11 C 20 15 28 15 29 11', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

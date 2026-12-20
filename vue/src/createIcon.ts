@@ -51,7 +51,7 @@ export function createIcon(name: string, body: IconBody) {
         const children: VNode[] = [];
         if (props.title) children.push(h('title', null, props.title));
         children.push(...(Array.isArray(shape) ? shape : [shape]));
-        const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+        const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
         return h(
           'svg',
           {

@@ -16,7 +16,7 @@ export const FireStationIcon = defineComponent({
       children.push(h('rect', { x: '14', y: '26', width: '20', height: '14', fill: '#264653', stroke: 'none' }));
       children.push(h('path', { d: 'M14 31 H34 M14 36 H34', stroke: '#FAEDCD', 'stroke-width': sw(2) }));
       children.push(h('path', { d: 'M24 30 C24 27 26 26 26 28 C28 26 28 30 26 32 C24 33 24 32 24 30 Z', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

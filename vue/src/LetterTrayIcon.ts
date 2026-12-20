@@ -14,7 +14,7 @@ export const LetterTrayIcon = defineComponent({
       children.push(h('path', { d: 'M7 20 L41 20 L37 33 L11 33 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M10 29 L38 29 L35 40 L13 40 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M13 24 L35 24', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

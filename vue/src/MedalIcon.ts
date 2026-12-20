@@ -16,7 +16,7 @@ export const MedalIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '30', r: '11', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '24', cy: '30', r: '6', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
       children.push(h('circle', { cx: '24', cy: '30', r: '2.5', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

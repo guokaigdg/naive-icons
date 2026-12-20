@@ -15,7 +15,7 @@ export const FileSearchIcon = defineComponent({
       children.push(h('path', { d: 'M24 6 L24 18 L36 18', fill: '#F4A6A4' }));
       children.push(h('circle', { cx: '27', cy: '30', r: '6.5', fill: '#FFFFFF', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M32 35 L38 41', stroke: '#2A9D8F', 'stroke-width': sw(3.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -13,10 +13,10 @@ export const FileTextIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M12 6 L12 42 L36 42 L36 18 L24 6 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M24 6 L24 18 L36 18', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M17 25 L31 25', stroke: '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M17 31 L31 31', stroke: '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M17 37 L26 37', stroke: '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M17 25 L31 25', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M17 31 L31 31', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M17 37 L26 37', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

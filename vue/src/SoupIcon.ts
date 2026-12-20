@@ -14,7 +14,7 @@ export const SoupIcon = defineComponent({
       children.push(h('path', { d: 'M7 22 L41 22 C41 33 34 40 24 40 C14 40 7 33 7 22 Z', fill: '#E76F51' }));
       children.push(h('ellipse', { cx: '24', cy: '22', rx: '15', ry: '3', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M18 16 C16 13 20 11 18 8 M27 16 C25 13 29 11 27 8', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

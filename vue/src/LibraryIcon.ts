@@ -15,8 +15,8 @@ export const LibraryIcon = defineComponent({
       children.push(h('rect', { x: '17', y: '14', width: '7', height: '22', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '26', y: '8', width: '7', height: '28', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M35 12 L41 14 L37 38 L31 36 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M6 40 L42 40', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M6 40 L42 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

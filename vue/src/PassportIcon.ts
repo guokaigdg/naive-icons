@@ -16,7 +16,7 @@ export const PassportIcon = defineComponent({
       children.push(h('path', { d: 'M18 19 H30', stroke: '#264653', 'stroke-width': sw(1.5), fill: 'none' }));
       children.push(h('path', { d: 'M24 13 C21.5 16 21.5 22 24 25 C26.5 22 26.5 16 24 13', stroke: '#264653', 'stroke-width': sw(1.5), fill: 'none' }));
       children.push(h('path', { d: 'M18 32 H30', stroke: '#E9C46A', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

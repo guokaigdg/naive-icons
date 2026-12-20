@@ -13,7 +13,7 @@ export const SpinnerIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '24', cy: '24', r: '14', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3.5) }));
       children.push(h('path', { d: 'M24 10 A 14 14 0 1 1 10 24', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

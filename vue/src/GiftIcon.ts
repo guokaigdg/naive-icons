@@ -13,10 +13,10 @@ export const GiftIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '8', y: '20', width: '32', height: '22', fill: '#E76F51' }));
       children.push(h('rect', { x: '8', y: '14', width: '32', height: '8', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M24 14 L24 42', stroke: '#2A2A2A', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M24 14 L24 42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M18 14 C 12 10 16 4 22 8 C 24 10 24 14 24 14 Z', fill: '#F4A6A4' }));
       children.push(h('path', { d: 'M30 14 C 36 10 32 4 26 8 C 24 10 24 14 24 14 Z', fill: '#F4A6A4' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

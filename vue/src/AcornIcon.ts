@@ -13,8 +13,8 @@ export const AcornIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M24 21 C 31 21 35 26 35 31 C 35 38 30 42 24 42 C 18 42 13 38 13 31 C 13 26 17 21 24 21 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M13 23 C 13 16 18 12 24 12 C 30 12 35 16 35 23 Z', fill: '#8B5E3C' }));
-      children.push(h('path', { d: 'M24 12 L24 7', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 12 L24 7', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

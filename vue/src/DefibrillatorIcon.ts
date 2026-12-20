@@ -16,7 +16,7 @@ export const DefibrillatorIcon = defineComponent({
       children.push(h('path', { d: 'M19 19 L17 23 L20 23 L18 27', stroke: '#E76F51', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('circle', { cx: '34', cy: '19', r: '3', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('path', { d: 'M12 40 L36 40', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,7 +14,7 @@ export const PanelTopIcon = defineComponent({
       children.push(h('path', { d: 'M6 18 L42 18 L42 13 C42 10.8 40.2 9 38 9 L10 9 C7.8 9 6 10.8 6 13 Z', fill: '#E76F51' }));
       children.push(h('rect', { x: '11', y: '24', width: '14', height: '5', rx: '2', fill: '#264653', stroke: 'none' }));
       children.push(h('rect', { x: '11', y: '32', width: '9', height: '5', rx: '2', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

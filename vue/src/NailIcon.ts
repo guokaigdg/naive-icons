@@ -16,7 +16,7 @@ export const NailIcon = defineComponent({
       children.push(h('path', { d: 'M20.5 32 H27.5 L24 41 Z', fill: '#264653' }));
       children.push(h('path', { d: 'M16.5 8.2 H26', stroke: '#FAEDCD', 'stroke-width': sw(1.8), fill: 'none' }));
       children.push(h('path', { d: 'M22.8 14 V30', stroke: '#FAEDCD', 'stroke-width': sw(1.6), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

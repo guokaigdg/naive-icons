@@ -18,8 +18,8 @@ export const GoatIcon = defineComponent({
       children.push(h('ellipse', { cx: '33', cy: '20', rx: '3', ry: '2.8', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '20', cy: '26', r: '1.5', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '28', cy: '26', r: '1.5', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M22 36 L21 42 M26 36 L27 42', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M22 36 L21 42 M26 36 L27 42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

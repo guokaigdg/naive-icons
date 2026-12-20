@@ -14,7 +14,7 @@ export const CodeIcon = defineComponent({
       children.push(h('path', { d: 'M17 13 L 7 24 L 17 35', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M31 13 L 41 24 L 31 35', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M27 9 L 21 39', stroke: '#E76F51', 'stroke-width': sw(3.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

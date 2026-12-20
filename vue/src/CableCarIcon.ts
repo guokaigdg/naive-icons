@@ -16,7 +16,7 @@ export const CableCarIcon = defineComponent({
       children.push(h('rect', { x: '16', y: '18', width: '16', height: '14', rx: '3', fill: '#E76F51' }));
       children.push(h('path', { d: 'M19 24 L29 24', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M12 38 L36 38', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

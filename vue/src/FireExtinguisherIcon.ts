@@ -15,7 +15,7 @@ export const FireExtinguisherIcon = defineComponent({
       children.push(h('path', { d: 'M23 12 C23 8 30 8 32 11', fill: 'none' }));
       children.push(h('path', { d: 'M30 22 C36 26 36 32 34 37', fill: 'none' }));
       children.push(h('rect', { x: '20', y: '25', width: '6', height: '6', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

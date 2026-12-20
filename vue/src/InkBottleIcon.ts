@@ -14,7 +14,7 @@ export const InkBottleIcon = defineComponent({
       children.push(h('rect', { x: '17', y: '13', width: '14', height: '8', rx: '2', fill: '#E76F51' }));
       children.push(h('rect', { x: '20', y: '8', width: '8', height: '5', rx: '2', fill: '#264653' }));
       children.push(h('rect', { x: '19', y: '29', width: '10', height: '7', rx: '1', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

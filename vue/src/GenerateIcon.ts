@@ -12,7 +12,7 @@ export const GenerateIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M18 8 L22 17 L31 21 L22 25 L18 34 L14 25 L5 21 L14 17 Z', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('path', { d: 'M35 27 L37.5 32 L42.5 34 L37.5 36 L35 41 L32.5 36 L27.5 34 L32.5 32 Z', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,7 +14,7 @@ export const PlantPotIcon = defineComponent({
       children.push(h('path', { d: 'M24 28 V16' }));
       children.push(h('path', { d: 'M24 22 C18 22 14 18 14 12 C20 12 24 16 24 22 Z', fill: '#588157' }));
       children.push(h('path', { d: 'M24 24 C30 24 34 20 34 14 C28 14 24 18 24 24 Z', fill: '#2A9D8F' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

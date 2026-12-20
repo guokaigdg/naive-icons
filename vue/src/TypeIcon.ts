@@ -11,7 +11,7 @@ export const TypeIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M9 10 L39 10 L39 17 L29 17 L29 39 L19 39 L19 17 L9 17 Z', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

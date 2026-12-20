@@ -14,7 +14,7 @@ export const SpeakerIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '15', r: '4', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '29', r: '8', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '24', cy: '29', r: '3', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

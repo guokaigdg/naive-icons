@@ -18,7 +18,7 @@ export const PopcornIcon = defineComponent({
       children.push(h('circle', { cx: '28', cy: '15', r: '4', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '34', cy: '18', r: '3.5', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '24', cy: '20', r: '3.5', fill: '#FAEDCD' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

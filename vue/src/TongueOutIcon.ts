@@ -14,10 +14,10 @@ export const TongueOutIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '18', cy: '20', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '30', cy: '20', r: '2', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M17 28 C19 30 29 30 31 28', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M17 28 C19 30 29 30 31 28', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M22 30 C22 36 26 36 26 30', fill: '#F4A6A4', stroke: 'none' }));
-      children.push(h('path', { d: 'M22 30 C22 36 26 36 26 30', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M22 30 C22 36 26 36 26 30', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -15,8 +15,8 @@ export const SaveIcon = defineComponent({
       children.push(h('rect', { x: '15', y: '7', width: '14', height: '11', fill: '#F4A6A4' }));
       children.push(h('rect', { x: '26', y: '9.5', width: '4', height: '6', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '15', y: '25', width: '18', height: '16', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M19 31 L 29 31 M 19 35 L 26 35', stroke: '#2A2A2A', 'stroke-width': sw(2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M19 31 L 29 31 M 19 35 L 26 35', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

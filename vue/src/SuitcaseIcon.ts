@@ -15,7 +15,7 @@ export const SuitcaseIcon = defineComponent({
       children.push(h('path', { d: 'M17 15 V12 C17 10 19 9 21 9 H27 C29 9 31 10 31 12 V15' }));
       children.push(h('path', { d: 'M14 15 V42 M34 15 V42', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
       children.push(h('rect', { x: '20', y: '24', width: '8', height: '6', rx: '1', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

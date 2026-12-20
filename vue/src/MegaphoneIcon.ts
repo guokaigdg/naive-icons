@@ -16,7 +16,7 @@ export const MegaphoneIcon = defineComponent({
       children.push(h('path', { d: 'M12 29 L15 41 L21 41 L18 31 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M36 17 L41 12', stroke: '#2A9D8F', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('path', { d: 'M36 27 L41 32', stroke: '#2A9D8F', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

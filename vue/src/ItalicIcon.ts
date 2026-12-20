@@ -11,10 +11,10 @@ export const ItalicIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M22 11 L33 11', stroke: '#2A2A2A', 'stroke-width': sw(4.5), fill: 'none' }));
+      children.push(h('path', { d: 'M22 11 L33 11', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5), fill: 'none' }));
       children.push(h('path', { d: 'M31 11 L22 37', stroke: '#E76F51', 'stroke-width': sw(4.5), fill: 'none' }));
-      children.push(h('path', { d: 'M20 37 L31 37', stroke: '#2A2A2A', 'stroke-width': sw(4.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M20 37 L31 37', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

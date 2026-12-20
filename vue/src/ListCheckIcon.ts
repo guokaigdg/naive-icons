@@ -17,7 +17,7 @@ export const ListCheckIcon = defineComponent({
       children.push(h('path', { d: 'M22 24 H39' }));
       children.push(h('path', { d: 'M8 36 L11 39 L16 33', 'stroke-width': sw(2.5) }));
       children.push(h('path', { d: 'M22 36 H39' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

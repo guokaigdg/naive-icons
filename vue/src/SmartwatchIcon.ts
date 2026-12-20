@@ -13,9 +13,9 @@ export const SmartwatchIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '15', y: '15', width: '18', height: '18', rx: '5', fill: '#264653' }));
       children.push(h('rect', { x: '19', y: '19', width: '10', height: '10', rx: '2', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M19 15 L19 8 L29 8 L29 15', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M19 33 L19 40 L29 40 L29 33', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M19 15 L19 8 L29 8 L29 15', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M19 33 L19 40 L29 40 L29 33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

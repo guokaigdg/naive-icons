@@ -13,7 +13,7 @@ export const UtilityKnifeIcon = defineComponent({
       children.push(h('path', { d: 'M18 26 H30 V13 L24 6 L18 13 Z', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '16', y: '26', width: '16', height: '16', rx: '3', fill: '#264653' }));
       children.push(h('rect', { x: '21', y: '30', width: '6', height: '6', rx: '1.5', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

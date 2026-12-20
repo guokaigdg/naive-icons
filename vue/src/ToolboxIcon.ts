@@ -13,9 +13,9 @@ export const ToolboxIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '6', y: '20', width: '36', height: '20', rx: '3', fill: '#E76F51' }));
       children.push(h('rect', { x: '6', y: '16', width: '36', height: '6', rx: '2', fill: '#264653' }));
-      children.push(h('path', { d: 'M17 16 C 17 10 31 10 31 16', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M17 16 C 17 10 31 10 31 16', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('rect', { x: '21', y: '22', width: '6', height: '5', rx: '1', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

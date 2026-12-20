@@ -14,7 +14,7 @@ export const PostageStampIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '17.5', r: '2.6', fill: '#E76F51', stroke: 'none' }));
       children.push(h('path', { d: 'M16 33 L22 23 L28 33 Z', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M25 33 L30 26 L35 33 Z', fill: '#588157' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

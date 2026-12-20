@@ -14,7 +14,7 @@ export const WaffleIcon = defineComponent({
       children.push(h('rect', { x: '8', y: '9', width: '32', height: '32', rx: '6', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M18 11 L18 39 M30 11 L30 39 M10 18 L38 18 M10 30 L38 30', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('rect', { x: '19', y: '19', width: '10', height: '10', rx: '2', fill: '#FAEDCD' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

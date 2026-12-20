@@ -18,9 +18,9 @@ export const BulldozerIcon = defineComponent({
       children.push(h('rect', { x: '12', y: '20', width: '17', height: '12', rx: '2', fill: '#E76F51' }));
       children.push(h('rect', { x: '22', y: '11', width: '9', height: '9', rx: '2', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '24', y: '13', width: '5', height: '4.5', fill: '#264653', stroke: 'none' }));
-      children.push(h('path', { d: 'M29 28 L34 29.5', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M29 28 L34 29.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M34 22 C 31.5 28 31.5 34 34 40 L41 40 L41 22 Z', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

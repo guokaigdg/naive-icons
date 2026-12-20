@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const ArrowUpIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -19,7 +19,7 @@ export const ArrowUpIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 39 L24 18" stroke="#2A2A2A" strokeWidth={sw(4)}/>
+<path d="M24 39 L24 18" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4)}/>
 <path d="M15 22 L24 8 L33 22 Z" fill="#E76F51"/>
 
     </svg>
@@ -29,4 +29,3 @@ export const ArrowUpIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
 ArrowUpIcon.displayName = 'ArrowUpIcon';
 
 export default ArrowUpIcon;
-

@@ -14,7 +14,7 @@ export const PearIcon = defineComponent({
       children.push(h('path', { d: 'M24 9 C27 9 29 12 28 16 C27 20 33 24 33 31 C33 37 29 41 24 41 C19 41 15 37 15 31 C15 24 21 20 20 16 C19 12 21 9 24 9 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M24 9 L24 5.5', stroke: '#8B5E3C', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M25 8 C28 5 33 5 34 7 C32 11 27 11 25 8 Z', fill: '#588157', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

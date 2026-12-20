@@ -14,7 +14,7 @@ export const RailwayCrossingIcon = defineComponent({
       children.push(h('path', { d: 'M24 6 L42 24 L24 42 L6 24 Z', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M15 15 L33 33 M33 15 L15 33', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '24', r: '3', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

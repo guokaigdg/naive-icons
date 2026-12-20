@@ -15,8 +15,8 @@ export const ScreenShareIcon = defineComponent({
       children.push(h('rect', { x: '8.5', y: '12.5', width: '31', height: '17', rx: '1.5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M20 29 L20 17', stroke: '#E76F51', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M15 22 L20 16 L25 22', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M24 33 L24 41 M16 41 L32 41', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 33 L24 41 M16 41 L32 41', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

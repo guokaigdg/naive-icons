@@ -21,13 +21,13 @@ export const RabbitIcon = defineComponent({
       children.push(h('circle', { cx: '19.43', cy: '28.57', r: '1.46', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '28.57', cy: '28.57', r: '1.46', fill: '#2A2A2A' }));
       children.push(h('path', { d: 'M22.17 32.23 L25.83 32.23 L24 34.51 Z', fill: '#F4A6A4', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 34.51 L24 35.89', stroke: '#2A2A2A', 'stroke-width': sw(1.8) }));
-      children.push(h('path', { d: 'M20.34 37.71 Q 24 40 27.66 37.71', stroke: '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
-      children.push(h('path', { d: 'M12.11 30.4 L6.63 28.57', stroke: '#2A2A2A', 'stroke-width': sw(1.5) }));
-      children.push(h('path', { d: 'M12.11 34.06 L6.63 34.97', stroke: '#2A2A2A', 'stroke-width': sw(1.5) }));
-      children.push(h('path', { d: 'M35.89 30.4 L41.37 28.57', stroke: '#2A2A2A', 'stroke-width': sw(1.5) }));
-      children.push(h('path', { d: 'M35.89 34.06 L41.37 34.97', stroke: '#2A2A2A', 'stroke-width': sw(1.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 34.51 L24 35.89', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.8) }));
+      children.push(h('path', { d: 'M20.34 37.71 Q 24 40 27.66 37.71', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
+      children.push(h('path', { d: 'M12.11 30.4 L6.63 28.57', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.5) }));
+      children.push(h('path', { d: 'M12.11 34.06 L6.63 34.97', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.5) }));
+      children.push(h('path', { d: 'M35.89 30.4 L41.37 28.57', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.5) }));
+      children.push(h('path', { d: 'M35.89 34.06 L41.37 34.97', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.5) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

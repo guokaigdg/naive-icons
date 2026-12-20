@@ -13,7 +13,7 @@ export const LayoutTemplateIcon = defineComponent({
       children.push(h('rect', { x: '6', y: '7', width: '36', height: '11', rx: '3', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '6', y: '22', width: '16', height: '19', rx: '3', fill: '#E9C46A' }));
       children.push(h('rect', { x: '26', y: '22', width: '16', height: '19', rx: '3', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -15,9 +15,9 @@ export const FryingPanIcon = defineComponent({
       children.push(h('ellipse', { cx: '19', cy: '23.2', rx: '11', ry: '4.2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('ellipse', { cx: '19', cy: '24.2', rx: '7.4', ry: '3.8', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('circle', { cx: '19', cy: '23.8', r: '2.6', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M30.6 22 H 39.8', stroke: '#2A2A2A', 'stroke-width': sw(4.4), fill: 'none' }));
+      children.push(h('path', { d: 'M30.6 22 H 39.8', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.4), fill: 'none' }));
       children.push(h('path', { d: 'M35.2 22 H 40', stroke: '#8B5E3C', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

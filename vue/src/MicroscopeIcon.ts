@@ -17,7 +17,7 @@ export const MicroscopeIcon = defineComponent({
       children.push(h('rect', { x: '26', y: '6', width: '10', height: '6', rx: '2', fill: '#E76F51' }));
       children.push(h('rect', { x: '27', y: '12', width: '8', height: '9', rx: '3', fill: '#264653' }));
       children.push(h('circle', { cx: '31', cy: '24', r: '1.8', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

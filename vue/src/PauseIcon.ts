@@ -14,7 +14,7 @@ export const PauseIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '19.2', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M19.2 16.32 L19.2 31.68', stroke: '#E9C46A', 'stroke-width': sw(5) }));
       children.push(h('path', { d: 'M28.8 16.32 L28.8 31.68', stroke: '#E9C46A', 'stroke-width': sw(5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

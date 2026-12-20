@@ -12,9 +12,9 @@ export const BriefcaseIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '6', y: '16', width: '36', height: '24', rx: '4', fill: '#264653' }));
-      children.push(h('path', { d: 'M18 16 L18 12 A 3 3 0 0 1 21 9 L27 9 A 3 3 0 0 1 30 12 L30 16', fill: 'none', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M18 16 L18 12 A 3 3 0 0 1 21 9 L27 9 A 3 3 0 0 1 30 12 L30 16', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
       children.push(h('rect', { x: '19', y: '24', width: '10', height: '7', rx: '2', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

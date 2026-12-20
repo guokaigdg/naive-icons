@@ -15,7 +15,7 @@ export const AirConditionerIcon = defineComponent({
       children.push(h('path', { d: 'M9 22 L39 22', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M12 27 C12 33 10 36 8 39 M22 27 C22 33 20 36 18 39 M32 27 C32 33 30 36 28 39', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '36', cy: '17', r: '2', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

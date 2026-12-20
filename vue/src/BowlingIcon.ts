@@ -17,7 +17,7 @@ export const BowlingIcon = defineComponent({
       children.push(h('circle', { cx: '17', cy: '31', r: '1.8', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M35 9 C37 9 37 12 36 15 C35 18 34 20 34 23 C34 26 39 30 39 35 C39 39 36 41 32 41 C28 41 25 39 25 35 C25 30 30 26 30 23 C30 20 29 18 28 15 C27 12 27 9 29 9 C30 8 34 8 35 9 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M28 16 H36', stroke: '#E76F51', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

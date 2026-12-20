@@ -14,7 +14,7 @@ export const RefundIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '8', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('path', { d: 'M36 24 A12 12 0 1 0 22 35.5', stroke: '#2A9D8F', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('path', { d: 'M16 31 L22 37 L28 33', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

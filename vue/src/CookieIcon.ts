@@ -16,7 +16,7 @@ export const CookieIcon = defineComponent({
       children.push(h('circle', { cx: '21.5', cy: '29.5', r: '3', fill: '#8B5E3C', stroke: 'none' }));
       children.push(h('circle', { cx: '30.5', cy: '31', r: '2.1', fill: '#8B5E3C', stroke: 'none' }));
       children.push(h('circle', { cx: '15', cy: '27.5', r: '1.9', fill: '#8B5E3C', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

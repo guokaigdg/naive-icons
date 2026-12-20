@@ -19,9 +19,9 @@ export const ButterflyIcon = defineComponent({
       children.push(h('circle', { cx: '34.67', cy: '16.24', r: '2', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '11.39', r: '2.91', fill: '#264653' }));
       children.push(h('rect', { x: '21.57', y: '13.33', width: '4.85', height: '23.29', rx: '2.43', fill: '#264653' }));
-      children.push(h('path', { d: 'M21.09 8.47 C 18.18 4.59 15.27 4.59 13.33 6.53', stroke: '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
-      children.push(h('path', { d: 'M26.91 8.47 C 29.82 4.59 32.73 4.59 34.67 6.53', stroke: '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M21.09 8.47 C 18.18 4.59 15.27 4.59 13.33 6.53', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
+      children.push(h('path', { d: 'M26.91 8.47 C 29.82 4.59 32.73 4.59 34.67 6.53', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

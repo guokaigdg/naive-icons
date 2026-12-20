@@ -18,8 +18,8 @@ export const TaxiIcon = defineComponent({
       children.push(h('circle', { cx: '33', cy: '34', r: '4.5', fill: '#264653' }));
       children.push(h('circle', { cx: '15', cy: '34', r: '1.5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '33', cy: '34', r: '1.5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M8 30 L12 30 M15 30 L19 30 M22 30 L26 30 M29 30 L33 30 M36 30 L40 30', stroke: '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M8 30 L12 30 M15 30 L19 30 M22 30 L26 30 M29 30 L33 30 M36 30 L40 30', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

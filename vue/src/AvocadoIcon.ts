@@ -15,7 +15,7 @@ export const AvocadoIcon = defineComponent({
       children.push(h('path', { d: 'M24 37 C 19 37 17 32 17 28 C 17 23 21 21 22 17 L26 17 C 27 21 31 23 31 28 C 31 32 29 37 24 37 Z', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '29', r: '4.5', fill: '#8B5E3C' }));
       children.push(h('path', { d: 'M21 12 C 21 9 23 8 23 10', stroke: '#FFFFFF', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

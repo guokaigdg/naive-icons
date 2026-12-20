@@ -15,7 +15,7 @@ export const SlidesIcon = defineComponent({
       children.push(h('rect', { x: '13', y: '14', width: '14', height: '12', rx: '2', fill: '#E76F51' }));
       children.push(h('path', { d: 'M31 16 H37 M31 21 H37 M31 26 H35', stroke: '#264653', 'stroke-width': sw(2.2), fill: 'none' }));
       children.push(h('path', { d: 'M24 31 V39 M17 41 H31', stroke: '#8B5E3C', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

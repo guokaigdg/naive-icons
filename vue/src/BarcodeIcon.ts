@@ -18,7 +18,7 @@ export const BarcodeIcon = defineComponent({
       children.push(h('rect', { x: '30', y: '12', width: '2', height: '24', fill: '#264653', stroke: 'none' }));
       children.push(h('rect', { x: '34', y: '12', width: '4', height: '24', fill: '#264653', stroke: 'none' }));
       children.push(h('rect', { x: '40', y: '12', width: '2', height: '24', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -12,7 +12,7 @@ export const ColumnsIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '7', y: '8', width: '15', height: '32', rx: '3', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '26', y: '8', width: '15', height: '32', rx: '3', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

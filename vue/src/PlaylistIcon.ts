@@ -14,7 +14,7 @@ export const PlaylistIcon = defineComponent({
       children.push(h('path', { d: 'M8 13 L28 13 M8 21 L28 21 M8 29 L22 29', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('circle', { cx: '34', cy: '34', r: '4', fill: '#E76F51' }));
       children.push(h('path', { d: 'M38 34 L38 22 L43 24', stroke: '#E76F51', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

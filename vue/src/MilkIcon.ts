@@ -12,10 +12,10 @@ export const MilkIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M14 16 L24 6 L34 16 L34 42 L14 42 Z', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M14 16 L34 16', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('path', { d: 'M14 16 L34 16', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('path', { d: 'M14 25 L34 25', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '33', r: '4', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

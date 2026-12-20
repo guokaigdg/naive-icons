@@ -15,7 +15,7 @@ export const CommandIcon = defineComponent({
       children.push(h('circle', { cx: '34.5', cy: '13.5', r: '3.5' }));
       children.push(h('circle', { cx: '13.5', cy: '34.5', r: '3.5' }));
       children.push(h('circle', { cx: '34.5', cy: '34.5', r: '3.5' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

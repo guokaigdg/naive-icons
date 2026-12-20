@@ -63,13 +63,17 @@
 
   function debounce(fn, ms) {
     var t;
-    return function () {
+    function debounced() {
       var args = arguments;
       clearTimeout(t);
       t = setTimeout(function () {
         fn.apply(null, args);
       }, ms);
+    }
+    debounced.cancel = function () {
+      clearTimeout(t);
     };
+    return debounced;
   }
 
   function toast(msg) {
@@ -316,7 +320,7 @@
     },
     {
       q: '图标支持哪些 React 版本？',
-      a: 'React 版组件只使用了最基础的 JSX 与 SVG 属性，没有 Hooks、没有运行时依赖，支持 React 16.8 及以上版本，包括 React 18 与 19，同时兼容 Next.js、Remix 等服务端渲染框架。',
+      a: 'React 版组件只使用了最基础的 JSX 与 SVG 属性，没有 Hooks、没有运行时依赖，支持 React 16.14 及以上版本，包括 React 18 与 19，同时兼容 Next.js、Remix 等服务端渲染框架。',
     },
     {
       q: '有 Vue 3 版本吗？',
@@ -533,6 +537,7 @@
 
     if (clear) {
       clear.addEventListener('click', function () {
+        onSearch.cancel();
         search.value = '';
         state.q = '';
         clear.hidden = true;
@@ -572,6 +577,7 @@
     });
 
     $('#resetBtn').addEventListener('click', function () {
+      onSearch.cancel();
       state.q = '';
       state.cat = 'all';
       state.size = 32;

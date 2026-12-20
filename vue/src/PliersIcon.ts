@@ -14,7 +14,7 @@ export const PliersIcon = defineComponent({
       children.push(h('path', { d: 'M24 22 L19 9 M24 22 L29 9', stroke: '#264653', 'stroke-width': sw(4.5), fill: 'none' }));
       children.push(h('path', { d: 'M24 22 L16 40 M24 22 L32 40', stroke: '#E76F51', 'stroke-width': sw(5), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '22', r: '3.5', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

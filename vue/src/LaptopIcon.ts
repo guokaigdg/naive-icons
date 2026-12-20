@@ -13,7 +13,7 @@ export const LaptopIcon = defineComponent({
       children.push(h('rect', { x: '8', y: '10', width: '32', height: '22', rx: '4', fill: '#264653' }));
       children.push(h('rect', { x: '11', y: '13', width: '26', height: '16', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M6 34 L42 34 L39 40 L9 40 Z', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

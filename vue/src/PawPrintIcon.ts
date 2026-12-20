@@ -15,7 +15,7 @@ export const PawPrintIcon = defineComponent({
       children.push(h('circle', { cx: '20', cy: '18', r: '3.6', fill: '#8B5E3C' }));
       children.push(h('circle', { cx: '28', cy: '18', r: '3.6', fill: '#8B5E3C' }));
       children.push(h('circle', { cx: '34', cy: '24', r: '3.6', fill: '#8B5E3C' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

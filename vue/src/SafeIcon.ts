@@ -14,9 +14,9 @@ export const SafeIcon = defineComponent({
       children.push(h('rect', { x: '7', y: '7', width: '34', height: '34', rx: '4', fill: '#264653' }));
       children.push(h('rect', { x: '12', y: '12', width: '24', height: '24', rx: '3', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '23', cy: '24', r: '6', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M23 18 L23 24 L27 28', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M23 18 L23 24 L27 28', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M33 20 L38 20 M33 28 L38 28', stroke: '#E9C46A', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,7 +14,7 @@ export const PedestrianCrossingIcon = defineComponent({
       children.push(h('path', { d: 'M24 6 L42 24 L24 42 L6 24 Z', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '24', cy: '15', r: '3', fill: '#264653', stroke: 'none' }));
       children.push(h('path', { d: 'M24 19 L24 27 M24 22 L19 25 M24 22 L29 25 M24 27 L20 34 M24 27 L28 34', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

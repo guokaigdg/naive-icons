@@ -16,7 +16,7 @@ export const SoapIcon = defineComponent({
       children.push(h('circle', { cx: '26', cy: '10', r: '3', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '34', cy: '15', r: '2.5', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M14 31 L34 31', stroke: '#FFFFFF', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

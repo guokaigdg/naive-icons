@@ -16,7 +16,7 @@ export const TruckIcon = defineComponent({
       children.push(h('circle', { cx: '34', cy: '36', r: '4.5', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '14', cy: '36', r: '1.5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '34', cy: '36', r: '1.5', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

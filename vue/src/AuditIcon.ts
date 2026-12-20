@@ -14,8 +14,8 @@ export const AuditIcon = defineComponent({
       children.push(h('rect', { x: '8', y: '5', width: '24', height: '30', rx: '3', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M13 13 L27 13 M13 20 L27 20 M13 27 L22 27', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '30', cy: '30', r: '7', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M35 35 L41 41', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M35 35 L41 41', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

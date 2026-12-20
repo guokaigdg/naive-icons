@@ -10,7 +10,7 @@
 npm install naive-icons      # 或 pnpm / yarn
 ```
 
-零运行时依赖（图标库本体不引任何字体或资源），只 peer 依赖 `react >= 16.8`。
+零运行时依赖（图标库本体不引任何字体或资源），只 peer 依赖 `react >= 16.14`。
 
 ## 2. React 组件（主要用法）
 

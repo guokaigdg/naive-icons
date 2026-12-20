@@ -12,7 +12,7 @@ export const RewindIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M22 12 L22 36 L10 24 Z', fill: '#264653' }));
       children.push(h('path', { d: 'M38 12 L38 36 L26 24 Z', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

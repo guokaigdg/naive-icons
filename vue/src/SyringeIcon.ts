@@ -14,10 +14,10 @@ export const SyringeIcon = defineComponent({
       children.push(h('rect', { x: '17', y: '12', width: '14', height: '18', rx: '2', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '20', y: '6', width: '8', height: '6', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '19', y: '20', width: '10', height: '8', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 30 L24 42', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M19 34 L29 34', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M24 30 L24 42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M19 34 L29 34', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M20 27 L28 27', stroke: '#FAEDCD', 'stroke-width': sw(1.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

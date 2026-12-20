@@ -15,7 +15,7 @@ export const ParachuteIcon = defineComponent({
       children.push(h('path', { d: 'M10 24 L20 36 M38 24 L28 36 M24 24 L24 36', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '37', r: '2.5', fill: '#264653', stroke: 'none' }));
       children.push(h('path', { d: 'M24 40 L24 42', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

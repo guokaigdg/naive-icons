@@ -13,7 +13,7 @@ export const ShieldIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M24 5 L41 12 C 41 28 34 38 24 43 C 14 38 7 28 7 12 Z', fill: '#264653' }));
       children.push(h('path', { d: 'M17 24 L22 29 L31 19', stroke: '#E9C46A', 'stroke-width': sw(4.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -16,7 +16,7 @@ export const PrinterIcon = defineComponent({
       children.push(h('path', { d: 'M17 27 L31 27 L31 42 L17 42 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M9 22 L14 22', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
       children.push(h('circle', { cx: '36', cy: '22', r: '1.6', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

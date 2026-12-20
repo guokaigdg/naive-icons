@@ -22,7 +22,7 @@ export const BookshelfIcon = defineComponent({
       children.push(h('rect', { x: '28', y: '23', width: '4.5', height: '8.5', fill: '#E76F51', 'stroke-width': sw(2.2) }));
       children.push(h('rect', { x: '15', y: '34.5', width: '4.5', height: '4.5', fill: '#E9C46A', 'stroke-width': sw(2.2) }));
       children.push(h('rect', { x: '21', y: '34.5', width: '4.5', height: '4.5', fill: '#2A9D8F', 'stroke-width': sw(2.2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

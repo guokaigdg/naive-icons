@@ -16,7 +16,7 @@ export const PortIcon = defineComponent({
       children.push(h('rect', { x: '30', y: '18', width: '12', height: '8', rx: '1', fill: '#E76F51' }));
       children.push(h('rect', { x: '8', y: '32', width: '12', height: '8', rx: '1', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M6 40 H42', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

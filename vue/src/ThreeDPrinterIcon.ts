@@ -17,7 +17,7 @@ export const ThreeDPrinterIcon = defineComponent({
       children.push(h('rect', { x: '20', y: '18', width: '8', height: '7', rx: '1', fill: '#E76F51' }));
       children.push(h('path', { d: 'M24 25 V31' }));
       children.push(h('path', { d: 'M16 40 L19 33 H29 L32 40 Z', fill: '#2A9D8F' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

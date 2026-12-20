@@ -16,7 +16,7 @@ export const DrumIcon = defineComponent({
       children.push(h('path', { d: 'M12 19.5 L17 22.5 L12 25.5', stroke: '#FAEDCD', 'stroke-width': sw(2.2), fill: 'none' }));
       children.push(h('path', { d: 'M36 19.5 L31 22.5 L36 25.5', stroke: '#FAEDCD', 'stroke-width': sw(2.2), fill: 'none' }));
       children.push(h('path', { d: 'M10 31 C 14 34.5 34 34.5 38 31', stroke: '#E9C46A', 'stroke-width': sw(2.2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

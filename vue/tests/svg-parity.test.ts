@@ -74,9 +74,9 @@ function componentName(id: string): string {
   return `${id.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).join('')}Icon`;
 }
 
-async function renderComponent(name: string): Promise<string> {
+async function renderComponent(name: string, props = {}): Promise<string> {
   const Comp = (icons as Record<string, unknown>)[name];
-  const app = createSSRApp({ render: () => h(Comp as never, {}) });
+  const app = createSSRApp({ render: () => h(Comp as never, props) });
   return renderToString(app);
 }
 
@@ -92,6 +92,9 @@ describe('图形保真：Vue 组件 vs svg/ 源文件', () => {
       expect(normalize(parseTree(renderedBody(html)))).toBe(
         normalize(parseTree(sourceBody(id))),
       );
+      const tinted = parseTree(renderedBody(await renderComponent(name, { color: 'currentColor' })));
+      const expected = sourceBody(id).replace(/stroke="#2A2A2A"/g, 'stroke="currentColor"');
+      expect(normalize(tinted)).toBe(normalize(parseTree(expected)));
     },
   );
 });

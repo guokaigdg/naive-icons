@@ -14,7 +14,7 @@ export const ShredderIcon = defineComponent({
       children.push(h('rect', { x: '8', y: '19', width: '32', height: '20', rx: '3', fill: '#264653' }));
       children.push(h('path', { d: 'M18 6 L30 6 L30 19', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M14 33 L14 41 M19 33 L19 41 M24 33 L24 41 M29 33 L29 41 M34 33 L34 41', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

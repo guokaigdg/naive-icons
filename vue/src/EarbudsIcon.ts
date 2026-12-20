@@ -15,7 +15,7 @@ export const EarbudsIcon = defineComponent({
       children.push(h('path', { d: 'M36 16 C36 12 30 12 30 16 C30 19 32 20 32 23 L32 27 C34 27 35 26 35 23 Z', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '17', y: '31', width: '14', height: '9', rx: '4', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M17 34 L31 34', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

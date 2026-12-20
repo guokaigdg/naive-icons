@@ -12,10 +12,10 @@ export const MicOffIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '17', y: '6', width: '14', height: '22', rx: '7', fill: '#264653' }));
-      children.push(h('path', { d: 'M10 22 L10 26 C10 34 18 38 24 38 C30 38 38 34 38 26 L38 22', fill: 'none', stroke: '#2A2A2A' }));
-      children.push(h('path', { d: 'M24 38 L24 42', stroke: '#2A2A2A' }));
+      children.push(h('path', { d: 'M10 22 L10 26 C10 34 18 38 24 38 C30 38 38 34 38 26 L38 22', fill: 'none', stroke: props.color ?? '#2A2A2A' }));
+      children.push(h('path', { d: 'M24 38 L24 42', stroke: props.color ?? '#2A2A2A' }));
       children.push(h('path', { d: 'M10 10 L38 40', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

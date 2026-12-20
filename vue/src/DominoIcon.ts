@@ -18,7 +18,7 @@ export const DominoIcon = defineComponent({
       children.push(h('circle', { cx: '19', cy: '31', r: '2.4', fill: '#264653', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '36', r: '2.4', fill: '#264653', stroke: 'none' }));
       children.push(h('circle', { cx: '29', cy: '31', r: '2.4', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

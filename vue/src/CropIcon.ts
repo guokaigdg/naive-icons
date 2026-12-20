@@ -14,7 +14,7 @@ export const CropIcon = defineComponent({
       children.push(h('rect', { x: '14', y: '15', width: '20', height: '18', rx: '2', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M6 19 L6 9 L16 9', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('path', { d: 'M42 29 L42 39 L32 39', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

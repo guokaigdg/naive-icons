@@ -16,8 +16,8 @@ export const HospitalBedIcon = defineComponent({
       children.push(h('rect', { x: '12', y: '26', width: '28', height: '8', rx: '3.5', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '15', y: '21', width: '7', height: '6', rx: '2', fill: '#F4A6A4' }));
       children.push(h('rect', { x: '24', y: '25', width: '15', height: '7', rx: '2.5', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M15 34 L15 40 M37 34 L37 40', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M15 34 L15 40 M37 34 L37 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

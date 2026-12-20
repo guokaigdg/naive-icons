@@ -13,8 +13,8 @@ export const PinIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '24', cy: '13', r: '6', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M14 20 L34 20 L30 27 L31 33 L17 33 L18 27 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 33 L24 42', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 33 L24 42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

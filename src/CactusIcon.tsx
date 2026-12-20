@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const CactusIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -28,7 +28,7 @@ export const CactusIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 <circle cx="24" cy="12.82" r="2.43" fill="#F4A6A4" stroke="none"/>
 <circle cx="23.03" cy="20.11" r="1.26" fill="#2A2A2A"/>
 <circle cx="25.95" cy="20.11" r="1.26" fill="#2A2A2A"/>
-<path d="M23.03 23.03 Q 24.49 24.49 25.95 23.03" stroke="#2A2A2A" fill="none" strokeWidth={sw(1.5)}/>
+<path d="M23.03 23.03 Q 24.49 24.49 25.95 23.03" stroke={props.color ?? '#2A2A2A'} fill="none" strokeWidth={sw(1.5)}/>
 <path d="M14.28 43.45 L33.73 43.45" stroke="#8B5E3C" strokeWidth={sw(3)}/>
 
     </svg>

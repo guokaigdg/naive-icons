@@ -14,7 +14,7 @@ export const WindowIcon = defineComponent({
       children.push(h('rect', { x: '8', y: '8', width: '32', height: '32', rx: '2', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '12', y: '12', width: '24', height: '24', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('path', { d: 'M24 12 V36 M12 24 H36', stroke: '#FAEDCD', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

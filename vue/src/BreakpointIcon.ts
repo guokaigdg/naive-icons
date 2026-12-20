@@ -14,7 +14,7 @@ export const BreakpointIcon = defineComponent({
       children.push(h('rect', { x: '7', y: '9', width: '34', height: '30', rx: '4', fill: '#264653' }));
       children.push(h('path', { d: 'M13 18 H27 M13 25 H24 M13 32 H27', stroke: '#FAEDCD', 'stroke-width': sw(2.2), fill: 'none' }));
       children.push(h('circle', { cx: '35', cy: '25', r: '6', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

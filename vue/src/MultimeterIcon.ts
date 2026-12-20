@@ -18,7 +18,7 @@ export const MultimeterIcon = defineComponent({
       children.push(h('path', { d: 'M24 29 L28 25', stroke: '#E76F51', 'stroke-width': sw(2.4), fill: 'none' }));
       children.push(h('circle', { cx: '17', cy: '36.5', r: '1.8', fill: '#E76F51', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '36.5', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

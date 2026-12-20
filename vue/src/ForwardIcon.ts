@@ -13,7 +13,7 @@ export const ForwardIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M6 34 C 6 22 14 14 26 14 L36 14', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M42 14 L33 9 L33 19 Z', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

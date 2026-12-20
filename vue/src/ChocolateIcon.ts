@@ -12,9 +12,9 @@ export const ChocolateIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '8', y: '11', width: '32', height: '26', rx: '2', fill: '#8B5E3C' }));
-      children.push(h('path', { d: 'M16 11 V37 M24 11 V37 M32 11 V37', stroke: '#2A2A2A', 'stroke-width': sw(2) }));
-      children.push(h('path', { d: 'M8 24 H40', stroke: '#2A2A2A', 'stroke-width': sw(2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M16 11 V37 M24 11 V37 M32 11 V37', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }));
+      children.push(h('path', { d: 'M8 24 H40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

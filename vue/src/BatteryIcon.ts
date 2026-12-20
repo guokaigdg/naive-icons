@@ -13,7 +13,7 @@ export const BatteryIcon = defineComponent({
       children.push(h('rect', { x: '7', y: '15', width: '28', height: '18', rx: '4', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '36', y: '21', width: '6', height: '6', rx: '2', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '12', y: '20', width: '11', height: '8', rx: '2', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

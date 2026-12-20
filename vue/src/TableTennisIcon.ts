@@ -14,7 +14,7 @@ export const TableTennisIcon = defineComponent({
       children.push(h('ellipse', { cx: '19', cy: '20', rx: '10', ry: '11', fill: '#E76F51' }));
       children.push(h('path', { d: 'M26 28 L38 40', stroke: '#8B5E3C', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('circle', { cx: '34', cy: '11', r: '3.5', fill: '#FFFFFF' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

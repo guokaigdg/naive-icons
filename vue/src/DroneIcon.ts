@@ -17,7 +17,7 @@ export const DroneIcon = defineComponent({
       children.push(h('ellipse', { cx: '38', cy: '13', rx: '6', ry: '2.5', fill: '#E76F51', stroke: 'none' }));
       children.push(h('ellipse', { cx: '10', cy: '35', rx: '6', ry: '2.5', fill: '#E76F51', stroke: 'none' }));
       children.push(h('ellipse', { cx: '38', cy: '35', rx: '6', ry: '2.5', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

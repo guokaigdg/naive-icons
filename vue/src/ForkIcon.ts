@@ -15,7 +15,7 @@ export const ForkIcon = defineComponent({
       children.push(h('path', { d: 'M21 8 V21', 'stroke-width': sw(2.5) }));
       children.push(h('path', { d: 'M27 8 V21', 'stroke-width': sw(2.5) }));
       children.push(h('path', { d: 'M24 27 V40' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

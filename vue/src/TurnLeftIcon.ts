@@ -13,7 +13,7 @@ export const TurnLeftIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M24 40 L24 24 L12 24', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M12 24 L18 18 M12 24 L18 30', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

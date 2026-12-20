@@ -14,10 +14,10 @@ export const SmileIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '18', cy: '20', r: '2', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '30', cy: '20', r: '2', fill: '#2A2A2A' }));
-      children.push(h('path', { d: 'M15 27 Q 24 36 33 27', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M15 27 Q 24 36 33 27', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('circle', { cx: '13.5', cy: '26', r: '2.2', fill: '#F4A6A4' }));
       children.push(h('circle', { cx: '34.5', cy: '26', r: '2.2', fill: '#F4A6A4' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

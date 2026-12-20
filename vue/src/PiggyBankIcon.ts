@@ -18,7 +18,7 @@ export const PiggyBankIcon = defineComponent({
       children.push(h('rect', { x: '19', y: '13', width: '10', height: '2.5', rx: '1.25', fill: '#264653', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '9', r: '3', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '33', cy: '24', r: '1.4', fill: '#2A2A2A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -13,7 +13,7 @@ export const CartIcon = defineComponent({
       children.push(h('path', { d: 'M6.72 8.64 L12.48 8.64 L16.32 31.68 L37.44 31.68 L41.28 16.32 L16.32 16.32', fill: '#2A9D8F' }));
       children.push(h('circle', { cx: '18.24', cy: '39.36', r: '3.84', fill: '#E76F51' }));
       children.push(h('circle', { cx: '33.6', cy: '39.36', r: '3.84', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

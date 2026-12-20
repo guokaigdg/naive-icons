@@ -14,7 +14,7 @@ export const FriesIcon = defineComponent({
       children.push(h('path', { d: 'M14 22 L34 22 L31 42 L17 42 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M17 22 L15 11 M23 22 L21 7 M29 22 L28 9 M33 22 L34 13', stroke: '#E9C46A', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M15 27 L33 27', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

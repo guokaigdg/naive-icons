@@ -15,7 +15,7 @@ export const WarehouseIcon = defineComponent({
       children.push(h('rect', { x: '18', y: '30', width: '12', height: '12', fill: '#264653', stroke: 'none' }));
       children.push(h('rect', { x: '10', y: '24', width: '5', height: '5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '33', y: '24', width: '5', height: '5', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

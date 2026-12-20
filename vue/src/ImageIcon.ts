@@ -13,8 +13,8 @@ export const ImageIcon = defineComponent({
       children.push(h('rect', { x: '6', y: '10', width: '36', height: '28', rx: '3', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '16', cy: '20', r: '3', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M10 36 L20 24 L28 32 L36 22 L42 36 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M10 36 L42 36', stroke: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M10 36 L42 36', stroke: props.color ?? '#2A2A2A' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

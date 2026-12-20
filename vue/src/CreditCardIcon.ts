@@ -15,7 +15,7 @@ export const CreditCardIcon = defineComponent({
       children.push(h('rect', { x: '5', y: '18', width: '38', height: '6', fill: '#264653' }));
       children.push(h('rect', { x: '11', y: '28', width: '9', height: '6', rx: '1.5', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M24 32.5 L 33 32.5', stroke: '#FFFFFF', 'stroke-width': sw(2.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

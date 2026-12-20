@@ -20,7 +20,7 @@ export const BuildingIcon = defineComponent({
       children.push(h('rect', { x: '14', y: '28', width: '4', height: '4', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '30', y: '28', width: '4', height: '4', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '21', y: '34', width: '8', height: '8', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

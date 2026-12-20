@@ -18,12 +18,12 @@ export const SkateboardIcon = defineComponent({
           h('circle', { cx: '13', cy: '22', r: '1', fill: '#FAEDCD', stroke: 'none' }),
           h('circle', { cx: '24', cy: '21.5', r: '1', fill: '#FAEDCD', stroke: 'none' }),
           h('circle', { cx: '35', cy: '22', r: '1', fill: '#FAEDCD', stroke: 'none' }),
-          h('path', { d: 'M13 30 V33 M35 30 V33', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }),
+          h('path', { d: 'M13 30 V33 M35 30 V33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }),
           h('circle', { cx: '13', cy: '35', r: '3.6', fill: '#E9C46A' }),
           h('circle', { cx: '35', cy: '35', r: '3.6', fill: '#E9C46A' }),
         ]),
       );
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

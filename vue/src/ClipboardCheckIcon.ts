@@ -14,7 +14,7 @@ export const ClipboardCheckIcon = defineComponent({
       children.push(h('rect', { x: '10', y: '10', width: '28', height: '32', rx: '4', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '18', y: '6', width: '12', height: '8', rx: '3', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M17 27 L22 32 L31 21', stroke: '#588157', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

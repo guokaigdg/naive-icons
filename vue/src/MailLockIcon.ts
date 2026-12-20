@@ -15,7 +15,7 @@ export const MailLockIcon = defineComponent({
       children.push(h('path', { d: 'M6 14 L24 26 L42 14', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('rect', { x: '29', y: '29', width: '12', height: '10', rx: '2', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M32 29 L32 25 C32 21 38 21 38 25 L38 29', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

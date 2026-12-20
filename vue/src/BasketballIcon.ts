@@ -12,11 +12,11 @@ export const BasketballIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 6 L24 42', stroke: '#2A2A2A', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M6 24 L42 24', stroke: '#2A2A2A', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M11 12 C 17 18 17 30 11 36', stroke: '#2A2A2A', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M37 12 C 31 18 31 30 37 36', stroke: '#2A2A2A', 'stroke-width': sw(2.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 6 L24 42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M6 24 L42 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M11 12 C 17 18 17 30 11 36', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M37 12 C 31 18 31 30 37 36', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

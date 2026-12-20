@@ -16,7 +16,7 @@ export const CashRegisterIcon = defineComponent({
       children.push(h('path', { d: 'M13 24 H31', stroke: '#FAEDCD', 'stroke-width': sw(2) }));
       children.push(h('path', { d: 'M14 29 H30', stroke: '#FAEDCD', 'stroke-width': sw(2) }));
       children.push(h('rect', { x: '7', y: '34', width: '32', height: '7', rx: '2', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

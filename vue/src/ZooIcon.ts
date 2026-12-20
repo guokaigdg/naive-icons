@@ -20,7 +20,7 @@ export const ZooIcon = defineComponent({
       children.push(h('ellipse', { cx: '24', cy: '30', rx: '6', ry: '4.5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '21.5', y: '26', width: '5', height: '4', rx: '2', fill: '#264653', stroke: 'none' }));
       children.push(h('path', { d: 'M24 30 V32 M24 32 C22 34 20 33 20 31 M24 32 C26 34 28 33 28 31', stroke: '#264653', 'stroke-width': sw(1.8), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

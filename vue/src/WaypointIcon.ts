@@ -14,7 +14,7 @@ export const WaypointIcon = defineComponent({
       children.push(h('path', { d: 'M8 38 C14 30 18 34 24 24 C28 17 34 18 40 12', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M24 18 L30 24 L24 30 L18 24 Z', fill: '#E76F51' }));
       children.push(h('circle', { cx: '24', cy: '24', r: '2.5', fill: '#FFFFFF', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const FlowerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -33,4 +33,3 @@ export const FlowerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 FlowerIcon.displayName = 'FlowerIcon';
 
 export default FlowerIcon;
-

@@ -12,12 +12,12 @@ export const AngryIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M14 16 L21 20', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M34 16 L27 20', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M14 16 L21 20', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M34 16 L27 20', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('circle', { cx: '18', cy: '23', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '30', cy: '23', r: '2', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M16 34 Q 24 26 32 34', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M16 34 Q 24 26 32 34', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

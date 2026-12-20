@@ -15,7 +15,7 @@ export const ScrewdriverIcon = defineComponent({
       children.push(h('rect', { x: '20', y: '20', width: '4', height: '16', fill: '#264653' }));
       children.push(h('path', { d: 'M19 36 L25 36 L24 42 L20 42 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M18 11 L26 11', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

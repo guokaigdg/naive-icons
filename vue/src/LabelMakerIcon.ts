@@ -15,7 +15,7 @@ export const LabelMakerIcon = defineComponent({
       children.push(h('rect', { x: '11', y: '22', width: '16', height: '5', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M32 19 L42 17 L42 31 L32 29 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M35 23 L39 23 M35 26 L39 26', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

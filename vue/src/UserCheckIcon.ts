@@ -15,7 +15,7 @@ export const UserCheckIcon = defineComponent({
       children.push(h('path', { d: 'M5 42 C 5 33 11 29 19 29 C 24 29 28 31 30 34 L 30 42 Z', fill: '#2A9D8F' }));
       children.push(h('circle', { cx: '34', cy: '33', r: '9', fill: '#588157' }));
       children.push(h('path', { d: 'M30 33 L33 36 L38 30', stroke: '#FFFFFF', 'stroke-width': sw(2.8), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

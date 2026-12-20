@@ -14,9 +14,9 @@ export const PresentationIcon = defineComponent({
       children.push(h('rect', { x: '6', y: '8', width: '36', height: '24', rx: '3', fill: '#264653' }));
       children.push(h('rect', { x: '9.5', y: '11.5', width: '29', height: '17', rx: '1.5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M14 24 L20 17 L25 22 L32 15', stroke: '#E76F51', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M24 32 L24 40', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M17 40 L31 40', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 32 L24 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('path', { d: 'M17 40 L31 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

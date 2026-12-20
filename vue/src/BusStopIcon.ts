@@ -17,7 +17,7 @@ export const BusStopIcon = defineComponent({
       children.push(h('circle', { cx: '15', cy: '19', r: '1.5', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '21', cy: '19', r: '1.5', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('path', { d: 'M28 11 H37 M28 17 H37', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const VolumeXIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -29,4 +29,3 @@ export const VolumeXIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
 VolumeXIcon.displayName = 'VolumeXIcon';
 
 export default VolumeXIcon;
-

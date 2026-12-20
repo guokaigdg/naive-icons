@@ -11,10 +11,10 @@ export const MenuIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('line', { x1: '10', y1: '15', x2: '38', y2: '15', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('line', { x1: '10', y1: '24', x2: '38', y2: '24', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('line', { x1: '14', y1: '33', x2: '34', y2: '33', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('line', { x1: '10', y1: '15', x2: '38', y2: '15', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(h('line', { x1: '10', y1: '24', x2: '38', y2: '24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(h('line', { x1: '14', y1: '33', x2: '34', y2: '33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

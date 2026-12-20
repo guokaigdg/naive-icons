@@ -16,7 +16,7 @@ export const CampfireIcon = defineComponent({
       children.push(h('path', { d: 'M24 19 C 26 22 27 24.5 27 26.5 C 27 28.5 25.7 29.5 24 29.5 C 22.3 29.5 21 28.5 21 26.5 C 21 24.5 22 22.5 24 19 Z', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '12.5', cy: '22', r: '1.6', fill: '#E76F51', stroke: 'none' }));
       children.push(h('circle', { cx: '35.5', cy: '18', r: '1.6', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

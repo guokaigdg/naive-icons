@@ -12,7 +12,7 @@ export const PlayIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '24', cy: '24', r: '19.2', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M19.2 16.32 L33.6 24 L19.2 31.68 Z', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

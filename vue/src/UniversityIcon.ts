@@ -19,8 +19,8 @@ export const UniversityIcon = defineComponent({
       children.push(h('rect', { x: '26', y: '24', width: '4', height: '14', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '33', y: '24', width: '4', height: '14', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '24', cy: '16.5', r: '2.2', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M7 39 H41 M6 42 H42', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M7 39 H41 M6 42 H42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

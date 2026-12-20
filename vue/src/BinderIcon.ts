@@ -17,7 +17,7 @@ export const BinderIcon = defineComponent({
       children.push(h('circle', { cx: '12', cy: '14', r: '2.5', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '12', cy: '24', r: '2.5', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '12', cy: '34', r: '2.5', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

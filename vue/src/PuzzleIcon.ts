@@ -11,7 +11,7 @@ export const PuzzleIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M10 12 H18 C 18 6.5 28 6.5 28 12 H36 V20 C 41.5 20 41.5 28 36 28 V38 H10 Z', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

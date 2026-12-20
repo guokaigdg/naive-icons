@@ -16,7 +16,7 @@ export const SatelliteIcon = defineComponent({
       children.push(h('rect', { x: '32', y: '22', width: '10', height: '4', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M24 18 L24 12', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M20 8 C22 6 26 6 28 8', stroke: '#E76F51', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

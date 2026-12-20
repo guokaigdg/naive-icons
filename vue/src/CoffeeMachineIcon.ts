@@ -16,7 +16,7 @@ export const CoffeeMachineIcon = defineComponent({
       children.push(h('path', { d: 'M18 32 H28', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M15 35 H31 V38 C31 41 28 42 23 42 C18 42 15 40 15 36 Z', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M31 36 C35 36 35 41 31 41', fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

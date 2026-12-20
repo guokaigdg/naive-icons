@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const HeartIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -30,4 +30,3 @@ export const HeartIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 HeartIcon.displayName = 'HeartIcon';
 
 export default HeartIcon;
-

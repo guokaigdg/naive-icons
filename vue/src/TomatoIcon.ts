@@ -15,7 +15,7 @@ export const TomatoIcon = defineComponent({
       children.push(h('path', { d: 'M24 14 C 20 8 16 8 15 12 C 18 15 21 16 24 15 C 27 16 30 15 33 12 C 32 8 28 8 24 14 Z', fill: '#588157' }));
       children.push(h('path', { d: 'M24 14 L24 9', stroke: '#588157', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('circle', { cx: '18', cy: '22', r: '2', fill: '#FFFFFF', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

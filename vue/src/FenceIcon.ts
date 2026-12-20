@@ -16,7 +16,7 @@ export const FenceIcon = defineComponent({
       children.push(h('path', { d: 'M32 40 V20 L36 14 L40 20 V40 Z', fill: '#8B5E3C' }));
       children.push(h('path', { d: 'M6 26 H42', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M6 34 H42', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

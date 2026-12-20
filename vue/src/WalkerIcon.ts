@@ -16,7 +16,7 @@ export const WalkerIcon = defineComponent({
       children.push(h('path', { d: 'M11.5 26h25', stroke: '#264653', 'stroke-width': sw(3.2) }));
       children.push(h('rect', { x: '8.5', y: '10', width: '9', height: '6', rx: '3', fill: '#E76F51' }));
       children.push(h('rect', { x: '30.5', y: '10', width: '9', height: '6', rx: '3', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

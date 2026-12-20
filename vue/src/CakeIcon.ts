@@ -17,7 +17,7 @@ export const CakeIcon = defineComponent({
       children.push(h('rect', { x: '20.42', y: '9.37', width: '7.16', height: '7.31', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M24 4.8 C 22.17 7.09 22.17 8.91 24 8.91 C 25.83 8.91 25.83 7.09 24 4.8 Z', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('path', { d: 'M7.54 38.63 L40.46 38.63', stroke: '#8B5E3C', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

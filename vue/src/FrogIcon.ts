@@ -18,10 +18,10 @@ export const FrogIcon = defineComponent({
       children.push(h('circle', { cx: '14', cy: '15', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '34', cy: '15', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('ellipse', { cx: '24', cy: '29', rx: '16', ry: '12', fill: '#588157' }));
-      children.push(h('path', { d: 'M13 29 Q 24 39 35 29', stroke: '#2A2A2A', fill: 'none', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M13 29 Q 24 39 35 29', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(2.5) }));
       children.push(h('circle', { cx: '11', cy: '33', r: '2', fill: '#F4A6A4', stroke: 'none' }));
       children.push(h('circle', { cx: '37', cy: '33', r: '2', fill: '#F4A6A4', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -19,9 +19,9 @@ export const FoodProcessorIcon = defineComponent({
       children.push(h('path', { d: 'M33 21 C 35.8 21.4 36.8 23.6 36.4 26.2', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('rect', { x: '12.6', y: '13.4', width: '22.8', height: '4.4', rx: '2.2', fill: '#E9C46A' }));
       children.push(h('rect', { x: '19.6', y: '9', width: '7.2', height: '5', rx: '2.1', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M22.4 19.4 V 27.4 M 22.4 23.4 L 26.4 25.8', stroke: '#2A2A2A', 'stroke-width': sw(1.6), fill: 'none' }));
+      children.push(h('path', { d: 'M22.4 19.4 V 27.4 M 22.4 23.4 L 26.4 25.8', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.6), fill: 'none' }));
       children.push(h('path', { d: 'M17.4 25.4 C 18.6 26.6 19.8 27.2 21 27.4', stroke: '#2A9D8F', 'stroke-width': sw(1.6), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

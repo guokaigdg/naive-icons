@@ -18,7 +18,7 @@ export const DonutIcon = defineComponent({
       children.push(h('rect', { x: '10.8', y: '21', width: '5.6', height: '3.6', rx: '1.8', transform: 'rotate(-35 13.6 22.8)', fill: '#588157', stroke: 'none' }));
       children.push(h('rect', { x: '29.1', y: '29.1', width: '5.6', height: '3.6', rx: '1.8', transform: 'rotate(15 31.9 30.9)', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('rect', { x: '15.7', y: '31', width: '5.6', height: '3.6', rx: '1.8', transform: 'rotate(60 18.5 32.8)', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

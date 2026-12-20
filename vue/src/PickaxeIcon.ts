@@ -14,7 +14,7 @@ export const PickaxeIcon = defineComponent({
       children.push(h('path', { d: 'M6 16 C14 4 34 4 42 16 C34 14 14 14 6 16 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M24 12 V41', stroke: '#8B5E3C', 'stroke-width': sw(6), fill: 'none' }));
       children.push(h('rect', { x: '20', y: '11', width: '8', height: '5', rx: '2', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

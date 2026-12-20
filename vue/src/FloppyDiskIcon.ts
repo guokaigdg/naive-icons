@@ -16,7 +16,7 @@ export const FloppyDiskIcon = defineComponent({
       children.push(h('rect', { x: '25.5', y: '9.5', width: '3.5', height: '8', fill: '#264653', stroke: 'none' }));
       children.push(h('rect', { x: '13', y: '24', width: '22', height: '11', rx: '1.5', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M17 28 H31 M17 31.5 H27', stroke: '#264653', 'stroke-width': sw(1.6), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

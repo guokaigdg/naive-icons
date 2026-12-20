@@ -16,8 +16,8 @@ export const ScoreboardIcon = defineComponent({
       children.push(h('circle', { cx: '14', cy: '19', r: '3', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '19', cy: '19', r: '3', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '30', cy: '19', r: '3', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M14 30 L12 40 M34 30 L36 40', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M14 30 L12 40 M34 30 L36 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

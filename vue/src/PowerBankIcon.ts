@@ -16,7 +16,7 @@ export const PowerBankIcon = defineComponent({
       children.push(h('rect', { x: '18', y: '28', width: '5', height: '6', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '25', y: '28', width: '5', height: '6', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M20 38 L28 38', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

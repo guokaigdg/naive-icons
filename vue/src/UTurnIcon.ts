@@ -13,7 +13,7 @@ export const UTurnIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M16 40 L16 22 C16 14 32 14 32 22 L32 34', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M32 34 L26 28 M32 34 L38 28', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

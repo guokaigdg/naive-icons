@@ -17,10 +17,10 @@ export const CuttingBoardIcon = defineComponent({
         h('g', { transform: 'rotate(-22 24 25)' }, [
           h('rect', { x: '12', y: '22', width: '10', height: '6', rx: '3', fill: '#264653' }),
           h('path', { d: 'M21 20 L33 20 C 35.5 20 37 22 36.5 24.5 C 34.5 26 31 26 27 26 L21 26 Z', fill: '#FFFFFF', 'stroke-width': sw(2.4) }),
-          h('path', { d: 'M21 20 L21 26', stroke: '#2A2A2A', 'stroke-width': sw(1.8) }),
+          h('path', { d: 'M21 20 L21 26', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.8) }),
         ]),
       );
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

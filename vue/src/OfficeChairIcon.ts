@@ -13,10 +13,10 @@ export const OfficeChairIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '13', y: '7', width: '22', height: '17', rx: '4', fill: '#264653' }));
       children.push(h('rect', { x: '9', y: '24', width: '30', height: '6', rx: '3', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 30 L24 37 M15 37 L33 37', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M24 30 L24 37 M15 37 L33 37', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('circle', { cx: '12', cy: '39', r: '2.5', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '36', cy: '39', r: '2.5', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

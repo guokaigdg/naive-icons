@@ -14,7 +14,7 @@ export const AxeIcon = defineComponent({
       children.push(h('path', { d: 'M31 14 V41', stroke: '#8B5E3C', 'stroke-width': sw(6), fill: 'none' }));
       children.push(h('path', { d: 'M31 7 C21 6 11 11 8 20 C14 19 21 23 25 29 L31 27 Z', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '29', y: '8', width: '8', height: '18', rx: '3', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,9 +14,9 @@ export const IdCardIcon = defineComponent({
       children.push(h('rect', { x: '8', y: '11', width: '32', height: '26', rx: '4', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '17', cy: '20', r: '4', fill: '#264653' }));
       children.push(h('path', { d: 'M11 29 C13 26 16 25 17 25 C19 25 22 26 23 29', fill: '#264653', stroke: '#264653', 'stroke-width': sw(1) }));
-      children.push(h('path', { d: 'M28 18 L36 18 M28 23 L36 23 M28 28 L33 28', stroke: '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M28 18 L36 18 M28 23 L36 23 M28 28 L33 28', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M8 37 L40 37', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

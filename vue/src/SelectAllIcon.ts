@@ -13,7 +13,7 @@ export const SelectAllIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M8 8 L16 8 M8 8 L8 16 M40 8 L32 8 M40 8 L40 16 M8 40 L16 40 M8 40 L8 32 M40 40 L32 40 M40 40 L40 32', stroke: '#E76F51', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('rect', { x: '16', y: '16', width: '16', height: '16', rx: '2', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

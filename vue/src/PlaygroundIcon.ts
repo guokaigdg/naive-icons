@@ -14,7 +14,7 @@ export const PlaygroundIcon = defineComponent({
       children.push(h('path', { d: 'M7 40 V10 H41 V40', fill: 'none' }));
       children.push(h('path', { d: 'M19 10 V30 M29 10 V30', 'stroke-width': sw(2.5) }));
       children.push(h('rect', { x: '17', y: '30', width: '14', height: '4', rx: '1', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

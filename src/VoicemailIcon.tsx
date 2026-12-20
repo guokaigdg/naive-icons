@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const VoicemailIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -19,7 +19,7 @@ export const VoicemailIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M14 26 L34 26" stroke="#2A2A2A" strokeWidth={sw(4)} fill="none"/>
+<path d="M14 26 L34 26" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4)} fill="none"/>
 <circle cx="14" cy="26" r="7" fill="#2A9D8F"/>
 <circle cx="34" cy="26" r="7" fill="#E76F51"/>
 

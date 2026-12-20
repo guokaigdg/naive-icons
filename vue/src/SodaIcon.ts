@@ -19,7 +19,7 @@ export const SodaIcon = defineComponent({
       children.push(h('circle', { cx: '20', cy: '30', r: '1.6', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '26', cy: '34', r: '1.3', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '28', cy: '27', r: '1.2', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

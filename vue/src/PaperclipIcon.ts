@@ -12,7 +12,7 @@ export const PaperclipIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M17 31 L28 20 A 5 5 0 0 0 21 13 L 12 22 A 9 9 0 0 0 25 35 L 33 27', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

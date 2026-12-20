@@ -18,7 +18,7 @@ export const ClimbingIcon = defineComponent({
       children.push(h('path', { d: 'M20.5 22.5 L26.5 24', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M18.5 27 L25.5 30', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('path', { d: 'M18.5 27 L15.5 34 L17 39', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

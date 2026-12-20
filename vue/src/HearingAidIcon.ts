@@ -16,7 +16,7 @@ export const HearingAidIcon = defineComponent({
       children.push(h('rect', { x: '24', y: '10', width: '12', height: '18', rx: '4', fill: '#264653' }));
       children.push(h('circle', { cx: '30', cy: '16', r: '2', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('path', { d: 'M26 24 L34 24', stroke: '#E9C46A', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

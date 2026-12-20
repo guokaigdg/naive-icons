@@ -17,7 +17,7 @@ export const CarIcon = defineComponent({
       children.push(h('circle', { cx: '15', cy: '32.5', r: '1.6', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '33', cy: '32.5', r: '1.6', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '38.5', cy: '26', r: '1.8', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

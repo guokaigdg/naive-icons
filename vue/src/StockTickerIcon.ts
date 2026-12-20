@@ -15,7 +15,7 @@ export const StockTickerIcon = defineComponent({
       children.push(h('path', { d: 'M11 33 H37', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M11 30.5 L17.5 24 L22.5 27.5 L29.5 20', stroke: '#E9C46A', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M25.5 20 H29.5 V24', stroke: '#E9C46A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

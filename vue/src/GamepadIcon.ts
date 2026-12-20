@@ -15,7 +15,7 @@ export const GamepadIcon = defineComponent({
       children.push(h('path', { d: 'M14 24 L14 30 M11 27 L17 27', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '32', cy: '24', r: '2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '37', cy: '28', r: '2', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const AreaChartIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -19,7 +19,7 @@ export const AreaChartIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M7 8 L7 41 L41 41" stroke="#2A2A2A" strokeWidth={sw(3.5)} fill="none"/>
+<path d="M7 8 L7 41 L41 41" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
 <path d="M11 34 L18 22 L26 28 L38 13 L38 38 L11 38 Z" fill="#2A9D8F"/>
 
     </svg>

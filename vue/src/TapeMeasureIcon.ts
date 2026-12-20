@@ -15,7 +15,7 @@ export const TapeMeasureIcon = defineComponent({
       children.push(h('circle', { cx: '18', cy: '28', r: '4', fill: '#264653', stroke: 'none' }));
       children.push(h('rect', { x: '26', y: '22', width: '16', height: '6', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M30 22 L30 25 M34 22 L34 25 M38 22 L38 25', stroke: '#264653', 'stroke-width': sw(1.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

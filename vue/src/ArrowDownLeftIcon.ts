@@ -11,9 +11,9 @@ export const ArrowDownLeftIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M37.44 10.56 L21.17 26.83', stroke: '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('path', { d: 'M37.44 10.56 L21.17 26.83', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M11.27 36.73 L14.81 20.46 L27.54 33.19 Z', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

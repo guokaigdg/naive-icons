@@ -14,7 +14,7 @@ export const ShovelIcon = defineComponent({
       children.push(h('path', { d: 'M24 10 L24 26', stroke: '#8B5E3C', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M19 10 L29 10', stroke: '#8B5E3C', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M18 26 L30 26 L30 34 C30 38 24 42 24 42 C24 42 18 38 18 34 Z', fill: '#2A9D8F' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

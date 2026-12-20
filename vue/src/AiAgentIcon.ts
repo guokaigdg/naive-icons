@@ -17,7 +17,7 @@ export const AiAgentIcon = defineComponent({
       children.push(h('circle', { cx: '18', cy: '22', r: '3', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '30', cy: '22', r: '3', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M19 29 Q24 32.5 29 29', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

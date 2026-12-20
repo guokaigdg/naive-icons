@@ -14,7 +14,7 @@ export const EyeIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '7', fill: '#264653', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '24', r: '3.2', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '26.4', cy: '21.6', r: '1.9', fill: '#FFFFFF', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const CuttingBoardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -24,7 +24,7 @@ export const CuttingBoardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
 <g transform="rotate(-22 24 25)">
 <rect x="12" y="22" width="10" height="6" rx="3" fill="#264653"/>
 <path d="M21 20 L33 20 C 35.5 20 37 22 36.5 24.5 C 34.5 26 31 26 27 26 L21 26 Z" fill="#FFFFFF" strokeWidth={sw(2.4)}/>
-<path d="M21 20 L21 26" stroke="#2A2A2A" strokeWidth={sw(1.8)}/>
+<path d="M21 20 L21 26" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(1.8)}/>
 </g>
 
     </svg>

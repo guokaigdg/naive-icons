@@ -12,11 +12,11 @@ export const BellIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M10 34 C 10 12 38 12 38 34 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M8 34 L40 34', stroke: '#2A2A2A', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M8 34 L40 34', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M20 38 C 20 42 28 42 28 38', fill: '#E76F51' }));
       children.push(h('circle', { cx: '24', cy: '24', r: '1.5', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '24', cy: '29', r: '1.5', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -12,7 +12,7 @@ export const PieChartIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M24 24 L24 8 A 16 16 0 0 1 39.31 16 Z', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

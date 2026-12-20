@@ -12,7 +12,7 @@ export const FolderOpenIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M6 14 L6 38 L40 38 L40 18 L22 18 L18 12 L6 12 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M8 22 L42 22 L34 40 L16 40 Z', fill: '#2A9D8F' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -12,10 +12,10 @@ export const JackhammerIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '16', y: '8', width: '16', height: '12', rx: '3', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M16 10 L8 6 M32 10 L40 6', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M16 10 L8 6 M32 10 L40 6', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M24 20 L24 40', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M20 30 L28 30', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

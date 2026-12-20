@@ -11,9 +11,9 @@ export const CheckCircleIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: 'none', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
       children.push(h('path', { d: 'M15 24.5 L21 30.5 L32 18.5', fill: 'none', stroke: '#588157', 'stroke-width': sw(4) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -42,7 +42,7 @@ function toDisplayName(name: string): string {
  */
 export function createIcon(name: string, body: IconBody) {
   const Component = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-    const labelled = Boolean(props.title || props['aria-label'] || props.role);
+    const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
     const sw = scaledStroke(props.strokeWidth);
     return (
       <svg

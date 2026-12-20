@@ -18,9 +18,9 @@ export const MushroomIcon = defineComponent({
       children.push(h('path', { d: 'M18 26 L 18 37 C 18 41 30 41 30 37 L 30 26 Z', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '22', cy: '31', r: '1.4', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '26', cy: '31', r: '1.4', fill: '#2A2A2A' }));
-      children.push(h('path', { d: 'M22 34 Q 24 36 26 34', stroke: '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
+      children.push(h('path', { d: 'M22 34 Q 24 36 26 34', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
       children.push(h('path', { d: 'M10 42 L38 42', stroke: '#588157', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

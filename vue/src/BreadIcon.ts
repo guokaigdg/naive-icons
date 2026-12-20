@@ -15,7 +15,7 @@ export const BreadIcon = defineComponent({
       children.push(h('path', { d: 'M16 24 C 18 28 16 32 18 36', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M24 22 C 26 27 24 32 26 38', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M32 24 C 34 28 32 32 34 36', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

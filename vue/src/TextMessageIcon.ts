@@ -14,7 +14,7 @@ export const TextMessageIcon = defineComponent({
       children.push(h('circle', { cx: '16', cy: '21', r: '2.6', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '21', r: '2.6', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '32', cy: '21', r: '2.6', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

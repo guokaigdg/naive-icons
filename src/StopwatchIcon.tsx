@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const StopwatchIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -22,7 +22,7 @@ export const StopwatchIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
 <rect x="20" y="7" width="8" height="6" rx="2" fill="#264653"/>
 <path d="M32 17 L36 14" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
 <circle cx="24" cy="27" r="12" fill="#2A9D8F"/>
-<path d="M24 19 L24 27 L30 31" stroke="#2A2A2A" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M24 19 L24 27 L30 31" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
 
     </svg>
   );

@@ -18,7 +18,7 @@ export const WindmillIcon = defineComponent({
       children.push(h('rect', { x: '22', y: '4.5', width: '4', height: '12.5', rx: '2', fill: '#E76F51', transform: 'rotate(225 24 17)' }));
       children.push(h('rect', { x: '22', y: '4.5', width: '4', height: '12.5', rx: '2', fill: '#E76F51', transform: 'rotate(315 24 17)' }));
       children.push(h('circle', { cx: '24', cy: '17', r: '2.6', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

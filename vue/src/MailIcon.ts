@@ -11,10 +11,10 @@ export const MailIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '6', y: '12', width: '36', height: '24', rx: '3', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M6 14 L24 28 L42 14', stroke: '#2A2A2A' }));
+      children.push(h('path', { d: 'M6 14 L24 28 L42 14', stroke: props.color ?? '#2A2A2A' }));
       children.push(h('circle', { cx: '20', cy: '22', r: '1.5', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '28', cy: '22', r: '1.5', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

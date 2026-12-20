@@ -13,7 +13,7 @@ export const ScalpelIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M32 8 L18 30', stroke: '#264653', 'stroke-width': sw(6), fill: 'none' }));
       children.push(h('path', { d: 'M18 26 C14 31 11 36 9 41 C15 38 20 34 22 29 Z', fill: '#FAEDCD' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

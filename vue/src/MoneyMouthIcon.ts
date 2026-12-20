@@ -16,7 +16,7 @@ export const MoneyMouthIcon = defineComponent({
       children.push(h('path', { d: 'M31 15 C28 15 28 19 31 19 C34 19 34 22 31 22 M31 13 V24', stroke: '#264653', 'stroke-width': sw(1.5), fill: 'none' }));
       children.push(h('rect', { x: '16', y: '29', width: '16', height: '7', rx: '1', fill: '#2A9D8F' }));
       children.push(h('circle', { cx: '24', cy: '32.5', r: '2', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -12,7 +12,7 @@ export const StopIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '24', cy: '24', r: '19.2', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '17.28', y: '17.28', width: '13.44', height: '13.44', rx: '2.4', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

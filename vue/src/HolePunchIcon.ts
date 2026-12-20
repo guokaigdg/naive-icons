@@ -14,7 +14,7 @@ export const HolePunchIcon = defineComponent({
       children.push(h('path', { d: 'M10 19 L17 9 L31 9 L38 19 Z', fill: '#264653' }));
       children.push(h('circle', { cx: '19', cy: '27', r: '2.5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '29', cy: '27', r: '2.5', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

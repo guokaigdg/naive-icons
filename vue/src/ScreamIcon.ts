@@ -14,10 +14,10 @@ export const ScreamIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '17.5', cy: '18.5', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '30.5', cy: '18.5', r: '2', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M14.5 13.5 C 16 11.5 18.5 11.5 20 13.5', stroke: '#2A2A2A', 'stroke-width': sw(2.2), fill: 'none' }));
-      children.push(h('path', { d: 'M28 13.5 C 29.5 11.5 32 11.5 33.5 13.5', stroke: '#2A2A2A', 'stroke-width': sw(2.2), fill: 'none' }));
+      children.push(h('path', { d: 'M14.5 13.5 C 16 11.5 18.5 11.5 20 13.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.2), fill: 'none' }));
+      children.push(h('path', { d: 'M28 13.5 C 29.5 11.5 32 11.5 33.5 13.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.2), fill: 'none' }));
       children.push(h('ellipse', { cx: '24', cy: '30', rx: '5.5', ry: '7', fill: '#2A2A2A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

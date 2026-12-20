@@ -15,7 +15,7 @@ export const FishingIcon = defineComponent({
       children.push(h('path', { d: 'M34 12 C40 16 40 24 36 28', fill: 'none' }));
       children.push(h('path', { d: 'M36 28 C31 30 31 36 36 36', fill: 'none', 'stroke-width': sw(2.5) }));
       children.push(h('path', { d: 'M8 42 H40', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -13,7 +13,7 @@ export const MoonIcon = defineComponent({
       children.push(h('path', { d: 'M32 6 C 22 8 14 16 14 26 C 14 36 22 42 32 42 C 24 40 20 32 22 24 C 24 16 28 10 32 6 Z', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '36', cy: '14', r: '1.5', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '40', cy: '22', r: '1.5', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

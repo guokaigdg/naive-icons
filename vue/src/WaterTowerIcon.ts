@@ -17,7 +17,7 @@ export const WaterTowerIcon = defineComponent({
       children.push(h('path', { d: 'M17.5 29 L13.5 41 M30.5 29 L34.5 41', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M17 31.5 L34 40 M31 31.5 L14 40', 'stroke-width': sw(2.2), fill: 'none' }));
       children.push(h('rect', { x: '14.2', y: '17', width: '19.6', height: '2.8', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

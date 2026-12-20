@@ -11,9 +11,9 @@ export const CornerDownRightIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 10 L32 10 L32 30', stroke: '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('path', { d: 'M10 10 L32 10 L32 30', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M32 35.5 L37.4 28.8 L26.6 28.8 Z', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

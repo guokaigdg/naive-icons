@@ -11,7 +11,7 @@ export type IconProps = IconBaseProps;
  * 重复进 945 个文件——实测这一项就占掉每枚图标约 100 B。
  */
 export const iconPropDefs = {
-  size: { type: [Number, String] as PropType<number | string>, default: undefined },
+  size: { type: [Number, String] as PropType<number | string | null>, default: undefined },
   color: { type: String as PropType<string>, default: undefined },
   strokeWidth: { type: [Number, String] as PropType<number | string>, default: undefined },
   fill: { type: String as PropType<string>, default: undefined },

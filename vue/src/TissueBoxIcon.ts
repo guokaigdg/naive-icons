@@ -15,7 +15,7 @@ export const TissueBoxIcon = defineComponent({
       children.push(h('ellipse', { cx: '24', cy: '26', rx: '9', ry: '3', fill: '#264653', stroke: 'none' }));
       children.push(h('path', { d: 'M16 27 C 15 22 12 19 11 15 C 15 13.5 20 15 22 19 C 23 14 28 12.5 30 16.5 C 32 20 32 24 31 27 Z', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M9 33 H39', stroke: '#FAEDCD', 'stroke-width': sw(2.2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

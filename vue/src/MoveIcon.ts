@@ -16,7 +16,7 @@ export const MoveIcon = defineComponent({
       children.push(h('path', { d: 'M24 43 L19 35 L29 35 Z', fill: '#E76F51', stroke: 'none' }));
       children.push(h('path', { d: 'M5 24 L13 19 L13 29 Z', fill: '#E76F51', stroke: 'none' }));
       children.push(h('path', { d: 'M43 24 L35 19 L35 29 Z', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

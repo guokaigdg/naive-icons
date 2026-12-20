@@ -14,7 +14,7 @@ export const VideoOffIcon = defineComponent({
       children.push(h('rect', { x: '6', y: '14', width: '24', height: '20', rx: '3', fill: '#264653' }));
       children.push(h('path', { d: 'M30 20 L40 15 L40 33 L30 28 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M8 40 L40 8', stroke: '#E76F51', 'stroke-width': sw(4.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,7 +14,7 @@ export const MouseIcon = defineComponent({
       children.push(h('rect', { x: '14', y: '8', width: '20', height: '32', rx: '10', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M14 20 L34 20', 'stroke-width': sw(2.5) }));
       children.push(h('rect', { x: '21.5', y: '12', width: '5', height: '4', rx: '2', fill: '#E76F51', 'stroke-width': sw(2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

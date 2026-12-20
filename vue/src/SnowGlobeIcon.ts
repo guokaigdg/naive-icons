@@ -20,7 +20,7 @@ export const SnowGlobeIcon = defineComponent({
       children.push(h('circle', { cx: '30', cy: '24', r: '1.4', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('circle', { cx: '15', cy: '21', r: '1.4', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('rect', { x: '12', y: '33', width: '24', height: '9', rx: '3', fill: '#8B5E3C' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,7 +14,7 @@ export const TreeIcon = defineComponent({
       children.push(h('rect', { x: '20.16', y: '29.76', width: '7.68', height: '11.52', fill: '#8B5E3C' }));
       children.push(h('circle', { cx: '20.16', cy: '16.32', r: '1.44', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '27.84', cy: '16.32', r: '1.44', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

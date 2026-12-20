@@ -16,7 +16,7 @@ export const ImagePlusIcon = defineComponent({
       children.push(h('path', { d: 'M9 33 L16 24 L22 30 L27 25 L33 32', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '35', cy: '35', r: '8', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M35 31 L35 39 M31 35 L39 35', stroke: '#E76F51', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

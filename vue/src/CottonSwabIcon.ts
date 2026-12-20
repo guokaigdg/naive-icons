@@ -13,7 +13,7 @@ export const CottonSwabIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M24 43 V24', stroke: '#8B5E3C', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('ellipse', { cx: '24', cy: '15', rx: '6', ry: '8', fill: '#FFFFFF' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

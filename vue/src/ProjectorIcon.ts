@@ -14,8 +14,8 @@ export const ProjectorIcon = defineComponent({
       children.push(h('rect', { x: '8', y: '18', width: '24', height: '16', rx: '3', fill: '#264653' }));
       children.push(h('circle', { cx: '20', cy: '26', r: '5', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M32 22 L42 14 L42 38 L32 30 Z', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M14 34 L14 39 M26 34 L26 39', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M14 34 L14 39 M26 34 L26 39', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

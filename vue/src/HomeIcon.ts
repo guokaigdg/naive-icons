@@ -15,7 +15,7 @@ export const HomeIcon = defineComponent({
       children.push(h('rect', { x: '20', y: '28', width: '8', height: '12', fill: '#264653' }));
       children.push(h('circle', { cx: '16', cy: '30', r: '1.5', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '32', cy: '30', r: '1.5', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

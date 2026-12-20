@@ -13,7 +13,7 @@ export const ImageOffIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '7', y: '9', width: '34', height: '30', rx: '5', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M16 17 L32 31 M32 17 L16 31', stroke: '#E76F51', 'stroke-width': sw(4.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

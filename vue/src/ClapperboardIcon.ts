@@ -15,7 +15,7 @@ export const ClapperboardIcon = defineComponent({
       children.push(h('path', { d: 'M12 9 L18 20' }));
       children.push(h('path', { d: 'M21 9 L27 20' }));
       children.push(h('path', { d: 'M30 9 L36 20' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

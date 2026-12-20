@@ -12,7 +12,7 @@ export const QuoteIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M9 30 C9 21 13 14 20 10 L20 17 C16 20 14 24 14 30 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M25 30 C25 21 29 14 36 10 L36 17 C32 20 30 24 30 30 Z', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

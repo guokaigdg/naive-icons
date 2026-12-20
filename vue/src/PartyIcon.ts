@@ -15,11 +15,11 @@ export const PartyIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '28', r: '12', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '20', cy: '27', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '28', cy: '27', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M20 32 C22 35 26 35 28 32', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M20 32 C22 35 26 35 28 32', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '9', cy: '20', r: '1.5', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('circle', { cx: '39', cy: '16', r: '1.5', fill: '#E76F51', stroke: 'none' }));
       children.push(h('circle', { cx: '38', cy: '28', r: '1.5', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

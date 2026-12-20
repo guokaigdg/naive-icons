@@ -16,7 +16,7 @@ export const VacuumCleanerIcon = defineComponent({
       children.push(h('circle', { cx: '20', cy: '38', r: '3', fill: '#264653' }));
       children.push(h('path', { d: 'M26 27 C36 27 38 18 33 14', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('rect', { x: '30', y: '8', width: '10', height: '6', rx: '2', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

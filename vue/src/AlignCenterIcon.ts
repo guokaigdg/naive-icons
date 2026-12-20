@@ -11,8 +11,8 @@ export const AlignCenterIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 12 L38 12 M15 21 L33 21 M12 30 L36 30 M17 39 L31 39', stroke: '#2A2A2A', 'stroke-width': sw(4.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M10 12 L38 12 M15 21 L33 21 M12 30 L36 30 M17 39 L31 39', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -11,9 +11,9 @@ export const PaintRollerIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '10', y: '8', width: '22', height: '10', rx: '3', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M32 13 L38 13 L38 28 L26 28 L26 34', fill: 'none', stroke: '#2A2A2A' }));
+      children.push(h('path', { d: 'M32 13 L38 13 L38 28 L26 28 L26 34', fill: 'none', stroke: props.color ?? '#2A2A2A' }));
       children.push(h('rect', { x: '22', y: '32', width: '8', height: '10', rx: '2', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

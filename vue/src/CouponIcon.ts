@@ -15,7 +15,7 @@ export const CouponIcon = defineComponent({
       children.push(h('circle', { cx: '18', cy: '20', r: '2.2', fill: '#E76F51', stroke: 'none' }));
       children.push(h('circle', { cx: '30', cy: '28', r: '2.2', fill: '#E76F51', stroke: 'none' }));
       children.push(h('path', { d: 'M17.5 30 L30.5 18', stroke: '#E76F51', 'stroke-width': sw(2.4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

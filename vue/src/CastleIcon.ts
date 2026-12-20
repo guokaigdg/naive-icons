@@ -14,7 +14,7 @@ export const CastleIcon = defineComponent({
       children.push(h('rect', { x: '20', y: '28', width: '8', height: '12', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '12', y: '23', width: '4', height: '5', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('rect', { x: '32', y: '23', width: '4', height: '5', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

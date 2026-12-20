@@ -13,8 +13,8 @@ export const WebcamIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '20', r: '11', fill: '#264653' }));
       children.push(h('circle', { cx: '24', cy: '20', r: '5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '20', r: '2', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 31 L24 38 M10 38 L38 38', stroke: '#2A2A2A', fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 31 L24 38 M10 38 L38 38', stroke: props.color ?? '#2A2A2A', fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

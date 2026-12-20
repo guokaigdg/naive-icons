@@ -17,7 +17,7 @@ export const SafetyGogglesIcon = defineComponent({
       children.push(h('path', { d: 'M7 20 H4.7 M41 20 H43.3', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M11 22.5 H15', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M30 22.5 H34', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -16,7 +16,7 @@ export const EyeOffIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '3.2', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '26.4', cy: '21.6', r: '1.9', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('path', { d: 'M8 8 L 40 40', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

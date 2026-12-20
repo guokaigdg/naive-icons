@@ -12,9 +12,9 @@ export const ArrowUpDownIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M16.5 19 L24 8 L31.5 19 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 15 L24 33', stroke: '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('path', { d: 'M24 15 L24 33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M31.5 29 L24 40 L16.5 29 Z', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

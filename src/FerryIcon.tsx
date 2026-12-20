@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const FerryIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -21,7 +21,7 @@ export const FerryIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 
 <path d="M6 30 L42 30 L38 40 L10 40 Z" fill="#E76F51"/>
 <rect x="14" y="18" width="20" height="12" rx="2" fill="#FAEDCD"/>
-<path d="M24 18 L24 10 M18 10 L30 10" stroke="#2A2A2A" strokeWidth={sw(3.5)} fill="none"/>
+<path d="M24 18 L24 10 M18 10 L30 10" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
 
     </svg>
   );

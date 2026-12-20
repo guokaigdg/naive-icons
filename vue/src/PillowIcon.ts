@@ -14,7 +14,7 @@ export const PillowIcon = defineComponent({
       children.push(h('rect', { x: '7', y: '14', width: '34', height: '22', rx: '8', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M14 20 C18 24 18 26 14 30 M34 20 C30 24 30 26 34 30', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M20 24 L28 24', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,7 +14,7 @@ export const JuiceIcon = defineComponent({
       children.push(h('path', { d: 'M15 15 L33 15 L31 42 L17 42 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M28 7 L21 17', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('circle', { cx: '31', cy: '9', r: '3', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

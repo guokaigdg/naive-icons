@@ -15,7 +15,7 @@ export const MagazineIcon = defineComponent({
       children.push(h('rect', { x: '8', y: '6', width: '32', height: '9', rx: '2', fill: '#E76F51', stroke: 'none' }));
       children.push(h('rect', { x: '13', y: '20', width: '22', height: '13', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M15 38 L33 38', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

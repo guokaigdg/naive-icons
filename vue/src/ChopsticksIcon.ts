@@ -13,7 +13,7 @@ export const ChopsticksIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M10 38 L28 10', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M16 40 L34 12', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

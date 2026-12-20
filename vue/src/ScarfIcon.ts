@@ -16,7 +16,7 @@ export const ScarfIcon = defineComponent({
       children.push(h('path', { d: 'M9 8 C 9 4.5 39 4.5 39 8 V10.5 C 39 14 9 14 9 10.5 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M16 25 H23 M27 31 H34', stroke: '#FAEDCD', 'stroke-width': sw(2.4), fill: 'none' }));
       children.push(h('path', { d: 'M17 33 V36.5 M21 33 V36.5 M27.5 39 V42.5 M31.5 39 V42.5', 'stroke-width': sw(2.2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

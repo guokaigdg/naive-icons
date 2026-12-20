@@ -16,7 +16,7 @@ export const VaccineVialIcon = defineComponent({
       children.push(h('rect', { x: '15', y: '5', width: '18', height: '8', rx: '2', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M19 16 H29', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M26 20 H29 M26 22.5 H29', stroke: '#264653', 'stroke-width': sw(1.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

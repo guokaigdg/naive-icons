@@ -15,7 +15,7 @@ export const FileClockIcon = defineComponent({
       children.push(h('path', { d: 'M24 6 L24 18 L36 18', fill: '#F4A6A4' }));
       children.push(h('circle', { cx: '29', cy: '31', r: '8', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M29 26.5 L29 31 L33 34', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

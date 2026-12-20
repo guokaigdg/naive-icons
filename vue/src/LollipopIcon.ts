@@ -14,7 +14,7 @@ export const LollipopIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '17', r: '10', fill: '#F4A6A4' }));
       children.push(h('path', { d: 'M24 17 C28 13 32 17 29 21 C26 25 20 21 20 17 C20 12 26 10 29 13', stroke: '#FFFFFF', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M24 27 L24 42', stroke: '#8B5E3C', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

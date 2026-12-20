@@ -21,7 +21,7 @@ export const BakeryIcon = defineComponent({
       children.push(h('path', { d: 'M14.8 27.2 L15.6 29.4 M18 26.9 L18.8 29.1', stroke: '#FAEDCD', 'stroke-width': sw(1.6), fill: 'none' }));
       children.push(h('rect', { x: '28', y: '26', width: '8', height: '15', fill: '#2A9D8F' }));
       children.push(h('circle', { cx: '30.5', cy: '34', r: '1.2', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -16,7 +16,7 @@ export const FileCabinetIcon = defineComponent({
       children.push(h('rect', { x: '15', y: '20', width: '18', height: '9', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '15', y: '31', width: '18', height: '9', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M21 13 L27 13 M21 24 L27 24 M21 35 L27 35', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

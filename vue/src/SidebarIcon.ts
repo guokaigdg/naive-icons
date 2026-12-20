@@ -12,10 +12,10 @@ export const SidebarIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '6', y: '11', width: '36', height: '26', rx: '4', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M20 11 L20 37', stroke: '#2A2A2A', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M20 11 L20 37', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5) }));
       children.push(h('rect', { x: '9', y: '15', width: '8', height: '7', rx: '2', fill: '#264653', stroke: 'none' }));
       children.push(h('rect', { x: '9', y: '25', width: '8', height: '7', rx: '2', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

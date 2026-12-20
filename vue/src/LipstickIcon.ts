@@ -13,7 +13,7 @@ export const LipstickIcon = defineComponent({
       children.push(h('rect', { x: '16', y: '22', width: '16', height: '20', rx: '2', fill: '#264653' }));
       children.push(h('path', { d: 'M18 22 V12 L30 8 V22 Z', fill: '#E76F51' }));
       children.push(h('rect', { x: '18', y: '27', width: '12', height: '4', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

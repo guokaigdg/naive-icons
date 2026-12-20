@@ -18,7 +18,7 @@ export const PetriDishIcon = defineComponent({
       children.push(h('circle', { cx: '21', cy: '27.5', r: '2.1', fill: '#E76F51', stroke: 'none' }));
       children.push(h('circle', { cx: '29', cy: '27', r: '1.6', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '23.5', r: '1.5', fill: '#588157', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

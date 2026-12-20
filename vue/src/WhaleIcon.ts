@@ -15,7 +15,7 @@ export const WhaleIcon = defineComponent({
       children.push(h('path', { d: 'M 17.5 14.5 C 15.8 10.5 16.5 7 19 5.5', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M 8.2 28.5 C 11.5 30.5 15 31 18.5 30.5', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('circle', { cx: '15', cy: '22', r: '1.4', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

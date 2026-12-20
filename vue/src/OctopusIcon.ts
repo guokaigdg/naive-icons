@@ -17,7 +17,7 @@ export const OctopusIcon = defineComponent({
       children.push(h('path', { d: 'M32 31 C 34 36 30 37 32 42', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('circle', { cx: '18', cy: '20', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '30', cy: '20', r: '2', fill: '#2A2A2A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

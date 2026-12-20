@@ -15,7 +15,7 @@ export const DeskIcon = defineComponent({
       children.push(h('path', { d: 'M10 25 L10 41 M38 25 L38 41', stroke: '#8B5E3C', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('rect', { x: '26', y: '28', width: '12', height: '9', rx: '2', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M30 32 L34 32', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

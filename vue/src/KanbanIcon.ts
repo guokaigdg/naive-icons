@@ -13,7 +13,7 @@ export const KanbanIcon = defineComponent({
       children.push(h('rect', { x: '7', y: '8', width: '10', height: '32', rx: '2', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '19', y: '8', width: '10', height: '22', rx: '2', fill: '#E9C46A' }));
       children.push(h('rect', { x: '31', y: '8', width: '10', height: '27', rx: '2', fill: '#2A9D8F' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

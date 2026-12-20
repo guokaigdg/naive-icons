@@ -12,7 +12,7 @@ export const TunnelIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M10 42 L10 24 C10 12 38 12 38 24 L38 42', fill: '#264653' }));
       children.push(h('path', { d: 'M16 42 L16 26 C16 18 32 18 32 26 L32 42', fill: '#FFFFFF', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

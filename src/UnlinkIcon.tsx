@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const UnlinkIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -20,8 +20,8 @@ export const UnlinkIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
       {props.title ? <title>{props.title}</title> : null}
 
 <g transform="rotate(45 24 24)">
-<rect x="6" y="17" width="14" height="14" rx="7" fill="none" stroke="#2A2A2A" strokeWidth={sw(3.5)}/>
-<rect x="28" y="17" width="14" height="14" rx="7" fill="none" stroke="#2A2A2A" strokeWidth={sw(3.5)}/></g>
+<rect x="6" y="17" width="14" height="14" rx="7" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
+<rect x="28" y="17" width="14" height="14" rx="7" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/></g>
 
     </svg>
   );
@@ -30,4 +30,3 @@ export const UnlinkIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 UnlinkIcon.displayName = 'UnlinkIcon';
 
 export default UnlinkIcon;
-

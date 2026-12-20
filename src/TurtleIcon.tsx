@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const TurtleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -25,7 +25,7 @@ export const TurtleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 <path d="M 33.5 32.5 C 37 33 40 35 41.5 38 C 38.5 38.5 35.5 37 33 34.5 Z" fill="#588157" strokeWidth={sw(2)}/>
 <ellipse cx="24" cy="12.5" rx="4.4" ry="4.6" fill="#588157"/>
 <path d="M 11 27 C 11 20.5 16.5 16.5 24 16.5 C 31.5 16.5 37 20.5 37 27 C 37 33.5 31.5 37.5 24 37.5 C 16.5 37.5 11 33.5 11 27 Z" fill="#588157"/>
-<path d="M 24 20.5 L 29.5 24 L 29.5 30.5 L 24 34 L 18.5 30.5 L 18.5 24 Z" stroke="#2A2A2A" strokeWidth={sw(2)} fill="none"/>
+<path d="M 24 20.5 L 29.5 24 L 29.5 30.5 L 24 34 L 18.5 30.5 L 18.5 24 Z" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
 <path d="M 22 37 C 22.5 39.5 23.2 41 24 41 C 24.8 41 25.5 39.5 26 37 Z" fill="#588157" strokeWidth={sw(2)}/>
 <circle cx="22.4" cy="11.5" r="1" fill="#2A2A2A" stroke="none"/>
 <circle cx="25.6" cy="11.5" r="1" fill="#2A2A2A" stroke="none"/>

@@ -24,7 +24,8 @@ import argparse
 import json
 import os
 import re
-import re
+import math
+from html import escape
 import sys
 
 # SVG 属性名 -> JSX 属性名。只列真正需要改写的，其余（cx/cy/r/d/fill/viewBox…）两边同名。
@@ -152,20 +153,28 @@ def to_jsx_attr(name):
     return ATTR_JSX.get(name, name)
 
 
+_STROKE_W_RE = re.compile(r'(?<![\w-])stroke-width="([0-9.]+)"')
+
+
+def width_text(value):
+    return str(int(value)) if value == int(value) else str(value)
+
+
 def apply_overrides(body, color=None, stroke_width=None):
-    """把 color / stroke-width 打到根节点上（body 内显式写死的描边保持原样，
-    彩色描边是 naive 风格的一部分，不该被覆盖）。"""
+    """与组件一致，只替换墨色描边，内层宽度按设计基准 3.5 等比缩放。"""
+    def scale(match):
+        width = float(match.group(1)) * (stroke_width / 3.5)
+        rounded = math.floor(width * 100 + 0.5) / 100
+        return f'stroke-width="{width_text(rounded)}"'
+
     out = []
     for line in body:
-        if color and 'stroke="#2A2A2A"' in line:
-            line = line.replace('stroke="#2A2A2A"', f'stroke="{color}"')
-        if stroke_width and 'stroke-width="3.5"' in line:
-            line = line.replace('stroke-width="3.5"', f'stroke-width="{stroke_width}"')
+        if stroke_width is not None:
+            line = _STROKE_W_RE.sub(scale, line)
+        if color:
+            line = line.replace('stroke="#2A2A2A"', f'stroke="{escape(color)}"')
         out.append(line)
     return out
-
-
-_STROKE_W_RE = re.compile(r'(?<![\w-])stroke-width="([0-9.]+)"')
 
 
 def to_jsx_attrs(line):
@@ -176,11 +185,13 @@ def to_jsx_attrs(line):
 
 
 def render_svg(root, body, size=None, color=None, stroke_width=None):
+    if size is not None:
+        root = root.replace('>', f' width="{size}" height="{size}">', 1)
+    if stroke_width is not None:
+        root = _STROKE_W_RE.sub(f'stroke-width="{width_text(stroke_width)}"', root)
+    if color:
+        root = root.replace('stroke="#2A2A2A"', f'stroke="{escape(color)}"')
     body = apply_overrides(body, color, stroke_width)
-    if size:
-        root = re.sub(r'viewBox="[^"]*"', f'viewBox="0 0 48 48"', root)
-        if 'width=' not in root:
-            root = root.replace('>', f' width="{size}" height="{size}">', 1)
     return '\n'.join([root] + body + ['</svg>'])
 
 
@@ -188,13 +199,10 @@ def render_jsx(body, size=None, color=None, stroke_width=None):
     """内联 JSX，可直接贴进 .jsx/.tsx。"""
     body = apply_overrides(body, color, stroke_width)
     attrs = ['viewBox="0 0 48 48"']
-    if size:
+    if size is not None:
         attrs.append(f'width={{{size}}} height={{{size}}}')
-    attrs += ['fill="none"']
-    if color:
-        attrs.append(f'stroke="{color}"')
-    if stroke_width:
-        attrs.append(f'strokeWidth={{{stroke_width}}}')
+    width = width_text(stroke_width) if stroke_width is not None else '3.5'
+    attrs += ['fill="none"', f'stroke="{escape(color or "#2A2A2A")}"', f'strokeWidth={{{width}}}']
     attrs += ['strokeLinecap="round"', 'strokeLinejoin="round"', 'aria-hidden="true"']
     inner = '\n'.join('  ' + to_jsx_attrs(l) for l in body)
     head = '  <svg ' + ' '.join(attrs) + '>'
@@ -206,7 +214,7 @@ import type {{ IconProps }} from './types';
 import {{ normalizeIconProps, scaledStroke }} from './iconProps';
 
 export const {comp} = forwardRef<SVGSVGElement, IconProps>((props, ref) => {{
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -247,22 +255,15 @@ def render_tsx(icon_id, body):
     comp = component_name(icon_id)
     def conv(l):
         l = _STROKE_W_RE.sub(lambda m: 'strokeWidth={sw(%s)}' % m.group(1), l)
-        return to_jsx_attrs(l)
+        return to_jsx_attrs(l).replace('stroke="#2A2A2A"', "stroke={props.color ?? '#2A2A2A'}")
     inner = '\n'.join(conv(l) for l in body)
     return TSX_TEMPLATE.format(comp=comp, body=inner)
 
 
-def render_html(icon_id, body, size=24, color=None):
-    body = apply_overrides(body, color, None)
-    inner = '\n'.join('    ' + l for l in body)
-    return (
-        f'<!-- naive-icons: {icon_id} -->\n'
-        f'<svg width="{size}" height="{size}" viewBox="0 0 48 48" '
-        f'xmlns="http://www.w3.org/2000/svg" fill="none" '
-        f'stroke="{color or "#2A2A2A"}" stroke-width="3.5" '
-        f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">\n'
-        f'{inner}\n  </svg>'
-    )
+def render_html(icon_id, root, body, size=None, color=None, stroke_width=None):
+    root = root.replace('>', ' aria-hidden="true">', 1)
+    svg = render_svg(root, body, 24 if size is None else size, color, stroke_width)
+    return f'<!-- naive-icons: {icon_id} -->\n{svg}'
 
 
 # ------------------------------------------------------------------ Vue 3
@@ -311,6 +312,9 @@ def to_vue_props(attrs):
     """把一段 SVG 属性串转成 h() 的 props 对象字面量内容（逗号分隔）。"""
     parts = []
     for name, val in _SVG_ATTR_RE.findall(attrs):
+        if name == 'stroke' and val == '#2A2A2A':
+            parts.append("stroke: props.color ?? '#2A2A2A'")
+            continue
         if name == 'stroke-width':
             # 内层描边宽度要跟着整体缩放
             parts.append("'stroke-width': sw(%s)" % val)
@@ -353,7 +357,7 @@ export const {comp} = defineComponent({{
 {sw_decl}      const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
 {children}
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {{
@@ -400,12 +404,14 @@ def main():
     ap.add_argument('--format', '-f', default='tsx',
                     choices=['tsx', 'jsx', 'svg', 'html', 'json', 'vue'],
                     help='输出格式，默认 tsx')
-    ap.add_argument('--size', type=int, help='写死尺寸（jsx/html 有效）')
+    ap.add_argument('--size', type=int, help='指定尺寸（svg / jsx / html / json）')
     ap.add_argument('--color', help='覆盖墨色，如 "#333333" 或 "currentColor"')
     ap.add_argument('--stroke-width', type=float, help='覆盖描边宽度')
     ap.add_argument('--out', '-o', help='输出目录（tsx / vue 批量落盘时用）')
     ap.add_argument('--svg-dir', help='显式指定 svg 源目录（icons.json 缺失时的兜底）')
     args = ap.parse_args()
+    if args.stroke_width is not None and (not math.isfinite(args.stroke_width) or args.stroke_width < 0):
+        ap.error('--stroke-width 必须为非负有限数')
 
     # icons.json 优先；都没有才报错
     if not load_bundle() and not find_svg_dir(args.svg_dir):
@@ -432,7 +438,7 @@ def main():
         elif args.format == 'jsx':
             out = render_jsx(body, args.size, args.color, args.stroke_width)
         elif args.format == 'html':
-            out = render_html(icon_id, body, args.size or 24, args.color)
+            out = render_html(icon_id, root, body, args.size, args.color, args.stroke_width)
         elif args.format == 'json':
             out = json.dumps({'id': icon_id, 'component': component_name(icon_id),
                               'svg': render_svg(root, body, args.size, args.color,

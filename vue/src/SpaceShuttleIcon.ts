@@ -15,9 +15,9 @@ export const SpaceShuttleIcon = defineComponent({
       children.push(h('path', { d: 'M21.5 11 C 22.3 7.5 23.2 5.8 24 5.5 C 24.8 5.8 25.7 7.5 26.5 11 Z', fill: '#2A2A2A' }));
       children.push(h('path', { d: 'M20.5 25 L10 37 L20.5 35 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M27.5 25 L38 37 L27.5 35 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 21 V32', stroke: '#2A2A2A', 'stroke-width': sw(2.2), fill: 'none' }));
+      children.push(h('path', { d: 'M24 21 V32', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.2), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '18', r: '1.6', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

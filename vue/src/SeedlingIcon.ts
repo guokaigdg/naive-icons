@@ -15,7 +15,7 @@ export const SeedlingIcon = defineComponent({
       children.push(h('path', { d: 'M24 25 C 16 25 12 19 13 12 C 20 12 24 17 24 25 Z', fill: '#588157' }));
       children.push(h('path', { d: 'M24 27 C 32 27 37 22 37 15 C 30 15 25 20 24 27 Z', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M10 42 L38 42', stroke: '#8B5E3C', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

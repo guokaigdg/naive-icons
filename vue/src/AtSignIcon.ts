@@ -12,9 +12,9 @@ export const AtSignIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '20', cy: '21', r: '7', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M27 21 L27 24 C 27 28 31 30 35 27', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M35 27 C 38 24 39 19 38 15 C 36 9 29 5 21 5 C 11 5 5 13 5 22 C 5 31 12 37 21 37', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M27 21 L27 24 C 27 28 31 30 35 27', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M35 27 C 38 24 39 19 38 15 C 36 9 29 5 21 5 C 11 5 5 13 5 22 C 5 31 12 37 21 37', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

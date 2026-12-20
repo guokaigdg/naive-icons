@@ -13,7 +13,7 @@ export const ReplyIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M42 34 C 42 22 34 14 22 14 L12 14', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M6 14 L15 9 L15 19 Z', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

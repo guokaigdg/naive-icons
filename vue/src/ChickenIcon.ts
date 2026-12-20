@@ -17,7 +17,7 @@ export const ChickenIcon = defineComponent({
       children.push(h('circle', { cx: '26', cy: '22', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('path', { d: 'M14 37 L12 42 M26 37 L28 42', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M18 34 C 16 37 16 39 18 41', stroke: '#FAEDCD', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

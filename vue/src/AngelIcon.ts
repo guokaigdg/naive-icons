@@ -15,8 +15,8 @@ export const AngelIcon = defineComponent({
       children.push(h('ellipse', { cx: '24', cy: '8', rx: '8', ry: '3', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '18', cy: '20', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('circle', { cx: '30', cy: '20', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M17 29 C20 33 28 33 31 29', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M17 29 C20 33 28 33 31 29', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

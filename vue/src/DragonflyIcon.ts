@@ -15,7 +15,7 @@ export const DragonflyIcon = defineComponent({
       children.push(h('path', { d: 'M24 25 C18 23 10 24 8 28 C12 32 19 31 24 29 C29 31 36 32 40 28 C38 24 30 23 24 25 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M24 12 L24 38', stroke: '#264653', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '11', r: '2.5', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -13,7 +13,7 @@ export const Volume1Icon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M8 18 L16 18 L26 10 L26 38 L16 30 L8 30 Z', fill: '#264653' }));
       children.push(h('path', { d: 'M32 17 C37 21 37 27 32 31', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(4) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

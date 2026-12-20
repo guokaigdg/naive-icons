@@ -13,7 +13,7 @@ export const LayersIcon = defineComponent({
       children.push(h('path', { d: 'M24 8 L40 16 L24 24 L8 16 Z', fill: '#264653' }));
       children.push(h('path', { d: 'M8 24 L24 32 L40 24' }));
       children.push(h('path', { d: 'M8 32 L24 40 L40 32' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

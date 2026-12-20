@@ -13,7 +13,7 @@ export const WalletIcon = defineComponent({
       children.push(h('rect', { x: '12', y: '8', width: '20', height: '12', rx: '3', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '6', y: '16', width: '36', height: '22', rx: '4', fill: '#8B5E3C' }));
       children.push(h('rect', { x: '29', y: '23', width: '13', height: '8', rx: '3', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

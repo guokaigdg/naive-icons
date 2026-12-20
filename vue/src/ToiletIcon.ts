@@ -13,7 +13,7 @@ export const ToiletIcon = defineComponent({
       children.push(h('rect', { x: '16', y: '6', width: '16', height: '10', rx: '2', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M12 18 H36 C36 26 34 30 32 33 C30 37 27 40 24 40 C21 40 18 37 16 33 C14 30 12 26 12 18 Z', fill: '#FFFFFF' }));
       children.push(h('ellipse', { cx: '24', cy: '18', rx: '9', ry: '2.5', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

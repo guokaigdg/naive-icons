@@ -16,7 +16,7 @@ export const SwimmingIcon = defineComponent({
       children.push(h('path', { d: 'M22 22 H26 M10 22 H6 M38 22 H42', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M12 21 H19 M29 21 H36', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M8 34 C12 31 16 37 20 34 C24 31 28 37 32 34 C36 31 40 37 42 34', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

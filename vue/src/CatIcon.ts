@@ -22,7 +22,7 @@ export const CatIcon = defineComponent({
       children.push(h('ellipse', { cx: '24', cy: '35.88', rx: '7.92', ry: '3.08', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('path', { d: 'M20.48 33.24 Q 24 35.44 27.52 33.24', fill: 'none' }));
       children.push(h('path', { d: 'M15.20 30.16 L9.04 28.84 M15.20 32.80 L9.48 33.68 M32.80 30.16 L38.96 28.84 M32.80 32.80 L38.52 33.68', 'stroke-width': sw(1.58), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

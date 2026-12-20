@@ -12,11 +12,11 @@ export const LuggageIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '9', y: '14', width: '30', height: '24', rx: '3', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M17 14 L17 10 C17 8 20 7 24 7 C28 7 31 8 31 10 L31 14', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('path', { d: 'M17 14 L17 10 C17 8 20 7 24 7 C28 7 31 8 31 10 L31 14', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('path', { d: 'M9 23 L39 23', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '15', cy: '40', r: '2.5', fill: '#264653', stroke: 'none' }));
       children.push(h('circle', { cx: '33', cy: '40', r: '2.5', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

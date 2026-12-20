@@ -18,7 +18,7 @@ export const KoalaIcon = defineComponent({
       children.push(h('circle', { cx: '19', cy: '25', r: '1.8', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('circle', { cx: '29', cy: '25', r: '1.8', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('ellipse', { cx: '24', cy: '32', rx: '4', ry: '5.5', fill: '#2A2A2A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -61,7 +61,7 @@ npx skills add guokaigdg/naive-icons
 
 | 框架 | 包名 | 需要 |
 | --- | --- | --- |
-| React | `naive-icons` | React 16.8+（含 18 与 19） |
+| React | `naive-icons` | React 16.14+（含 18 与 19） |
 | Vue 3 | `naive-icons-vue` | Vue 3.4+ |
 
 ### React

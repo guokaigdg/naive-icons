@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const ThinkingIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -22,7 +22,7 @@ export const ThinkingIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
 <circle cx="24" cy="26" r="14" fill="#E9C46A"/>
 <circle cx="19" cy="23" r="1.6" fill="#2A2A2A" stroke="none"/>
 <circle cx="29" cy="23" r="1.6" fill="#2A2A2A" stroke="none"/>
-<path d="M19 31 C22 33 26 33 29 31" stroke="#2A2A2A" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M19 31 C22 33 26 33 29 31" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
 <circle cx="38" cy="12" r="3" fill="#FAEDCD"/>
 <circle cx="33" cy="17" r="2" fill="#FAEDCD"/>
 

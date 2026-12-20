@@ -17,8 +17,8 @@ export const HotelIcon = defineComponent({
       children.push(h('rect', { x: '16', y: '24', width: '5', height: '6', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('rect', { x: '27', y: '24', width: '5', height: '6', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('path', { d: 'M20 42 L20 34 L28 34 L28 42', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M8 42 L40 42', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M8 42 L40 42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

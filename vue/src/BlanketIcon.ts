@@ -14,7 +14,7 @@ export const BlanketIcon = defineComponent({
       children.push(h('rect', { x: '8', y: '14', width: '32', height: '22', rx: '3', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '8', y: '14', width: '32', height: '7', rx: '3', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M14 21 L14 36 M24 21 L24 36 M34 21 L34 36', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

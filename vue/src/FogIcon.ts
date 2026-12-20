@@ -13,7 +13,7 @@ export const FogIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M10 26 C6 26 6 20 10 19 C10 13 18 11 21 15 C25 10 34 12 34 18 C39 18 40 23 37 26 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M8 32 L40 32 M12 38 L36 38', stroke: '#2A9D8F', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

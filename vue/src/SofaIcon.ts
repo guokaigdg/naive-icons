@@ -16,7 +16,7 @@ export const SofaIcon = defineComponent({
       children.push(h('rect', { x: '10', y: '26', width: '12', height: '8', rx: '3', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('rect', { x: '26', y: '26', width: '12', height: '8', rx: '3', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('path', { d: 'M10 38 L10 41 M38 38 L38 41', stroke: '#8B5E3C', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

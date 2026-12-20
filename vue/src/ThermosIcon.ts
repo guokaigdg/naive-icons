@@ -16,7 +16,7 @@ export const ThermosIcon = defineComponent({
       children.push(h('rect', { x: '13.5', y: '14.5', width: '21', height: '28', rx: '5', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M34.5 20 C 39.5 20 39.5 30 34.5 30', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M14.5 36.5 H33.5', stroke: '#FAEDCD', 'stroke-width': sw(2.4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

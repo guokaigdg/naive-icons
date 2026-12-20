@@ -12,10 +12,10 @@ export const ArrowJumpIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M15 22 L24 9 L33 22 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 34 L24 20', stroke: '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M11 38 L37 38', stroke: '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('path', { d: 'M24 34 L24 20', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('path', { d: 'M11 38 L37 38', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M18 38 L30 38', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

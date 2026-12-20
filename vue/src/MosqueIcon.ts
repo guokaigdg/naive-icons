@@ -17,7 +17,7 @@ export const MosqueIcon = defineComponent({
       children.push(h('circle', { cx: '8.5', cy: '12', r: '2.5', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '39.5', cy: '12', r: '2.5', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('path', { d: 'M20 40 V32 C20 28 28 28 28 32 V40', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

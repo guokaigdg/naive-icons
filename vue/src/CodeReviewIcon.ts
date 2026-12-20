@@ -15,7 +15,7 @@ export const CodeReviewIcon = defineComponent({
       children.push(h('path', { d: 'M13 17 H27 M13 23 H22 M13 29 H25', 'stroke-width': sw(2.2), fill: 'none' }));
       children.push(h('circle', { cx: '34', cy: '30', r: '6', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M31 30 L33.5 32.5 L38 27.5', stroke: '#FFFFFF', 'stroke-width': sw(2.4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

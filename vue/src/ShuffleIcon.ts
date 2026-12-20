@@ -15,7 +15,7 @@ export const ShuffleIcon = defineComponent({
       children.push(h('path', { d: 'M42 33 L34 29 L34 37 Z', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('path', { d: 'M6 33 C 16 33 20 13 30 13 L38 13', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M42 13 L34 9 L34 17 Z', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

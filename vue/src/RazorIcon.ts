@@ -16,7 +16,7 @@ export const RazorIcon = defineComponent({
       children.push(h('path', { d: 'M24 14.5 V19.5', 'stroke-width': sw(3.2), fill: 'none' }));
       children.push(h('rect', { x: '19', y: '18.5', width: '10', height: '24.5', rx: '5', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M20.5 27 H27.5', stroke: '#FAEDCD', 'stroke-width': sw(2.2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

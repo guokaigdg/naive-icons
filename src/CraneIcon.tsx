@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const CraneIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -21,9 +21,9 @@ export const CraneIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 
 <path d="M10 40 L10 8 L40 8" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/>
 <path d="M14 8 L14 14 M22 8 L22 14" stroke="#E76F51" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M34 8 L34 22" stroke="#2A2A2A" strokeWidth={sw(3.5)} fill="none"/>
+<path d="M34 8 L34 22" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
 <rect x="30" y="22" width="8" height="8" fill="#E9C46A"/>
-<path d="M8 40 L40 40" stroke="#2A2A2A" strokeWidth={sw(3.5)} fill="none"/>
+<path d="M8 40 L40 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
 
     </svg>
   );

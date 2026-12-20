@@ -16,7 +16,7 @@ export const DishwasherIcon = defineComponent({
       children.push(h('path', { d: 'M12 23 L12 35 M36 23 L36 35', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('path', { d: 'M13 24 L35 24 M13 30 L35 30 M13 36 L35 36', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '34', cy: '11', r: '2', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

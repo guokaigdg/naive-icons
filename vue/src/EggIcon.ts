@@ -12,7 +12,7 @@ export const EggIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M10 28 C 8 20 14 14 22 14 C 26 10 34 12 38 18 C 42 24 38 34 30 36 C 22 38 12 36 10 28 Z', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '24', cy: '25', r: '7', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

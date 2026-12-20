@@ -15,7 +15,7 @@ export const BarberIcon = defineComponent({
       children.push(h('rect', { x: '20', y: '10', width: '8', height: '28', rx: '4', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M20 16 L28 12 M20 24 L28 20 M20 32 L28 28', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M15 40 H33', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

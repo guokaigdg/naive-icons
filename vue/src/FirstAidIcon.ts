@@ -11,10 +11,10 @@ export const FirstAidIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '8', y: '14', width: '32', height: '26', rx: '3', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M18 14 L18 10 C18 8 30 8 30 10 L30 14', stroke: '#2A2A2A', fill: 'none' }));
+      children.push(h('path', { d: 'M18 14 L18 10 C18 8 30 8 30 10 L30 14', stroke: props.color ?? '#2A2A2A', fill: 'none' }));
       children.push(h('rect', { x: '21', y: '20', width: '6', height: '14', fill: '#E76F51', stroke: 'none' }));
       children.push(h('rect', { x: '17', y: '24', width: '14', height: '6', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

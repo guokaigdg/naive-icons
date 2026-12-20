@@ -15,7 +15,7 @@ export const FileZipIcon = defineComponent({
       children.push(h('rect', { x: '21', y: '21', width: '6', height: '5', rx: '1', fill: '#264653', stroke: 'none' }));
       children.push(h('rect', { x: '21', y: '28.5', width: '6', height: '5', rx: '1', fill: '#264653', stroke: 'none' }));
       children.push(h('rect', { x: '21', y: '36', width: '6', height: '4', rx: '1', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

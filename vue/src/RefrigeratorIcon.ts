@@ -12,9 +12,9 @@ export const RefrigeratorIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '13', y: '6', width: '22', height: '36', rx: '3', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M13 20 L35 20', stroke: '#2A2A2A' }));
+      children.push(h('path', { d: 'M13 20 L35 20', stroke: props.color ?? '#2A2A2A' }));
       children.push(h('path', { d: 'M30 12 L30 17 M30 25 L30 31', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

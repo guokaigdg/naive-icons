@@ -11,9 +11,9 @@ export const ChevronsDownIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 11 L24 22 L36 11', fill: 'none', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('path', { d: 'M12 26 L24 37 L36 26', fill: 'none', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M12 11 L24 22 L36 11', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M12 26 L24 37 L36 26', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

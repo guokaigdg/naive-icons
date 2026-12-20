@@ -12,7 +12,7 @@ export const BluetoothIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M14.4 14.4 L32.4 32.4 L23.4 41.4 L23.4 6.6 L32.4 14.4 L14.4 32.4', stroke: '#2A9D8F', 'stroke-width': sw(4.5), fill: 'none', 'stroke-linejoin': 'round' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

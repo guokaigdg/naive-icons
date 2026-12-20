@@ -16,7 +16,7 @@ export const GoogleChromeIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '8.45', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '24', r: '6.53', fill: '#4A8FD4' }));
       children.push(h('circle', { cx: '24', cy: '24', r: '19.2', fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

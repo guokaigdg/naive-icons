@@ -16,7 +16,7 @@ export const TimerIcon = defineComponent({
       children.push(h('path', { d: 'M24 26 L24 18', stroke: '#FFFFFF', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M24 26 L30 30', stroke: '#FFFFFF', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M17 26 L19 26 M29 26 L31 26', stroke: '#8B5E3C', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

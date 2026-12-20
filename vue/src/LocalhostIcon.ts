@@ -15,7 +15,7 @@ export const LocalhostIcon = defineComponent({
       children.push(h('circle', { cx: '12', cy: '17', r: '1.8', fill: '#E76F51', stroke: 'none' }));
       children.push(h('circle', { cx: '18', cy: '17', r: '1.8', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('path', { d: 'M12 25 H34 M12 31 H27', stroke: '#FAEDCD', 'stroke-width': sw(2.4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

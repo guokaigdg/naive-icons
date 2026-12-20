@@ -15,7 +15,7 @@ export const ElevatorIcon = defineComponent({
       children.push(h('path', { d: 'M24 6 V42', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
       children.push(h('path', { d: 'M16 18 V30 M16 18 L13 21 M16 18 L19 21', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M32 30 V18 M32 30 L29 27 M32 30 L35 27', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

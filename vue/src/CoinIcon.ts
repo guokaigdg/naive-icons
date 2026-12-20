@@ -14,7 +14,7 @@ export const CoinIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '24', cy: '24', r: '9.5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M19 17 L24 23 L29 17 M24 23 L24 31 M19 27 L29 27', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

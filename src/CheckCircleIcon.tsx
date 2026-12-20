@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const CheckCircleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -19,7 +19,7 @@ export const CheckCircleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="none" stroke="#2A2A2A" strokeWidth={sw(3.5)}/>
+<circle cx="24" cy="24" r="17" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
 <path d="M15 24.5 L21 30.5 L32 18.5" fill="none" stroke="#588157" strokeWidth={sw(4)}/>
 
     </svg>
@@ -29,4 +29,3 @@ export const CheckCircleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
 CheckCircleIcon.displayName = 'CheckCircleIcon';
 
 export default CheckCircleIcon;
-

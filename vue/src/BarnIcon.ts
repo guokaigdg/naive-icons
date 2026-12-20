@@ -14,7 +14,7 @@ export const BarnIcon = defineComponent({
       children.push(h('path', { d: 'M8 20 L16 12 H32 L40 20 V40 H8 Z', fill: '#E76F51' }));
       children.push(h('rect', { x: '16', y: '26', width: '16', height: '14', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M16 33 H32 M24 26 V40', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

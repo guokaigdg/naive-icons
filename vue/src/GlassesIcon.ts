@@ -13,9 +13,9 @@ export const GlassesIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '15', cy: '25', r: '8', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '33', cy: '25', r: '8', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M23 24 C 24 21 24 21 25 24', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M7 23 L7 19 M41 23 L41 19', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M23 24 C 24 21 24 21 25 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M7 23 L7 19 M41 23 L41 19', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

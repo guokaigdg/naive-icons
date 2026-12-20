@@ -14,7 +14,7 @@ export const ToggleLeftIcon = defineComponent({
       children.push(h('rect', { x: '6', y: '16', width: '36', height: '16', rx: '8', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '14', cy: '24', r: '5.5', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M24 24 L32 24', stroke: '#8B5E3C', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

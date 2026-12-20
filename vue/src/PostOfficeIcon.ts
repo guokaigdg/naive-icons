@@ -15,7 +15,7 @@ export const PostOfficeIcon = defineComponent({
       children.push(h('rect', { x: '7', y: '18', width: '34', height: '22', rx: '3', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M7 21 L24 33 L41 21', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M12 40 L36 40', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

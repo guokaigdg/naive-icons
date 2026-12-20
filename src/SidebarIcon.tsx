@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const SidebarIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -20,7 +20,7 @@ export const SidebarIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
       {props.title ? <title>{props.title}</title> : null}
 
 <rect x="6" y="11" width="36" height="26" rx="4" fill="#FAEDCD"/>
-<path d="M20 11 L20 37" stroke="#2A2A2A" strokeWidth={sw(2.5)}/>
+<path d="M20 11 L20 37" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)}/>
 <rect x="9" y="15" width="8" height="7" rx="2" fill="#264653" stroke="none"/>
 <rect x="9" y="25" width="8" height="7" rx="2" fill="#2A9D8F" stroke="none"/>
 

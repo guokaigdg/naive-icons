@@ -13,7 +13,7 @@ export const CloudOffIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M11 31 C7 31 6 26 9 23 C9 19 13 17 17 19 C19 14 25 13 29 17 C33 15 38 17 39 22 C42 24 41 29 38 31 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M10 10 L38 38', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

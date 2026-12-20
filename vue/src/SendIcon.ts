@@ -12,7 +12,7 @@ export const SendIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M6 24 L43 7 L31 41 L24.5 27 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M24.5 27 L43 7 L18 21 Z', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

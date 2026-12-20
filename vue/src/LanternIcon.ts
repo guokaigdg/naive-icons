@@ -20,7 +20,7 @@ export const LanternIcon = defineComponent({
       children.push(h('rect', { x: '15.5', y: '32', width: '17', height: '4', rx: '1.5', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M24 36 V39.5', 'stroke-width': sw(2.6), fill: 'none' }));
       children.push(h('path', { d: 'M21 39.5 H27 L26 44 H22 Z', fill: '#E76F51', 'stroke-width': sw(2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

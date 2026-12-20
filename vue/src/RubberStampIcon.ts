@@ -15,7 +15,7 @@ export const RubberStampIcon = defineComponent({
       children.push(h('path', { d: 'M16 26 L18 18 L30 18 L32 26 Z', fill: '#264653' }));
       children.push(h('path', { d: 'M20 18 C20 12 28 12 28 18', fill: '#264653' }));
       children.push(h('path', { d: 'M15 33 L33 33', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

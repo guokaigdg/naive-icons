@@ -16,7 +16,7 @@ export const MonitorIcon = defineComponent({
       children.push(h('path', { d: 'M12 24 L27 24', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M24 35 L24 41', 'stroke-width': sw(3.5) }));
       children.push(h('path', { d: 'M17 41 L31 41', 'stroke-width': sw(3.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

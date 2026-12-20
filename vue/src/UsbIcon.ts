@@ -14,7 +14,7 @@ export const UsbIcon = defineComponent({
       children.push(h('rect', { x: '8', y: '18', width: '24', height: '12', rx: '3', fill: '#E76F51' }));
       children.push(h('path', { d: 'M32 21 L41 21 L41 27 L32 27 Z', fill: '#264653' }));
       children.push(h('path', { d: 'M14 24 L18 20 M18 20 L22 24 M22 24 L26 20', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

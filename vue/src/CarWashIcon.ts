@@ -20,7 +20,7 @@ export const CarWashIcon = defineComponent({
       children.push(h('circle', { cx: '11.5', cy: '15', r: '2.6', fill: '#FAEDCD', 'stroke-width': sw(2.4) }));
       children.push(h('circle', { cx: '18.5', cy: '10.5', r: '3', fill: '#FAEDCD', 'stroke-width': sw(2.4) }));
       children.push(h('circle', { cx: '26', cy: '7.5', r: '2.4', fill: '#FAEDCD', 'stroke-width': sw(2.4) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

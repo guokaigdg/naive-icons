@@ -15,7 +15,7 @@ export const ImagesIcon = defineComponent({
       children.push(h('rect', { x: '6', y: '15', width: '29', height: '27', rx: '3', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '13', cy: '22', r: '2.4', fill: '#E76F51', stroke: 'none' }));
       children.push(h('path', { d: 'M9 38 L17 28 L23 34 L29 26 L35 33', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

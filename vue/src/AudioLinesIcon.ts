@@ -12,7 +12,7 @@ export const AudioLinesIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M10 18 L10 30 M17 12 L17 36 M24 16 L24 32 M31 9 L31 39 M38 15 L38 33', stroke: '#2A9D8F', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -12,7 +12,7 @@ export const ThumbsDownIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '7', y: '10', width: '7', height: '17', rx: '2', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M16 10 L16 25 L23 36 C 25 38.5 27.5 37 26.5 34 L 24.5 28 L 33 28 C 36.5 28 38 25.5 37 22.5 L 34 13 C 33.3 11 31.8 10 29.5 10 Z', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

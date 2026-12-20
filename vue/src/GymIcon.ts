@@ -12,11 +12,11 @@ export const GymIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '9', y: '16', width: '30', height: '24', rx: '2', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M18 24 L18 32 M30 24 L30 32 M18 28 L30 28', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M18 24 L18 32 M30 24 L30 32 M18 28 L30 28', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('rect', { x: '14', y: '25', width: '4', height: '6', fill: '#264653', stroke: 'none' }));
       children.push(h('rect', { x: '30', y: '25', width: '4', height: '6', fill: '#264653', stroke: 'none' }));
-      children.push(h('path', { d: 'M7 40 L41 40', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M7 40 L41 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

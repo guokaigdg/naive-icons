@@ -20,7 +20,7 @@ export const VirusIcon = defineComponent({
       children.push(h('circle', { cx: '39', cy: '24', r: '2', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '18', cy: '27', r: '1.8', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '29', cy: '20', r: '1.8', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

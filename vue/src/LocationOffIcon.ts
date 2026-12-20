@@ -14,7 +14,7 @@ export const LocationOffIcon = defineComponent({
       children.push(h('path', { d: 'M24 40 C24 40 36 30 36 20 C36 13 30 8 24 8 C18 8 12 13 12 20 C12 30 24 40 24 40 Z', fill: '#2A9D8F' }));
       children.push(h('circle', { cx: '24', cy: '20', r: '4.5', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M11 9 L37 37', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

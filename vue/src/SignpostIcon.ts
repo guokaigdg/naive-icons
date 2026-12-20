@@ -13,7 +13,7 @@ export const SignpostIcon = defineComponent({
       children.push(h('rect', { x: '22', y: '14', width: '4', height: '28', fill: '#8B5E3C' }));
       children.push(h('path', { d: 'M10 14 L32 14 L36 18 L32 22 L10 22 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M38 26 L16 26 L12 30 L16 34 L38 34 Z', fill: '#2A9D8F' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

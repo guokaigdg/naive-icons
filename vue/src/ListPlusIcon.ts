@@ -17,7 +17,7 @@ export const ListPlusIcon = defineComponent({
       children.push(h('path', { d: 'M7 11 H15' }));
       children.push(h('circle', { cx: '11', cy: '26', r: '2', fill: '#264653', stroke: 'none' }));
       children.push(h('circle', { cx: '11', cy: '38', r: '2', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

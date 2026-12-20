@@ -13,7 +13,7 @@ export const SkipForwardIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M8 10 L8 38 L32 24 Z', fill: '#264653' }));
       children.push(h('path', { d: 'M39 12 V36', stroke: '#E76F51', 'stroke-width': sw(3.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

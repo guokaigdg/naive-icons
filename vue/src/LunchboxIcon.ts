@@ -16,7 +16,7 @@ export const LunchboxIcon = defineComponent({
       children.push(h('rect', { x: '7', y: '22', width: '34', height: '19', rx: '3', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '21', y: '19', width: '6', height: '7', rx: '1.5', fill: '#E9C46A', 'stroke-width': sw(2.4) }));
       children.push(h('path', { d: 'M11 35 H37', stroke: '#FAEDCD', 'stroke-width': sw(2.2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

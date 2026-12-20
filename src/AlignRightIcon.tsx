@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const AlignRightIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -19,7 +19,7 @@ export const AlignRightIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 12 L40 12 M20 21 L40 21 M12 30 L40 30 M24 39 L40 39" stroke="#2A2A2A" strokeWidth={sw(4.5)} fill="none"/>
+<path d="M8 12 L40 12 M20 21 L40 21 M12 30 L40 30 M24 39 L40 39" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)} fill="none"/>
 
     </svg>
   );

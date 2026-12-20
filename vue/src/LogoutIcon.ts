@@ -15,7 +15,7 @@ export const LogoutIcon = defineComponent({
       children.push(h('path', { d: 'M18 24 L38 24', stroke: '#E76F51', 'stroke-width': sw(5), fill: 'none' }));
       children.push(h('path', { d: 'M30 16 L38 24 L30 32', stroke: '#E76F51', 'stroke-width': sw(5), fill: 'none' }));
       children.push(h('circle', { cx: '13', cy: '24', r: '1.7', fill: '#2A2A2A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

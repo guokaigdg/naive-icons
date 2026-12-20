@@ -17,7 +17,7 @@ export const CinemaIcon = defineComponent({
       children.push(h('circle', { cx: '12', cy: '16', r: '1.5', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '16', r: '1.5', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '36', cy: '16', r: '1.5', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

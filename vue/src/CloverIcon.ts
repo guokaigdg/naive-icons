@@ -14,7 +14,7 @@ export const CloverIcon = defineComponent({
       children.push(h('path', { d: 'M24 22 C18 20 13 15 15 11 C17 7 22 9 24 14 C26 9 31 7 33 11 C35 15 30 20 24 22 Z', fill: '#588157' }));
       children.push(h('path', { d: 'M24 22 C18 24 13 29 15 33 C17 37 22 35 24 30 C26 35 31 37 33 33 C35 29 30 24 24 22 Z', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M24 30 C24 35 26 39 30 42', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

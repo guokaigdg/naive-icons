@@ -12,10 +12,10 @@ export const MicIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('rect', { x: '18', y: '5', width: '12', height: '20', rx: '6', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M12 21 C 12 31 16 33 24 33 C 32 33 36 31 36 21', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M24 33 L 24 39', stroke: '#2A2A2A', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M17 42 L 31 42', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M12 21 C 12 31 16 33 24 33 C 32 33 36 31 36 21', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M24 33 L 24 39', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M17 42 L 31 42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

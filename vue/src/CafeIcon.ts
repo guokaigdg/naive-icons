@@ -13,7 +13,7 @@ export const CafeIcon = defineComponent({
       children.push(h('path', { d: 'M6 14 L42 14 L38 24 L10 24 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M10 24 L38 24 L38 38 C38 41 34 42 24 42 C14 42 10 41 10 38 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M20 30 C20 26 28 26 28 30 L28 34 L20 34 Z', fill: '#8B5E3C', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

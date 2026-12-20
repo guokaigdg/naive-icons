@@ -14,7 +14,7 @@ export const LoanIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '18', r: '10', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M24 13 L24 23 M21 17 L27 17', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M24 31 L24 41 M18 35 L24 41 L30 35', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

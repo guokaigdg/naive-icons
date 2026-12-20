@@ -14,7 +14,7 @@ export const PickupTruckIcon = defineComponent({
       children.push(h('path', { d: 'M30 22 L42 22 L42 34 L30 34 Z', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '13', cy: '36', r: '4', fill: '#264653' }));
       children.push(h('circle', { cx: '35', cy: '36', r: '4', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

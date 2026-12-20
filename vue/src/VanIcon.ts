@@ -15,7 +15,7 @@ export const VanIcon = defineComponent({
       children.push(h('path', { d: 'M24 18 L24 26 L34 26', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('circle', { cx: '14', cy: '36', r: '4', fill: '#264653' }));
       children.push(h('circle', { cx: '34', cy: '36', r: '4', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

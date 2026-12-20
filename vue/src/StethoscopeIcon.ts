@@ -17,7 +17,7 @@ export const StethoscopeIcon = defineComponent({
       children.push(h('path', { d: 'M24 30 V33', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '37', r: '6', fill: '#2A9D8F' }));
       children.push(h('circle', { cx: '24', cy: '37', r: '2.5', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

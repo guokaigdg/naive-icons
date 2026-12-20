@@ -20,7 +20,7 @@ export const WheatIcon = defineComponent({
       children.push(h('ellipse', { cx: '28.4', cy: '19.5', rx: '3.4', ry: '2.2', transform: 'rotate(-32 28.4 19.5)', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('ellipse', { cx: '20.2', cy: '25.5', rx: '3.2', ry: '2.1', transform: 'rotate(32 20.2 25.5)', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('ellipse', { cx: '27.8', cy: '25.5', rx: '3.2', ry: '2.1', transform: 'rotate(-32 27.8 25.5)', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

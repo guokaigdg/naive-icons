@@ -15,8 +15,8 @@ export const TrafficLightIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '14', r: '5', fill: '#E76F51', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '23', r: '5', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '24', cy: '32', r: '5', fill: '#588157', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 40 L24 42', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 40 L24 42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

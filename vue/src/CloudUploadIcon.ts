@@ -14,7 +14,7 @@ export const CloudUploadIcon = defineComponent({
       children.push(h('path', { d: 'M13 22 C 7 22 5 15 11 13 C 11 7 19 5 23 9 C 27 3 37 7 35 15 C 41 15 41 22 35 22 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M24 40 L24 28', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M15 33 L24 22 L33 33 Z', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

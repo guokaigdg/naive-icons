@@ -14,10 +14,10 @@ export const ListIcon = defineComponent({
       children.push(h('circle', { cx: '10', cy: '14', r: '3.4', fill: '#2A9D8F' }));
       children.push(h('circle', { cx: '10', cy: '24', r: '3.4', fill: '#E76F51' }));
       children.push(h('circle', { cx: '10', cy: '34', r: '3.4', fill: '#E9C46A' }));
-      children.push(h('line', { x1: '19', y1: '14', x2: '41', y2: '14', stroke: '#2A2A2A', 'stroke-width': sw(4) }));
-      children.push(h('line', { x1: '19', y1: '24', x2: '41', y2: '24', stroke: '#2A2A2A', 'stroke-width': sw(4) }));
-      children.push(h('line', { x1: '19', y1: '34', x2: '41', y2: '34', stroke: '#2A2A2A', 'stroke-width': sw(4) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('line', { x1: '19', y1: '14', x2: '41', y2: '14', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4) }));
+      children.push(h('line', { x1: '19', y1: '24', x2: '41', y2: '24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4) }));
+      children.push(h('line', { x1: '19', y1: '34', x2: '41', y2: '34', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

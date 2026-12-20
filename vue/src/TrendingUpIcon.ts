@@ -13,7 +13,7 @@ export const TrendingUpIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M8 34 L17 24 L24 29 L32 19', stroke: '#2A9D8F', 'stroke-width': sw(4.5), fill: 'none' }));
       children.push(h('path', { d: 'M 36.88 14.12 L 33.30 22.90 L 28.10 17.70 Z', fill: '#E76F51' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

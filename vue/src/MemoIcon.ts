@@ -14,7 +14,7 @@ export const MemoIcon = defineComponent({
       children.push(h('path', { d: 'M10 11 H38 V37 H10 Z', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '24', cy: '9', r: '3.4', fill: '#E76F51' }));
       children.push(h('path', { d: 'M16 19 H32 M16 25 H32 M16 31 H26', stroke: '#264653', 'stroke-width': sw(2.4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -20,7 +20,7 @@ export const FilmIcon = defineComponent({
       children.push(h('rect', { x: '26', y: '29', width: '5', height: '4', rx: '1', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '34', y: '29', width: '5', height: '4', rx: '1', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('rect', { x: '17', y: '21', width: '14', height: '6', rx: '1', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

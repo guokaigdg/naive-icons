@@ -62,7 +62,7 @@ Two packages ship the same 945 icons. Pick the one that matches your framework:
 
 | Framework | Package | Requires |
 | --- | --- | --- |
-| React | `naive-icons` | React 16.8+ (including 18 and 19) |
+| React | `naive-icons` | React 16.14+ (including 18 and 19) |
 | Vue 3 | `naive-icons-vue` | Vue 3.4+ |
 
 ### React

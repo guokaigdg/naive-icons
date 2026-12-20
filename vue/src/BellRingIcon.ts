@@ -12,11 +12,11 @@ export const BellRingIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M12 33 C 12 14 36 14 36 33 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M10 33 L38 33', stroke: '#2A2A2A', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M10 33 L38 33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M20 37 C 20 41 28 41 28 37', fill: '#E76F51' }));
       children.push(h('path', { d: 'M6 15 L10 19', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('path', { d: 'M42 15 L38 19', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

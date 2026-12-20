@@ -16,7 +16,7 @@ export const GripVerticalIcon = defineComponent({
       children.push(h('circle', { cx: '31', cy: '24', r: '2.8', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '17', cy: '34', r: '2.8', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '31', cy: '34', r: '2.8', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

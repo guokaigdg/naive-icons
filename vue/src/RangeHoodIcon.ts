@@ -15,7 +15,7 @@ export const RangeHoodIcon = defineComponent({
       children.push(h('path', { d: 'M6 34 L42 34', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M18 30 L18 34 M24 30 L24 34 M30 30 L30 34', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '22', r: '2', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

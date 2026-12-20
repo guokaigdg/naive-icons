@@ -14,7 +14,7 @@ export const MirrorIcon = defineComponent({
       children.push(h('ellipse', { cx: '24', cy: '19', rx: '12', ry: '13', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M24 32 L24 38 M16 39 L32 39', stroke: '#8B5E3C', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M18 12 C21 9 27 9 30 12', stroke: '#FFFFFF', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

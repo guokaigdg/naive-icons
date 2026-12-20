@@ -11,11 +11,11 @@ export const CopyIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '14', y: '13', width: '20', height: '22', rx: '3', fill: '#FAEDCD', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('rect', { x: '10', y: '9', width: '20', height: '22', rx: '3', fill: '#FFFFFF', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('line', { x1: '15', y1: '16', x2: '25', y2: '16', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('line', { x1: '15', y1: '22', x2: '25', y2: '22', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('rect', { x: '14', y: '13', width: '20', height: '22', rx: '3', fill: '#FAEDCD', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(h('rect', { x: '10', y: '9', width: '20', height: '22', rx: '3', fill: '#FFFFFF', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(h('line', { x1: '15', y1: '16', x2: '25', y2: '16', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(h('line', { x1: '15', y1: '22', x2: '25', y2: '22', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

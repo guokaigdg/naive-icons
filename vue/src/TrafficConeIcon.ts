@@ -14,7 +14,7 @@ export const TrafficConeIcon = defineComponent({
       children.push(h('path', { d: 'M19 10 L29 10 L34 38 L14 38 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M16 31 L32 31 M19 21 L29 21', stroke: '#FAEDCD', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('rect', { x: '8', y: '38', width: '32', height: '4', rx: '2', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

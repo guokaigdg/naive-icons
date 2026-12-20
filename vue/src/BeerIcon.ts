@@ -16,7 +16,7 @@ export const BeerIcon = defineComponent({
       children.push(h('path', { d: 'M18 22 L18 34 M24 22 L24 34 M30 22 L30 34', stroke: '#FFFFFF', 'stroke-width': sw(2), fill: 'none' }));
       children.push(h('circle', { cx: '21', cy: '27', r: '1.5', fill: '#E76F51', stroke: 'none' }));
       children.push(h('circle', { cx: '27', cy: '30', r: '1.5', fill: '#E76F51', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

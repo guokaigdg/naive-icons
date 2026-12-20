@@ -11,10 +11,10 @@ export const UploadIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 16.32 L24 39.36', stroke: '#2A2A2A', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M24 16.32 L24 39.36', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4) }));
       children.push(h('path', { d: 'M14.4 24 L24 14.4 L33.6 24', fill: '#E76F51' }));
       children.push(h('rect', { x: '8.64', y: '37.44', width: '30.72', height: '5.76', rx: '1.92', fill: '#2A9D8F' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -19,7 +19,7 @@ export const GarbageTruckIcon = defineComponent({
       children.push(h('circle', { cx: '33', cy: '36', r: '4.5', fill: '#264653' }));
       children.push(h('circle', { cx: '13', cy: '36', r: '1.6', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '33', cy: '36', r: '1.6', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

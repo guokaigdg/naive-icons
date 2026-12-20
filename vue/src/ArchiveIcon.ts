@@ -13,7 +13,7 @@ export const ArchiveIcon = defineComponent({
       children.push(h('rect', { x: '7', y: '12', width: '34', height: '10', rx: '3', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M9 22 L9 40 L39 40 L39 22', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '19', y: '28', width: '10', height: '6', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

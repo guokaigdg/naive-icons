@@ -16,7 +16,7 @@ export const SanitizerIcon = defineComponent({
       children.push(h('path', { d: 'M21 13 H14.5', stroke: '#264653', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('rect', { x: '19', y: '22', width: '10', height: '11', rx: '1.5', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M24 25 C 26.2 27.6 26.2 28.7 24 30.2 C 21.8 28.7 21.8 27.6 24 25 Z', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

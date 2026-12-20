@@ -12,8 +12,8 @@ export const LeafIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M8 40 C 8 18 24 6 40 8 C 40 24 26 40 8 40 Z', fill: '#588157' }));
-      children.push(h('path', { d: 'M8 40 L40 8', stroke: '#2A2A2A', 'stroke-width': sw(2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M8 40 L40 8', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

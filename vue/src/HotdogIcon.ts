@@ -14,7 +14,7 @@ export const HotdogIcon = defineComponent({
       children.push(h('rect', { x: '10', y: '27', width: '28', height: '10', rx: '5', fill: '#E9C46A' }));
       children.push(h('rect', { x: '9', y: '17.5', width: '30', height: '12', rx: '6', fill: '#E76F51' }));
       children.push(h('path', { d: 'M14 22 L17.5 25 L21 22 L24.5 25 L28 22 L31.5 25 L34 22.5', stroke: '#FAEDCD', 'stroke-width': sw(2.4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const WhiteboardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -21,7 +21,7 @@ export const WhiteboardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
 
 <rect x="6" y="6" width="36" height="25" rx="2" fill="#FFFFFF"/>
 <path d="M12 15 L20 15 M12 21 L26 21 M31 12 C35 12 35 20 31 20" stroke="#2A9D8F" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M12 31 L12 41 M36 31 L36 41" stroke="#2A2A2A" strokeWidth={sw(3)} fill="none"/>
+<path d="M12 31 L12 41 M36 31 L36 41" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
 <path d="M10 35 L38 35" stroke="#E76F51" strokeWidth={sw(3)} fill="none"/>
 
     </svg>

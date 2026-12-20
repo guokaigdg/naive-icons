@@ -14,7 +14,7 @@ export const CrutchIcon = defineComponent({
       children.push(h('path', { d: 'M16 10 L32 10', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M16 10 L16 24 L24 24 L24 40', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M12 40 L36 40', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

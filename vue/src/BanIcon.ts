@@ -13,7 +13,7 @@ export const BanIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M12 36 L36 12', stroke: '#E76F51', 'stroke-width': sw(5) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

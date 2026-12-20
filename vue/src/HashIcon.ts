@@ -15,7 +15,7 @@ export const HashIcon = defineComponent({
       children.push(h('path', { d: 'M32 8 L28 40', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M8 18 L40 18', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
       children.push(h('path', { d: 'M8 30 L40 30', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

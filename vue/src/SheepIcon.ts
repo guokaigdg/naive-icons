@@ -16,7 +16,7 @@ export const SheepIcon = defineComponent({
       children.push(h('circle', { cx: '34', cy: '24', r: '1.3', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('circle', { cx: '38', cy: '24', r: '1.3', fill: '#FFFFFF', stroke: 'none' }));
       children.push(h('path', { d: 'M17 34 L17 40 M27 34 L27 40', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

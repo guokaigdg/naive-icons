@@ -15,7 +15,7 @@ export const WrenchIcon = defineComponent({
       children.push(h('circle', { cx: '14', cy: '34', r: '2.8', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M18.5 30.5l11-11', stroke: '#2A9D8F', 'stroke-width': sw(7) }));
       children.push(h('path', { d: 'M41 14A8 8 0 1 1 33 6', stroke: '#2A9D8F', 'stroke-width': sw(5.6) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

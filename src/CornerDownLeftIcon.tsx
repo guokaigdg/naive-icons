@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const CornerDownLeftIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -19,7 +19,7 @@ export const CornerDownLeftIcon = forwardRef<SVGSVGElement, IconProps>((props, r
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M38 10 L16 10 L16 30" stroke="#2A2A2A" strokeWidth={sw(4)} fill="none"/>
+<path d="M38 10 L16 10 L16 30" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4)} fill="none"/>
 <path d="M16 35.5 L21.4 28.8 L10.6 28.8 Z" fill="#E76F51"/>
 
     </svg>

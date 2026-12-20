@@ -19,7 +19,7 @@ export const QrCodeIcon = defineComponent({
       children.push(h('rect', { x: '28', y: '28', width: '7', height: '7', rx: '2', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('rect', { x: '38', y: '28', width: '4', height: '4', rx: '1.2', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('rect', { x: '28', y: '38', width: '4', height: '4', rx: '1.2', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

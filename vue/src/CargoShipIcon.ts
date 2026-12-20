@@ -16,7 +16,7 @@ export const CargoShipIcon = defineComponent({
       children.push(h('rect', { x: '21', y: '20', width: '8', height: '8', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '31', y: '22', width: '7', height: '6', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M9 30 L39 30', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

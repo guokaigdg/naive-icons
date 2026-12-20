@@ -14,7 +14,7 @@ export const ReceiptIcon = defineComponent({
       children.push(h('path', { d: 'M12 6 L36 6 L36 38 L32 41 L28 38 L24 41 L20 38 L16 41 L12 38 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M17 14 L31 14 M17 20 L31 20 M17 26 L26 26', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M18 32 L30 32', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

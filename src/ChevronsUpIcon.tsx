@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const ChevronsUpIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -19,8 +19,8 @@ export const ChevronsUpIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M12 22 L24 11 L36 22" fill="none" stroke="#2A2A2A" strokeWidth={sw(3.5)}/>
-<path d="M12 37 L24 26 L36 37" fill="none" stroke="#2A2A2A" strokeWidth={sw(3.5)}/>
+<path d="M12 22 L24 11 L36 22" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
+<path d="M12 37 L24 26 L36 37" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
 
     </svg>
   );

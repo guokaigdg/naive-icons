@@ -16,7 +16,7 @@ export const GasStationIcon = defineComponent({
       children.push(h('path', { d: 'M11 20 L23 20', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M27 20 C34 20 36 24 34 28 L30 34', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('rect', { x: '28', y: '34', width: '9', height: '6', rx: '2', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

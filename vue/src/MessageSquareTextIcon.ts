@@ -13,7 +13,7 @@ export const MessageSquareTextIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M7 10 L41 10 L41 32 L26 32 L20 40 L20 32 L7 32 Z', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M14 17 H34 M14 23 H34 M14 29 H27', stroke: '#264653', 'stroke-width': sw(2.6), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -18,7 +18,7 @@ export const GpuIcon = defineComponent({
       children.push(h('path', { d: 'M18.5 25 V19.3 M18.5 25 L23.4 27.8 M18.5 25 L13.6 27.8', stroke: '#264653', 'stroke-width': sw(1.5), fill: 'none' }));
       children.push(h('path', { d: 'M27.5 19 V31 M31.5 19 V31 M35.5 19 V31 M39.5 19 V31', stroke: '#FAEDCD', 'stroke-width': sw(1.6), fill: 'none' }));
       children.push(h('rect', { x: '11', y: '34.5', width: '26', height: '4', rx: '1.5', fill: '#E9C46A', 'stroke-width': sw(2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

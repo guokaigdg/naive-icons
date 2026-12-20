@@ -16,7 +16,7 @@ export const BandageIcon = defineComponent({
       children.push(h('circle', { cx: '27', cy: '21', r: '1.1', fill: '#8B5E3C', stroke: 'none' }));
       children.push(h('circle', { cx: '21', cy: '27', r: '1.1', fill: '#8B5E3C', stroke: 'none' }));
       children.push(h('circle', { cx: '27', cy: '27', r: '1.1', fill: '#8B5E3C', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

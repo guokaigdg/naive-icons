@@ -17,7 +17,7 @@ export const RainIcon = defineComponent({
       children.push(h('path', { d: 'M32 28 L30 34', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M20 37 L18 42', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M28 37 L26 42', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,7 +14,7 @@ export const TowelIcon = defineComponent({
       children.push(h('path', { d: 'M8 8 L40 8', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('rect', { x: '10', y: '8', width: '28', height: '33', rx: '3', fill: '#FFFFFF' }));
       children.push(h('path', { d: 'M10 16 L38 16 M10 26 L38 26', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -17,7 +17,7 @@ export const TrumpetIcon = defineComponent({
       children.push(h('rect', { x: '14', y: '13', width: '4', height: '9', rx: '1.5', fill: '#E76F51', 'stroke-width': sw(2.2) }));
       children.push(h('rect', { x: '20', y: '13', width: '4', height: '9', rx: '1.5', fill: '#E76F51', 'stroke-width': sw(2.2) }));
       children.push(h('rect', { x: '26', y: '13', width: '4', height: '9', rx: '1.5', fill: '#E76F51', 'stroke-width': sw(2.2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

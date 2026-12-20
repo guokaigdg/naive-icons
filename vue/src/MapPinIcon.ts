@@ -12,8 +12,8 @@ export const MapPinIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M8 12 L 18 8 L 30 12 L 40 8 L 40 34 L 30 38 L 18 34 L 8 38 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M18 8 L 18 34', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M30 12 L 30 38', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M18 8 L 18 34', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M30 12 L 30 38', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M12 30 C 15 23 21 28 24 21 C 26 17 29 18 31 16', stroke: '#E76F51', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(
         h('g', { transform: 'translate(11 2) scale(0.7)' }, [
@@ -21,7 +21,7 @@ export const MapPinIcon = defineComponent({
           h('circle', { cx: '30', cy: '11.6', r: '2.3', fill: '#FFFFFF', stroke: 'none' }),
         ]),
       );
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

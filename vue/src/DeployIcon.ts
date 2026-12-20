@@ -15,7 +15,7 @@ export const DeployIcon = defineComponent({
       children.push(h('rect', { x: '12', y: '34', width: '24', height: '6', rx: '2', fill: '#264653' }));
       children.push(h('path', { d: 'M24 23 V7 M24 7 L18 13 M24 7 L30 13', stroke: '#E76F51', 'stroke-width': sw(3.2), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '21', r: '2.6', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

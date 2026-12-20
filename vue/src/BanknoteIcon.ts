@@ -15,7 +15,7 @@ export const BanknoteIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '24', r: '6', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('path', { d: 'M24 19 L24 24 L28 28', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M11 19 L11 29 M37 19 L37 29', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

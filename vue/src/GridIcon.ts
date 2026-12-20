@@ -14,7 +14,7 @@ export const GridIcon = defineComponent({
       children.push(h('rect', { x: '26', y: '6', width: '16', height: '16', rx: '3.5', fill: '#E9C46A' }));
       children.push(h('rect', { x: '6', y: '26', width: '16', height: '16', rx: '3.5', fill: '#E76F51' }));
       children.push(h('rect', { x: '26', y: '26', width: '16', height: '16', rx: '3.5', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

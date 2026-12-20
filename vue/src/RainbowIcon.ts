@@ -18,7 +18,7 @@ export const RainbowIcon = defineComponent({
       children.push(h('circle', { cx: '12.39', cy: '36.95', r: '2.68', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '40.07', cy: '35.61', r: '3.13', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '35.61', cy: '36.95', r: '2.68', fill: '#FAEDCD' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

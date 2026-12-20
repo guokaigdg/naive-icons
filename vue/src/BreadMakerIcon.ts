@@ -17,7 +17,7 @@ export const BreadMakerIcon = defineComponent({
       children.push(h('rect', { x: '12', y: '24', width: '14', height: '10', rx: '2', fill: '#FAEDCD' }));
       children.push(h('circle', { cx: '20.5', cy: '29', r: '2', fill: '#E76F51', stroke: 'none' }));
       children.push(h('path', { d: 'M28 26.5 H35 M28 30.5 H35', stroke: '#FAEDCD', 'stroke-width': sw(1.8), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

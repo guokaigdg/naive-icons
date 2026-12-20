@@ -14,9 +14,9 @@ export const ForkliftIcon = defineComponent({
       children.push(h('rect', { x: '10', y: '22', width: '14', height: '12', rx: '2', fill: '#E9C46A' }));
       children.push(h('circle', { cx: '14', cy: '35', r: '4', fill: '#264653' }));
       children.push(h('circle', { cx: '24', cy: '35', r: '4', fill: '#264653' }));
-      children.push(h('path', { d: 'M32 10 L32 36 M32 30 L40 30 M32 36 L40 36', stroke: '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M24 24 L32 24', stroke: '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M32 10 L32 36 M32 30 L40 30 M32 36 L40 36', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('path', { d: 'M24 24 L32 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

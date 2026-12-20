@@ -12,7 +12,7 @@ export const UserIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('circle', { cx: '24', cy: '16', r: '8.5', fill: '#E76F51' }));
       children.push(h('path', { d: 'M7 43 C 7 33 14 29 24 29 C 34 29 41 33 41 43', fill: '#2A9D8F' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

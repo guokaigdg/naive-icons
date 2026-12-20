@@ -13,7 +13,7 @@ export const MoreHorizontalIcon = defineComponent({
       children.push(h('circle', { cx: '12', cy: '24', r: '3.4', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '24', cy: '24', r: '3.4', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '36', cy: '24', r: '3.4', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

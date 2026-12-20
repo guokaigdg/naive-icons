@@ -16,7 +16,7 @@ export const BathtubIcon = defineComponent({
       children.push(h('path', { d: 'M34 36 V41', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M10 16 C10 12 14 10 18 12', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '26', r: '2', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

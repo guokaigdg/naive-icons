@@ -15,7 +15,7 @@ export const MusicIcon = defineComponent({
       children.push(h('ellipse', { cx: '30', cy: '29', rx: '6.5', ry: '4.5', transform: 'rotate(-20 30 29)', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M19 33 V10 L35 6 V28', stroke: '#264653', 'stroke-width': sw(3.5), fill: 'none' }));
       children.push(h('path', { d: 'M19 10 H35', stroke: '#264653', 'stroke-width': sw(5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -12,8 +12,8 @@ export const BookmarkIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M12 6 L36 6 L36 42 L24 32 L12 42 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M20 16 L28 16', stroke: '#2A2A2A', 'stroke-width': sw(2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M20 16 L28 16', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

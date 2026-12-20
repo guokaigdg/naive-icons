@@ -22,8 +22,8 @@ export const BearIcon = defineComponent({
       children.push(h('circle', { cx: '30', cy: '25', r: '1.3', fill: '#2A2A2A', stroke: 'none' }));
       children.push(h('ellipse', { cx: '24', cy: '32', rx: '6', ry: '4.5', fill: '#FAEDCD' }));
       children.push(h('ellipse', { cx: '24', cy: '30.5', rx: '2.5', ry: '1.8', fill: '#2A2A2A' }));
-      children.push(h('path', { d: 'M24 32.3 L24 34 M24 34 Q 21 36 19.5 34.5 M24 34 Q 27 36 28.5 34.5', stroke: '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M24 32.3 L24 34 M24 34 Q 21 36 19.5 34.5 M24 34 Q 27 36 28.5 34.5', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

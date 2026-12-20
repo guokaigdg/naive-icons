@@ -15,7 +15,7 @@ export const GitBranchIcon = defineComponent({
       children.push(h('circle', { cx: '32', cy: '20', r: '5', fill: '#E76F51' }));
       children.push(h('path', { d: 'M14 17 V31' }));
       children.push(h('path', { d: 'M32 25 C32 32 14 28 14 31' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

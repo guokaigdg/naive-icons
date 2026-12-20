@@ -13,7 +13,7 @@ export const HeartIcon = defineComponent({
       children.push(h('path', { d: 'M24 40 C 8 30 4 18 12 12 C 18 8 22 12 24 16 C 26 12 30 8 36 12 C 44 18 40 30 24 40 Z', fill: '#E76F51' }));
       children.push(h('circle', { cx: '18', cy: '20', r: '1.5', fill: '#2A2A2A' }));
       children.push(h('circle', { cx: '30', cy: '20', r: '1.5', fill: '#2A2A2A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

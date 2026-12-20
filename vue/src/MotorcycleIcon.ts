@@ -16,9 +16,9 @@ export const MotorcycleIcon = defineComponent({
       children.push(h('circle', { cx: '12', cy: '34', r: '2.2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '36', cy: '34', r: '2.2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M12 34 L18 24 L30 24 L36 34 L28 34 L24 28 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M30 22 L38 18', stroke: '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M30 22 L38 18', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
       children.push(h('path', { d: 'M16 22 L24 22', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

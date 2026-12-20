@@ -50,7 +50,7 @@
     "prepublishOnly": "npm run build",
     "website": "python3 -m http.server 8080 --directory website",
     "icons:data": "python3 scripts/build_website.py",
-    "icons:add": "python3 scripts/generate_icons_add.py && python3 scripts/build_website.py",
+    "icons:react:check": "python3 scripts/check_react.py",
     "icons:vue": "python3 scripts/generate_vue.py",
     "icons:vue:check": "python3 scripts/generate_vue.py --check"
   },
@@ -77,7 +77,7 @@
     "url": "https://github.com/guokaigdg/naive-icons/issues"
   },
   "peerDependencies": {
-    "react": ">=16.8.0",
+    "react": ">=16.14.0",
     "@types/react": "^18.0.0 || ^19.0.0"
   },
   "devDependencies": {

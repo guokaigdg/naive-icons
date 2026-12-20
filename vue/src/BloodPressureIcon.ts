@@ -17,7 +17,7 @@ export const BloodPressureIcon = defineComponent({
       children.push(h('path', { d: 'M33 10.5 V12.5 M33 21.5 V23.5 M26.5 17 H28.5 M37.5 17 H39.5', stroke: '#264653', 'stroke-width': sw(1.6), fill: 'none' }));
       children.push(h('path', { d: 'M33 17 L37.5 13.5', stroke: '#E76F51', 'stroke-width': sw(2.2), fill: 'none' }));
       children.push(h('path', { d: 'M23 27 C 26 24 28.5 23 30.5 23', stroke: '#264653', 'stroke-width': sw(2.6), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

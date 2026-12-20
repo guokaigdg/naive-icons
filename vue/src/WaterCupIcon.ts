@@ -16,7 +16,7 @@ export const WaterCupIcon = defineComponent({
       children.push(h('path', { d: 'M27.89 11.36 L31.29 4.55', stroke: '#E76F51', 'stroke-width': sw(3) }));
       children.push(h('circle', { cx: '22.05', cy: '28.86', r: '2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '25.46', cy: '32.27', r: '1.6', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

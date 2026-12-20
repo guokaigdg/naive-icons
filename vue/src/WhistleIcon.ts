@@ -15,7 +15,7 @@ export const WhistleIcon = defineComponent({
       children.push(h('rect', { x: '5', y: '20', width: '12', height: '8', rx: '3', fill: '#264653' }));
       children.push(h('circle', { cx: '27', cy: '23', r: '3.6', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('circle', { cx: '36', cy: '13', r: '3.2', stroke: '#264653', 'stroke-width': sw(2.6) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

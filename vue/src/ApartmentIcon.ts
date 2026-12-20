@@ -20,7 +20,7 @@ export const ApartmentIcon = defineComponent({
       children.push(h('rect', { x: '22', y: '20', width: '6', height: '4', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('rect', { x: '31', y: '20', width: '5', height: '4', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('path', { d: 'M9 41 L39 41', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

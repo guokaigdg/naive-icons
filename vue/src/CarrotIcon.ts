@@ -17,7 +17,7 @@ export const CarrotIcon = defineComponent({
       children.push(h('path', { d: 'M16 20 C16 17 32 17 32 20 C30 29 26 35 24 38 C22 35 18 29 16 20 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M19.5 25 Q24 27 28.5 25', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M21 30.5 Q24 32.5 27 30.5', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -15,7 +15,7 @@ export const SmartphoneIcon = defineComponent({
       children.push(h('rect', { x: '16', y: '10', width: '16', height: '26', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
       children.push(h('path', { d: 'M20 8 L28 8', stroke: '#FFFFFF', 'stroke-width': sw(1.8), fill: 'none' }));
       children.push(h('circle', { cx: '24', cy: '39', r: '2', fill: '#FAEDCD', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

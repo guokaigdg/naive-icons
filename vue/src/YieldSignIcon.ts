@@ -12,7 +12,7 @@ export const YieldSignIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M24 6 L42 38 L6 38 Z', fill: '#E76F51' }));
       children.push(h('path', { d: 'M24 14 L34 34 L14 34 Z', fill: '#FFFFFF', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -14,7 +14,7 @@ export const DoorIcon = defineComponent({
       children.push(h('rect', { x: '12', y: '6', width: '24', height: '36', rx: '1', fill: '#8B5E3C' }));
       children.push(h('circle', { cx: '30', cy: '25', r: '2', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('path', { d: 'M9 42 H39', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

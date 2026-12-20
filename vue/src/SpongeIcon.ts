@@ -15,7 +15,7 @@ export const SpongeIcon = defineComponent({
       children.push(h('circle', { cx: '24', cy: '28', r: '2', fill: '#8B5E3C', stroke: 'none' }));
       children.push(h('circle', { cx: '32', cy: '21', r: '2.5', fill: '#8B5E3C', stroke: 'none' }));
       children.push(h('circle', { cx: '20', cy: '32', r: '1.8', fill: '#8B5E3C', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

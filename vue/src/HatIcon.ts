@@ -13,7 +13,7 @@ export const HatIcon = defineComponent({
       children.push(h('path', { d: 'M13 29.5 V16 C 13 8.5 35 8.5 35 16 V29.5 Z', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '14.2', y: '22.5', width: '19.6', height: '4.5', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('rect', { x: '5', y: '29', width: '38', height: '7', rx: '3.5', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

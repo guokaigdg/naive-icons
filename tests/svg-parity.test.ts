@@ -104,9 +104,9 @@ function componentName(id: string): string {
   return `${id.split('-').map((p) => p[0].toUpperCase() + p.slice(1)).join('')}Icon`;
 }
 
-function renderIcon(name: string): El {
+function renderIcon(name: string, props = {}): El {
   const Comp = (icons as Record<string, unknown>)[name];
-  return (Comp as unknown as { render: (p: unknown, r: null) => El }).render({}, null);
+  return (Comp as unknown as { render: (p: unknown, r: null) => El }).render(props, null);
 }
 
 describe('图形保真：React 组件 vs svg/ 源文件', () => {
@@ -122,6 +122,9 @@ describe('图形保真：React 组件 vs svg/ 源文件', () => {
     (id, name) => {
       const svg = renderIcon(name);
       expect(normalize(reactNodes(svg))).toBe(normalize(parseTree(sourceBody(id))));
+      const tinted = reactNodes(renderIcon(name, { color: 'currentColor' }));
+      const expected = sourceBody(id).replace(/stroke="#2A2A2A"/g, 'stroke="currentColor"');
+      expect(normalize(tinted)).toBe(normalize(parseTree(expected)));
     },
   );
 });

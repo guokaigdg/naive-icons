@@ -17,7 +17,7 @@ export const LlmIcon = defineComponent({
       children.push(h('circle', { cx: '37', cy: '14', r: '4', fill: '#E76F51' }));
       children.push(h('circle', { cx: '37', cy: '34', r: '4', fill: '#E76F51' }));
       children.push(h('path', { d: 'M15 16 L20 22 M15 32 L20 26 M28 22 L33 16 M28 26 L33 32', 'stroke-width': sw(2.4), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

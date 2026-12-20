@@ -15,7 +15,7 @@ export const KeyboardIcon = defineComponent({
       children.push(h('path', { d: 'M12 21 L14.5 21 M18.5 21 L21 21 M25 21 L27.5 21 M31.5 21 L34 21', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M12 27 L14.5 27 M18.5 27 L21 27 M25 27 L27.5 27', 'stroke-width': sw(3) }));
       children.push(h('path', { d: 'M16 31.5 L32 31.5', stroke: '#E76F51', 'stroke-width': sw(3) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

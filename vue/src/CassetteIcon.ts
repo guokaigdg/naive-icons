@@ -15,7 +15,7 @@ export const CassetteIcon = defineComponent({
       children.push(h('circle', { cx: '17', cy: '22.2', r: '2.3', fill: '#E76F51', stroke: 'none' }));
       children.push(h('circle', { cx: '31', cy: '22.2', r: '2.3', fill: '#E76F51', stroke: 'none' }));
       children.push(h('path', { d: 'M14 35 L18 29.5 L30 29.5 L34 35', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

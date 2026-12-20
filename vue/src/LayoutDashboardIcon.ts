@@ -14,7 +14,7 @@ export const LayoutDashboardIcon = defineComponent({
       children.push(h('rect', { x: '26', y: '7', width: '15', height: '10', rx: '3', fill: '#E9C46A' }));
       children.push(h('rect', { x: '7', y: '26', width: '15', height: '15', rx: '3', fill: '#2A9D8F' }));
       children.push(h('rect', { x: '26', y: '21', width: '15', height: '20', rx: '3', fill: '#264653' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

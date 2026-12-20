@@ -14,7 +14,7 @@ export const SaladIcon = defineComponent({
       children.push(h('path', { d: 'M14 26 C10 18 20 12 24 18 C28 10 38 16 34 26 Z', fill: '#588157' }));
       children.push(h('circle', { cx: '20', cy: '23', r: '2.5', fill: '#E76F51', stroke: 'none' }));
       children.push(h('circle', { cx: '30', cy: '21', r: '2.5', fill: '#E9C46A', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

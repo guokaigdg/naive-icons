@@ -14,7 +14,7 @@ export const RugbyIcon = defineComponent({
       children.push(h('ellipse', { cx: '24', cy: '24', rx: '17', ry: '11', fill: '#E76F51' }));
       children.push(h('path', { d: 'M14 24 L34 24', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
       children.push(h('path', { d: 'M18 21 L18 27 M24 21 L24 27 M30 21 L30 27', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

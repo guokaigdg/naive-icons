@@ -13,7 +13,7 @@ export const MessageCirclePlusIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(h('path', { d: 'M24 6 C 34 6 41 13 41 22 C 41 31 34 38 24 38 C 21 38 18 37 16 36 L10 39 L12 32 C 9 29 7 26 7 22 C 7 13 14 6 24 6 Z', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M24 15 V27 M18 21 H30', stroke: '#FAEDCD', 'stroke-width': sw(3.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

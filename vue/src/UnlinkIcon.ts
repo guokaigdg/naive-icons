@@ -13,11 +13,11 @@ export const UnlinkIcon = defineComponent({
       if (props.title) children.push(h('title', null, props.title));
       children.push(
         h('g', { transform: 'rotate(45 24 24)' }, [
-          h('rect', { x: '6', y: '17', width: '14', height: '14', rx: '7', fill: 'none', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }),
-          h('rect', { x: '28', y: '17', width: '14', height: '14', rx: '7', fill: 'none', stroke: '#2A2A2A', 'stroke-width': sw(3.5) }),
+          h('rect', { x: '6', y: '17', width: '14', height: '14', rx: '7', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }),
+          h('rect', { x: '28', y: '17', width: '14', height: '14', rx: '7', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }),
         ]),
       );
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

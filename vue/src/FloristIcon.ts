@@ -18,7 +18,7 @@ export const FloristIcon = defineComponent({
       children.push(h('circle', { cx: '15.5', cy: '27.5', r: '1.8', fill: '#E9C46A', stroke: 'none' }));
       children.push(h('circle', { cx: '20', cy: '27.5', r: '1.8', fill: '#F4A6A4', stroke: 'none' }));
       children.push(h('rect', { x: '28', y: '27', width: '8', height: '14', fill: '#2A9D8F' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

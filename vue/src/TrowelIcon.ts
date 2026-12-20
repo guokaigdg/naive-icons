@@ -14,7 +14,7 @@ export const TrowelIcon = defineComponent({
       children.push(h('path', { d: 'M9 26 C 9 22.5 39 22.5 39 26 L26 39.5 C 25 40.8 23 40.8 22 39.5 Z', fill: '#FAEDCD' }));
       children.push(h('rect', { x: '20', y: '7', width: '8', height: '17', rx: '4', fill: '#8B5E3C' }));
       children.push(h('rect', { x: '18.5', y: '18.5', width: '11', height: '4.5', rx: '1.5', fill: '#264653', 'stroke-width': sw(2.2) }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

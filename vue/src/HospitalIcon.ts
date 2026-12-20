@@ -14,7 +14,7 @@ export const HospitalIcon = defineComponent({
       children.push(h('path', { d: 'M20 16 L28 16 L28 22 L34 22 L34 30 L28 30 L28 36 L20 36 L20 30 L14 30 L14 22 L20 22 Z', fill: '#E76F51', stroke: 'none' }));
       children.push(h('rect', { x: '13', y: '38', width: '5', height: '4', fill: '#2A9D8F', stroke: 'none' }));
       children.push(h('rect', { x: '30', y: '38', width: '5', height: '4', fill: '#2A9D8F', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { createSSRApp, h } from 'vue';
 import { renderToString } from '@vue/server-renderer';
-import { HomeIcon, MapPinIcon, SunIcon, WifiIcon } from '../src';
+import { createIcon, HomeIcon, MapPinIcon, SunIcon, WifiIcon } from '../src';
 
 /**
  * 渲染语义测试。
@@ -125,4 +125,17 @@ describe('图形结构', () => {
     const html = await render(HomeIcon);
     expect(html.match(/<(path|circle|rect|ellipse|line)\b/g)?.length).toBe(5);
   });
+});
+
+it('内置与自建图标都尊重 aria-labelledby 和显式 aria-hidden', async () => {
+  for (const Icon of [HomeIcon, createIcon('example', h('path'))]) {
+    const label = { 'aria-labelledby': 'caption' };
+    expect(rootAttrs(await render(Icon, label))['aria-hidden']).toBeUndefined();
+    expect(rootAttrs(await render(Icon, { ...label, 'aria-hidden': true }))['aria-hidden']).toBe('true');
+  }
+});
+
+it('组件类型允许 size 为 null，渲染时回落到默认尺寸', async () => {
+  const props = { size: null } satisfies InstanceType<typeof HomeIcon>['$props'];
+  expect(rootAttrs(await render(HomeIcon, props))).toMatchObject({ width: '24', height: '24' });
 });

@@ -14,7 +14,7 @@ export const PoliceStationIcon = defineComponent({
       children.push(h('rect', { x: '7', y: '17', width: '34', height: '23', fill: '#264653' }));
       children.push(h('circle', { cx: '24', cy: '28', r: '4', fill: '#E9C46A' }));
       children.push(h('path', { d: 'M24 25 L25 28 L28 28 L26 30 L27 33 L24 31 L21 33 L22 30 L20 28 L23 28 Z', fill: '#264653', stroke: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

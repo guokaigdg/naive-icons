@@ -17,9 +17,9 @@ export const BambooIcon = defineComponent({
       children.push(h('path', { d: 'M25.5 10 C 28 6.5 33 5.8 36 7.5 C 34 10.5 29 11.5 25.5 11 Z', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M13 21 C 9 18.5 6 19.5 5.5 22 C 8 24 11.5 23 13.5 21.5 Z', fill: '#2A9D8F' }));
       children.push(h('path', { d: 'M33 21 C 37 18.5 40.5 19 42 21.5 C 39.5 24 36 23.5 33.5 22 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M13 15.5 L20 15.5 M13 24 L20 24 M13 32.5 L20 32.5', stroke: '#2A2A2A', 'stroke-width': sw(2.2), fill: 'none' }));
-      children.push(h('path', { d: 'M27 22 L33.5 22 M27 29.5 L33.5 29.5 M27 37 L33.5 37', stroke: '#2A2A2A', 'stroke-width': sw(2.2), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      children.push(h('path', { d: 'M13 15.5 L20 15.5 M13 24 L20 24 M13 32.5 L20 32.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.2), fill: 'none' }));
+      children.push(h('path', { d: 'M27 22 L33.5 22 M27 29.5 L33.5 29.5 M27 37 L33.5 37', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.2), fill: 'none' }));
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

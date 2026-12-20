@@ -15,7 +15,7 @@ export const ChiselIcon = defineComponent({
       children.push(h('rect', { x: '16', y: '21', width: '16', height: '4', rx: '1', fill: '#264653', stroke: 'none' }));
       children.push(h('path', { d: 'M19 25 H29 L31 40 H17 Z', fill: '#FAEDCD' }));
       children.push(h('path', { d: 'M17 40 H31', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

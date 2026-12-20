@@ -14,7 +14,7 @@ export const SandwichIcon = defineComponent({
       children.push(h('path', { d: 'M7 19 C13 23 19 17 25 21 C31 25 37 19 41 21 L41 25 L7 25 Z', fill: '#588157' }));
       children.push(h('rect', { x: '7', y: '25', width: '34', height: '6', rx: '2', fill: '#E76F51' }));
       children.push(h('rect', { x: '8', y: '31', width: '32', height: '9', rx: '3', fill: '#E9C46A' }));
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {

@@ -3,7 +3,7 @@ import type { IconProps } from './types';
 import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const UfoIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-  const labelled = Boolean(props.title || props['aria-label'] || props.role);
+  const labelled = Boolean(props.title || props['aria-label'] || props['aria-labelledby'] || props.role);
   const sw = scaledStroke(props.strokeWidth);
   return (
     <svg
@@ -24,7 +24,7 @@ export const UfoIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
 <circle cx="13" cy="26" r="1.7" fill="#E9C46A" stroke="none"/>
 <circle cx="24" cy="27.5" r="1.7" fill="#E9C46A" stroke="none"/>
 <circle cx="35" cy="26" r="1.7" fill="#E9C46A" stroke="none"/>
-<path d="M24 15 L24 11.5" stroke="#2A2A2A" strokeWidth={sw(2.4)} fill="none"/>
+<path d="M24 15 L24 11.5" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.4)} fill="none"/>
 <circle cx="24" cy="10.5" r="1.5" fill="#E9C46A" stroke="none"/>
 
     </svg>

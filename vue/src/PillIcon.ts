@@ -15,10 +15,10 @@ export const PillIcon = defineComponent({
         h('g', { transform: 'rotate(-35 24 24)' }, [
           h('rect', { x: '8', y: '19', width: '32', height: '10', rx: '5', fill: '#FAEDCD' }),
           h('path', { d: 'M24 19 L35 19 A 5 5 0 0 1 35 29 L24 29 Z', fill: '#E76F51', stroke: 'none' }),
-          h('path', { d: 'M24 19 L24 29', stroke: '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }),
+          h('path', { d: 'M24 19 L24 29', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }),
         ]),
       );
-      const labelled = Boolean(props.title || attrs['aria-label'] || attrs.role);
+      const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',
         {
