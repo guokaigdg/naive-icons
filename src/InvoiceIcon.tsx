@@ -19,10 +19,11 @@ export const InvoiceIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M11 5 L30 5 L37 12 L37 42 L11 42 Z" fill="#FFFFFF"/>
-<path d="M30 5 L30 12 L37 12" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<path d="M16 18 L32 18 M16 24 L32 24 M16 30 L26 30" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="31" cy="36" r="4" fill="#E76F51"/>
+<path d="M11 7H37V41L31 37L27 41L22 37L16 41L11 37Z" fill="#FAEDCD"/>
+<rect x="15" y="13" width="18" height="6" rx="1" fill="#2A9D8F" stroke="none"/>
+<path d="M16 25H26M16 32H24" fill="none" strokeWidth={sw(3)}/>
+<circle cx="34" cy="33" r="9" fill="#E76F51"/>
+<path d="M30 33H38" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

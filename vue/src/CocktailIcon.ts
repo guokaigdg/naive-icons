@@ -11,9 +11,10 @@ export const CocktailIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 10 L40 10 L24 27 Z', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M24 27 L24 40 M15 40 L33 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('circle', { cx: '31', cy: '15', r: '2.5', fill: '#588157', stroke: 'none' }));
+      children.push(h('path', { d: 'M7 9H41L24 29Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M24 30V40M15 41H33', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M14 15H34L24 25Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('circle', { cx: '34', cy: '12', r: '7', fill: '#E9C46A' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

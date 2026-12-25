@@ -19,11 +19,11 @@ export const ThermosIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="15.5" y="5" width="17" height="7.5" rx="2.5" fill="#E76F51"/>
-<rect x="17.5" y="12" width="13" height="3.5" fill="#264653" strokeWidth={sw(2.4)}/>
-<rect x="13.5" y="14.5" width="21" height="28" rx="5" fill="#2A9D8F"/>
-<path d="M34.5 20 C 39.5 20 39.5 30 34.5 30" strokeWidth={sw(3)} fill="none"/>
-<path d="M14.5 36.5 H33.5" stroke="#FAEDCD" strokeWidth={sw(2.4)} fill="none"/>
+<path d="M31 14Q43 12 40 24L37 29" fill="none" strokeWidth={sw(3.5)}/>
+<path d="M16 12H30V18Q34 20 34 26V38Q34 42 30 42H15Q11 42 11 38V26Q11 20 16 18Z" fill="#2A9D8F"/>
+<rect x="13" y="6" width="19" height="10" rx="3" fill="#E9C46A"/>
+<path d="M17 25V34" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M14 36H31" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
 
     </svg>
   );

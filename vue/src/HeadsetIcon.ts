@@ -11,12 +11,10 @@ export const HeadsetIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M9 27 V21 C 9 12.7 15.7 6 24 6 C 32.3 6 39 12.7 39 21 V27', stroke: props.color ?? '#2A2A2A', fill: 'none' }));
-      children.push(h('rect', { x: '5', y: '24', width: '9', height: '15', rx: '4.5', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '34', y: '24', width: '9', height: '15', rx: '4.5', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M39 34 C 39 39 35 41 30.5 41', stroke: props.color ?? '#2A2A2A', fill: 'none' }));
-      children.push(h('circle', { cx: '29', cy: '41', r: '2.6', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M9.5 29 V34', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M9 28V22C9 2 39 2 39 22V30Q39 40 28 40', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('rect', { x: '6', y: '20', width: '9', height: '14', rx: '4.5', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '33', y: '20', width: '9', height: '14', rx: '4.5', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '19', y: '36', width: '11', height: '7', rx: '3.5', fill: '#E76F51', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

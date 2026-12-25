@@ -11,12 +11,12 @@ export const TrainStationIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '18', width: '32', height: '22', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M6 18 L24 8 L42 18 Z', fill: '#264653' }));
-      children.push(h('circle', { cx: '24', cy: '24', r: '5', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M24 24 V21 M24 24 H27', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('rect', { x: '18', y: '31', width: '12', height: '9', fill: '#264653', stroke: 'none' }));
-      children.push(h('path', { d: 'M8 40 H40', 'stroke-width': sw(3) }));
+      children.push(h('rect', { x: '9', y: '9', width: '30', height: '27', rx: '6', fill: '#264653' }));
+      children.push(h('rect', { x: '13', y: '18', width: '22', height: '8', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M17 12H31', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '15', cy: '31', r: '2', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('circle', { cx: '33', cy: '31', r: '2', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M16 36L12 41M32 36L36 41', fill: 'none', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

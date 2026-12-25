@@ -11,10 +11,9 @@ export const ClipboardIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '10', y: '10', width: '28', height: '32', rx: '4', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '18', y: '6', width: '12', height: '8', rx: '3', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M18 24 L30 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M18 32 L26 32', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('rect', { x: '8', y: '9', width: '33', height: '33', rx: '4', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '16', y: '6', width: '16', height: '9', rx: '4', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M15 22H33M15 29H33M15 35H25', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

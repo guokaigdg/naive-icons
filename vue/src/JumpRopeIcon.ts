@@ -11,11 +11,9 @@ export const JumpRopeIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 16 C13 34 35 34 38 16', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('rect', { x: '7', y: '5', width: '6', height: '11', rx: '3', fill: '#E76F51' }));
-      children.push(h('rect', { x: '35', y: '5', width: '6', height: '11', rx: '3', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M8 9 L12 9 M8 13 L12 13', stroke: '#FAEDCD', 'stroke-width': sw(1.5), fill: 'none' }));
-      children.push(h('path', { d: 'M36 9 L40 9 M36 13 L40 13', stroke: '#FAEDCD', 'stroke-width': sw(1.5), fill: 'none' }));
+      children.push(h('path', { d: 'M9 18V25C9 46 39 46 39 25V18', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
+      children.push(h('rect', { x: '6', y: '10', width: '9', height: '13', rx: '3', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '33', y: '9', width: '9', height: '14', rx: '3', fill: '#E76F51' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

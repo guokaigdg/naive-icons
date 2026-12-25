@@ -11,14 +11,10 @@ export const ShowerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 6 V12' }));
-      children.push(h('path', { d: 'M16 18 C16 13 32 13 32 18', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M14 18 H34', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M16 25 V29', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M20 25 V33', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M24 25 V29', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M28 25 V33', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M32 25 V29', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M10 40V15C10 3 28 3 28 15', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M17 24Q18 14 28 14Q38 14 39 24Z', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '15', y: '22.5', width: '26', height: '3.5', rx: '1.75', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M20 29Q26 37 20 37Q14 37 20 29M28 33Q34 42 28 42Q22 42 28 33M36 29Q42 37 36 37Q30 37 36 29Z', fill: '#2A9D8F', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,8 +19,8 @@ export const DiamondIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M14 10 L34 10 L42 20 L24 40 L6 20 Z" fill="#2A9D8F"/>
-<path d="M6 20 L42 20 M14 10 L20 20 L24 40 M34 10 L28 20 L24 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<path d="M6 19L15 10H33L42 19L24 40Z" fill="#2A9D8F"/>
+<path d="M7 19H41M15 19L24 40L33 19M15 19L24 10L33 19" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

@@ -10,9 +10,9 @@ export const FileVideoIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 7 L28 7 L38 17 L38 41 L12 41 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M28 7 L28 17 L38 17', fill: 'none', stroke: props.color ?? '#2A2A2A' }));
-      children.push(h('path', { d: 'M21 22 L21 34 L31 28 Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M10 9Q10 6 14 6H28L39 17V39Q39 42 35 42H14Q10 42 10 38Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M28 6V17H39Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M19 21L33 29L19 36Z', fill: '#2A9D8F', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

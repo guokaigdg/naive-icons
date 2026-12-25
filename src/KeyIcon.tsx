@@ -19,11 +19,9 @@ export const KeyIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="14.4" cy="24" r="9.6" fill="#E9C46A"/>
-<circle cx="14.4" cy="24" r="3.84" fill="#FAEDCD"/>
-<path d="M24 24 L41.28 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4)}/>
-<path d="M29.76 24 L29.76 29.76" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)}/>
-<path d="M35.52 24 L35.52 29.76" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)}/>
+<circle cx="31" cy="17" r="10" fill="#264653"/>
+<circle cx="31" cy="17" r="3" fill="#E9C46A" stroke="none"/>
+<path d="M24 25L10 39M14 34L9 30M18 30L15 27" fill="none" strokeWidth={sw(6)}/>
 
     </svg>
   );

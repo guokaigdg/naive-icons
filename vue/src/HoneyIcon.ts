@@ -10,9 +10,10 @@ export const HoneyIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '10', y: '13', width: '28', height: '27', rx: '4', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '14', y: '7', width: '20', height: '6', rx: '2', fill: '#8B5E3C' }));
-      children.push(h('path', { d: 'M24 22 C21 26 21 30 24 32 C27 30 27 26 24 22 Z', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('rect', { x: '12', y: '8', width: '25', height: '6', rx: '2', fill: '#E76F51' }));
+      children.push(h('rect', { x: '9', y: '15', width: '30', height: '25', rx: '6', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '13', y: '20', width: '24', height: '14', rx: '3', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '27', r: '5', fill: '#8B5E3C', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

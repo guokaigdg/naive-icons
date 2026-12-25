@@ -19,15 +19,8 @@ export const ExpandIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M18 18 L7 7" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/>
-<path d="M6 14 L6 6 L14 6 Z" fill="#E76F51" stroke="none"/>
-<path d="M30 18 L41 7" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/>
-<path d="M42 14 L42 6 L34 6 Z" fill="#E76F51" stroke="none"/>
-<path d="M18 30 L7 41" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/>
-<path d="M6 34 L6 42 L14 42 Z" fill="#E76F51" stroke="none"/>
-<path d="M30 30 L41 41" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/>
-<path d="M42 34 L42 42 L34 42 Z" fill="#E76F51" stroke="none"/>
-<circle cx="24" cy="24" r="3" fill="#2A9D8F" stroke="none"/>
+<path d="M7 18V7H18M30 41H41V30" fill="none" strokeWidth={sw(4)}/>
+<path d="M7 30V41H18M30 7H41V18M8 40L20 28M28 20L40 8" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

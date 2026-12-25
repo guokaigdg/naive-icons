@@ -11,9 +11,14 @@ export const UsbIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '18', width: '24', height: '12', rx: '3', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M32 21 L41 21 L41 27 L32 27 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M14 24 L18 20 M18 20 L22 24 M22 24 L26 20', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(32 24 24)' }, [
+          h('rect', { x: '17', y: '8', width: '14', height: '13', rx: '1', fill: '#FAEDCD' }),
+          h('rect', { x: '14', y: '20', width: '20', height: '19', rx: '5', fill: '#264653' }),
+          h('path', { d: 'M21 13V16M27 13V16', fill: 'none', 'stroke-width': sw(3) }),
+          h('circle', { cx: '24', cy: '30', r: '4', fill: '#FAEDCD', stroke: 'none' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

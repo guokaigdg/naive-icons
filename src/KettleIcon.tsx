@@ -19,9 +19,10 @@ export const KettleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M14 20 C14 14 34 14 34 20 L36 36 C36 40 32 42 24 42 C16 42 12 40 12 36 Z" fill="#2A9D8F"/>
-<path d="M16 16 C16 8 32 8 32 16" stroke={props.color ?? '#2A2A2A'} fill="none"/>
-<path d="M35 24 L41 19 L41 23" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
+<path d="M13 21C10 1 38 1 35 20" fill="none" strokeWidth={sw(4)}/>
+<path d="M13 24Q15 19 20 19H31Q42 21 41 34Q41 41 33 41H18Q11 41 11 34L5 21H11L13 24Z" fill="#E76F51"/>
+<path d="M18 18H33M24 14H27" fill="none" strokeWidth={sw(3)}/>
+<path d="M32 25Q36 28 35 31" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

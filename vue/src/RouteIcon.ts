@@ -11,9 +11,9 @@ export const RouteIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 36 C 10 24 24 28 24 22 C 24 16 38 20 38 12', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('circle', { cx: '10', cy: '36', r: '3.5', fill: '#E76F51' }));
-      children.push(h('circle', { cx: '38', cy: '12', r: '3.5', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M12 36H32C42 36 42 24 32 24H16C6 24 6 12 16 12H35', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '11', cy: '36', r: '6', fill: '#2A9D8F' }));
+      children.push(h('circle', { cx: '35', cy: '12', r: '6', fill: '#E76F51' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

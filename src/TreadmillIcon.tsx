@@ -19,12 +19,11 @@ export const TreadmillIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M5 31 H38 C41 31 43 33 43 35 C43 38 41 39 38 39 H9 C6 39 5 37 5 35 Z" fill="#264653"/>
-<path d="M9 35 H37" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
-<path d="M36 31 V15" stroke="#264653" strokeWidth={sw(4)} fill="none"/>
-<path d="M26 9 H42 L40 17 H28 Z" fill="#E76F51"/>
-<path d="M30 13 H39" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M28 17 L19 21" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
+<path d="M13 24V12H35V24M8 15L13 12M35 12L40 15" fill="none" strokeWidth={sw(4)}/>
+<rect x="15" y="6" width="18" height="11" rx="3" fill="#2A9D8F"/>
+<path d="M13 23H35L42 40H6Z" fill="#264653"/>
+<path d="M16 27L13 36M32 27L35 36" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
+<path d="M21 11H26" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

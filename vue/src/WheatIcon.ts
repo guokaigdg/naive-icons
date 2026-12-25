@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const WheatIcon = defineComponent({
   name: 'WheatIcon',
@@ -8,18 +8,13 @@ export const WheatIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '21', y: '14', width: '6', height: '28', rx: '3', fill: '#588157' }));
-      children.push(h('path', { d: 'M23 34 C 18 31 13 31.5 10 34.5 C 14 37.5 19.5 37 23 35 Z', fill: '#588157' }));
-      children.push(h('path', { d: 'M25 27 C 30 24 35 24.5 38 27.5 C 34 30.5 28.5 30 25 28 Z', fill: '#2A9D8F' }));
-      children.push(h('ellipse', { cx: '24', cy: '8.5', rx: '3.4', ry: '4.6', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '19.6', cy: '13.5', rx: '3.4', ry: '2.2', transform: 'rotate(32 19.6 13.5)', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '28.4', cy: '13.5', rx: '3.4', ry: '2.2', transform: 'rotate(-32 28.4 13.5)', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '19.6', cy: '19.5', rx: '3.4', ry: '2.2', transform: 'rotate(32 19.6 19.5)', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '28.4', cy: '19.5', rx: '3.4', ry: '2.2', transform: 'rotate(-32 28.4 19.5)', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '20.2', cy: '25.5', rx: '3.2', ry: '2.1', transform: 'rotate(32 20.2 25.5)', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '27.8', cy: '25.5', rx: '3.2', ry: '2.1', transform: 'rotate(-32 27.8 25.5)', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 43V10M17 18L14 6M31 18L34 6M14 26L9 14M34 26L39 14', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M24 21Q16 15 24 6Q32 15 24 21Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M24 28Q12 26 14 15Q24 17 24 28Q36 26 34 15Q24 17 24 28Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M24 37Q11 35 11 24Q24 24 24 37Q37 35 37 24Q24 24 24 37Z', fill: '#E9C46A' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

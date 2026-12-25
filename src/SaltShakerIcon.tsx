@@ -19,12 +19,13 @@ export const SaltShakerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M15 20 C 15 17.5 33 17.5 33 20 L34 37 C 34 40 14 40 14 37 Z" fill="#FAEDCD"/>
-<rect x="14.5" y="12" width="19" height="8" rx="3" fill="#264653"/>
-<circle cx="20" cy="15.5" r="1.3" fill="#FAEDCD" stroke="none"/>
-<circle cx="24" cy="14.8" r="1.3" fill="#FAEDCD" stroke="none"/>
-<circle cx="28" cy="15.5" r="1.3" fill="#FAEDCD" stroke="none"/>
-<path d="M16.5 24 L31.5 24 M17.5 30 L30.5 30" stroke="#FFFFFF" strokeWidth={sw(2)}/>
+<path d="M15 15H33L37 40H11Z" fill="#FAEDCD"/>
+<rect x="13" y="8" width="22" height="11" rx="5" fill="#2A9D8F"/>
+<circle cx="20" cy="14" r="2" fill="#FAEDCD" stroke="none"/>
+<circle cx="28" cy="14" r="2" fill="#FAEDCD" stroke="none"/>
+<circle cx="19" cy="31" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="28" cy="33" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="23" cy="26" r="2" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

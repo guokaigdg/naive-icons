@@ -19,9 +19,10 @@ export const PharmacyIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="10" y="10" width="28" height="30" rx="3" fill="#FFFFFF"/>
-<path d="M24 16 L24 30 M17 23 L31 23" stroke="#588157" strokeWidth={sw(5)} fill="none"/>
-<path d="M8 40 L40 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
+<path d="M9 16H39V40H9Z" fill="#FAEDCD"/>
+<path d="M6 18L10 8H38L42 18Q38 24 33 18Q29 24 24 18Q19 24 15 18Q10 24 6 18Z" fill="#2A9D8F"/>
+<path d="M17 10H21L20 18H15ZM27 10H31L33 18H28Z" fill="#FAEDCD" stroke="none"/>
+<path d="M24 25V36M18 30H30" fill="none" stroke="#588157" strokeWidth={sw(4)}/>
 
     </svg>
   );

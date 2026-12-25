@@ -19,16 +19,14 @@ export const ColanderIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M10 22 C 10 34 16 40 24 40 C 32 40 38 34 38 22 Z" fill="#2A9D8F"/>
-<path d="M9 22 L39 22" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<path d="M9 23 C 5.5 23 5.5 27 8.5 27.5" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M39 23 C 42.5 23 42.5 27 39.5 27.5" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<circle cx="17" cy="27" r="1.5" fill="#FFFFFF" stroke="none"/>
-<circle cx="24" cy="26" r="1.5" fill="#FFFFFF" stroke="none"/>
-<circle cx="31" cy="27" r="1.5" fill="#FFFFFF" stroke="none"/>
-<circle cx="20" cy="33" r="1.5" fill="#FFFFFF" stroke="none"/>
-<circle cx="28" cy="33" r="1.5" fill="#FFFFFF" stroke="none"/>
-<circle cx="24" cy="36.5" r="1.5" fill="#FFFFFF" stroke="none"/>
+<path d="M6 19H42" fill="none" strokeWidth={sw(5)}/>
+<path d="M10 20H38Q37 36 26 36H21Q10 35 10 20Z" fill="#2A9D8F"/>
+<circle cx="17" cy="24" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="24" cy="24" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="31" cy="24" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="21" cy="30" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="27" cy="30" r="2" fill="#2A2A2A" stroke="none"/>
+<path d="M17 40H31" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
 
     </svg>
   );

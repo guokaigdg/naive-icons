@@ -1,4 +1,7 @@
 <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#2A2A2A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M24 6 C26 6 27 8 27 11 V19 L40 27 C42 28 41 31 39 30 L27 25 V34 L32 38 C33 39 32 41 30 40 L24 38 L18 40 C16 41 15 39 16 38 L21 34 V25 L9 30 C7 31 6 28 8 27 L21 19 V11 C21 8 22 6 24 6 Z" fill="#264653"/>
-<path d="M24 12 V22" stroke="#2A9D8F" stroke-width="2.6" fill="none"/>
+<path d="M17 28H31L39 42H9Z" fill="#264653"/>
+<path d="M24 33V38" fill="none" stroke="#FAEDCD" stroke-width="3"/>
+<path d="M24 6V13M6 18L24 20L42 18M11 19V23M37 19V23" fill="none" stroke-width="4"/>
+<ellipse cx="24" cy="19" rx="8" ry="9" fill="#2A9D8F"/>
+<path d="M21 17H27" fill="none" stroke="#FAEDCD" stroke-width="3"/>
 </svg>

@@ -10,9 +10,10 @@ export const KanbanIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '8', width: '10', height: '32', rx: '2', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '19', y: '8', width: '10', height: '22', rx: '2', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '31', y: '8', width: '10', height: '27', rx: '2', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '6', y: '8', width: '36', height: '32', rx: '5', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '11', y: '14', width: '8', height: '18', rx: '3', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('rect', { x: '21', y: '15', width: '8', height: '11', rx: '3', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('rect', { x: '31', y: '14', width: '8', height: '22', rx: '3', fill: '#264653', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

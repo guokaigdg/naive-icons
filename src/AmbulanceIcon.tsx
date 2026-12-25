@@ -19,13 +19,13 @@ export const AmbulanceIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="16" width="24" height="20" rx="3" fill="#FAEDCD"/>
-<path d="M30 20 L38 20 L42 26 L42 36 L30 36 Z" fill="#E76F51"/>
-<path d="M15 22 L21 22 L21 26 L25 26 L25 32 L21 32 L21 36 L15 36 L15 32 L11 32 L11 26 L15 26 Z" fill="#E76F51" stroke="none"/>
-<circle cx="14" cy="37" r="4" fill="#264653"/>
-<circle cx="34" cy="37" r="4" fill="#264653"/>
-<circle cx="14" cy="37" r="1.3" fill="#FAEDCD" stroke="none"/>
-<circle cx="34" cy="37" r="1.3" fill="#FAEDCD" stroke="none"/>
+<path d="M6 14H28V21H36L42 30V36H6Z" fill="#FAEDCD"/>
+<path d="M30 23H35L39 30H30Z" fill="#2A9D8F" stroke="none"/>
+<path d="M17 19V29M12 24H22M13 10H20" fill="none" stroke="#E76F51" strokeWidth={sw(5)}/>
+<circle cx="14" cy="36" r="5" fill="#264653"/>
+<circle cx="34" cy="36" r="5" fill="#264653"/>
+<circle cx="14" cy="36" r="2" fill="#FAEDCD" stroke="none"/>
+<circle cx="34" cy="36" r="2" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

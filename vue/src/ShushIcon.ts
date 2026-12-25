@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const ShushIcon = defineComponent({
   name: 'ShushIcon',
@@ -8,13 +8,16 @@ export const ShushIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '18', cy: '20', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '30', cy: '20', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '30', r: '3', fill: '#2A2A2A' }));
-      children.push(h('rect', { x: '21', y: '31', width: '6', height: '9', rx: '3', fill: '#F4A6A4' }));
+      children.push(h('circle', { cx: '24', cy: '23', r: '17', fill: '#E9C46A' }));
+      children.push(h('circle', { cx: '17', cy: '19', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '31', cy: '19', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '28', r: '4', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('ellipse', { cx: '14', cy: '26', rx: '3', ry: '2.2', fill: '#F4A6A4', stroke: 'none' }));
+      children.push(h('ellipse', { cx: '34', cy: '26', rx: '3', ry: '2.2', fill: '#F4A6A4', stroke: 'none' }));
+      children.push(h('path', { d: 'M21 33V23C21 19 27 19 27 23V30L32 31Q36 32 35 36L33 42H21L16 36Q15 31 21 33Z', fill: '#FAEDCD', 'stroke-width': sw(2.6) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,11 +19,10 @@ export const ShareIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="13" cy="24" r="5.5" fill="#E76F51"/>
-<circle cx="33" cy="11" r="5.5" fill="#2A9D8F"/>
-<circle cx="33" cy="37" r="5.5" fill="#E9C46A"/>
-<path d="M17.5 21.5 L 28.5 14" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)}/>
-<path d="M17.5 26.5 L 28.5 34" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)}/>
+<path d="M12 24L34 12M12 24L34 36" fill="none" strokeWidth={sw(4)}/>
+<circle cx="12" cy="24" r="7" fill="#2A9D8F"/>
+<circle cx="35" cy="12" r="7" fill="#E9C46A"/>
+<circle cx="35" cy="36" r="7" fill="#E76F51"/>
 
     </svg>
   );

@@ -19,13 +19,11 @@ export const BinocularsIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="10" y="18" width="11" height="21" rx="4" fill="#264653"/>
-<rect x="27" y="18" width="11" height="21" rx="4" fill="#264653"/>
-<path d="M21 24 L27 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4)} fill="none"/>
-<rect x="11" y="12" width="9" height="7" rx="3" fill="#E9C46A"/>
-<rect x="28" y="12" width="9" height="7" rx="3" fill="#E9C46A"/>
-<circle cx="15.5" cy="39" r="3" fill="#FAEDCD"/>
-<circle cx="32.5" cy="39" r="3" fill="#FAEDCD"/>
+<path d="M7 32L13 13Q15 8 22 11L26 11Q34 9 35 13L41 32Z" fill="#264653"/>
+<circle cx="15" cy="31" r="9" fill="#2A9D8F"/>
+<circle cx="33" cy="31" r="9" fill="#2A9D8F"/>
+<circle cx="13" cy="29" r="3" fill="#FAEDCD" stroke="none"/>
+<circle cx="31" cy="29" r="3" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

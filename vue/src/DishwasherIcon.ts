@@ -11,11 +11,11 @@ export const DishwasherIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '6', width: '34', height: '36', rx: '4', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M7 16 L41 16', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M12 23 L12 35 M36 23 L36 35', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M13 24 L35 24 M13 30 L35 30 M13 36 L35 36', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('circle', { cx: '34', cy: '11', r: '2', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('rect', { x: '9', y: '7', width: '29', height: '34', rx: '4', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M12 17H35', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(5) }));
+      children.push(h('circle', { cx: '31', cy: '12', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M13 25V35H34V25', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M18 24V31M24 23V31M30 25V31', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

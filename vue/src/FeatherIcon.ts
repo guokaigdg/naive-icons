@@ -11,14 +11,9 @@ export const FeatherIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M 36 10 C 30 8 22 12 17 20 C 13 26 11 33 10 38 C 15 37 22 34 27 27 C 32 20 36 14 36 10 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M 10.5 37.5 C 17 32 26 24 34.5 12', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M 10.5 37.5 C 9 39.5 8 41 7 42.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M 16 31.5 L 20.5 35', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.8), fill: 'none' }));
-      children.push(h('path', { d: 'M 21.5 25 L 26 28.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.8), fill: 'none' }));
-      children.push(h('path', { d: 'M 27 18.5 L 31 21.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.8), fill: 'none' }));
-      children.push(h('path', { d: 'M 17 29.5 L 13.5 27', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.8), fill: 'none' }));
-      children.push(h('path', { d: 'M 22.5 23 L 19.5 20', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.8), fill: 'none' }));
+      children.push(h('path', { d: 'M12 34Q8 29 12 21L16 23L15 16Q24 5 40 6Q44 17 34 26L27 25L30 29Q22 37 12 34Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M7 42Q15 29 33 13', fill: 'none', stroke: '#264653', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M16 30L31 15', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.8) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

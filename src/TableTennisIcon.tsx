@@ -19,9 +19,10 @@ export const TableTennisIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<ellipse cx="19" cy="20" rx="10" ry="11" fill="#E76F51"/>
-<path d="M26 28 L38 40" stroke="#8B5E3C" strokeWidth={sw(4)} fill="none"/>
-<circle cx="34" cy="11" r="3.5" fill="#FFFFFF"/>
+<rect x="19" y="26" width="11" height="16" rx="3" fill="#8B5E3C" transform="rotate(38 24 24)"/>
+<circle cx="28" cy="22" r="14" fill="#E76F51"/>
+<path d="M15 28L28 35" fill="none" strokeWidth={sw(3)}/>
+<circle cx="11" cy="11" r="5" fill="#FAEDCD"/>
 
     </svg>
   );

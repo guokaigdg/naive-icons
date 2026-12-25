@@ -19,10 +19,9 @@ export const ClockIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="18" fill="#2A9D8F"/>
-<path d="M24 24 L24 13" stroke="#FFFFFF" strokeWidth={sw(3)}/>
-<path d="M24 24 L33 28" stroke="#FFFFFF" strokeWidth={sw(3)}/>
-<circle cx="24" cy="24" r="2" fill="#2A2A2A"/>
+<circle cx="24" cy="24" r="18" fill="#FAEDCD"/>
+<path d="M24 13V24L34 30" fill="none" strokeWidth={sw(4)}/>
+<circle cx="24" cy="24" r="3" fill="#E76F51" stroke="none"/>
 
     </svg>
   );

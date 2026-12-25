@@ -19,9 +19,11 @@ export const ThermometerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 6 C 20 6 18 10 18 14 L18 32 C 14 36 16 42 24 42 C 32 42 34 36 30 32 L30 14 C 30 10 28 6 24 6 Z" fill="#FAEDCD"/>
-<circle cx="24" cy="36" r="5" fill="#E76F51"/>
-<rect x="22" y="18" width="4" height="14" fill="#E76F51"/>
+<g transform="rotate(18 24 24)">
+<path d="M19 29V11Q24 3 29 11V29C41 46 7 46 19 29Z" fill="#FAEDCD"/>
+<circle cx="24" cy="34" r="5" fill="#E76F51" stroke="none"/>
+<path d="M24 18V34" fill="none" stroke="#E76F51" strokeWidth={sw(5)}/>
+</g>
 
     </svg>
   );

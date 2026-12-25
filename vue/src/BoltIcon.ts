@@ -10,7 +10,7 @@ export const BoltIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M27 5 L11 26 L21 26 L18 43 L37 20 L26 20 Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M28 6L8 27H21L18 42L40 20H27Z', fill: '#E9C46A' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

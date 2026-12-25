@@ -19,12 +19,12 @@ export const GameConsoleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="17" width="36" height="20" rx="5" fill="#264653"/>
-<path d="M11 26 H30" stroke="#FAEDCD" strokeWidth={sw(3)} fill="none"/>
-<path d="M11 21.5 H20" stroke="#E76F51" strokeWidth={sw(2.2)} fill="none"/>
-<circle cx="36" cy="21.5" r="2" fill="#FAEDCD" stroke="none"/>
-<rect x="30" y="30" width="4.5" height="3" rx="1" fill="#FAEDCD" stroke="none"/>
-<rect x="36" y="30" width="4.5" height="3" rx="1" fill="#FAEDCD" stroke="none"/>
+<rect x="6" y="13" width="34" height="22" rx="6" fill="#2A9D8F"/>
+<rect x="14" y="11" width="20" height="26" rx="3" fill="#264653"/>
+<rect x="33" y="13" width="9" height="22" rx="5" fill="#F4A6A4"/>
+<path d="M20 26L27 21" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<circle cx="10" cy="19" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="38" cy="30" r="2" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

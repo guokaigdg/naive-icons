@@ -19,8 +19,8 @@ export const HangerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 9 C27 9 27 13 24 13 C21 13 21 9 24 9" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<path d="M24 15 L40 27 L40 30 L8 30 L8 27 Z" fill="none"/>
+<path d="M19 11Q19 6 24 6Q33 7 25 16V20M7 34H41" fill="none" strokeWidth={sw(3.5)}/>
+<path d="M6 33Q5 29 11 26L21 19H27L40 27Q44 30 41 34L24 27L7 34Z" fill="#8B5E3C"/>
 
     </svg>
   );

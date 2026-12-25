@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const SdCardIcon = defineComponent({
   name: 'SdCardIcon',
@@ -8,13 +8,12 @@ export const SdCardIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 7 L30 7 L38 15 L38 41 L14 41 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M30 7 L30 15 L38 15', stroke: props.color ?? '#2A2A2A', fill: 'none' }));
-      children.push(h('rect', { x: '19', y: '18', width: '4', height: '8', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '25', y: '18', width: '4', height: '8', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '31', y: '18', width: '4', height: '8', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M11 17L21 7H37V41H11Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M22 12V19M27 12V19M32 12V19', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(3) }));
+      children.push(h('rect', { x: '16', y: '26', width: '17', height: '11', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

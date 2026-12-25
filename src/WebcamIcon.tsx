@@ -19,10 +19,11 @@ export const WebcamIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="20" r="11" fill="#264653"/>
-<circle cx="24" cy="20" r="5" fill="#FAEDCD" stroke="none"/>
-<circle cx="24" cy="20" r="2" fill="#2A2A2A" stroke="none"/>
-<path d="M24 31 L24 38 M10 38 L38 38" stroke={props.color ?? '#2A2A2A'} fill="none"/>
+<path d="M13 36H35M18 34L24 28L30 34" fill="none" strokeWidth={sw(4)}/>
+<circle cx="24" cy="20" r="13" fill="#2A9D8F"/>
+<circle cx="24" cy="20" r="7" fill="#264653"/>
+<circle cx="22" cy="20" r="3" fill="#FAEDCD" stroke="none"/>
+<rect x="10" y="36" width="28" height="6" rx="2" fill="#264653"/>
 
     </svg>
   );

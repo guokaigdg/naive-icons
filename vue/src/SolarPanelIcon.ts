@@ -11,10 +11,11 @@ export const SolarPanelIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '12', width: '26', height: '18', rx: '2', fill: '#264653' }));
-      children.push(h('path', { d: 'M8 18 H34 M8 24 H34 M14 12 V30 M22 12 V30 M28 12 V30', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M14 30 V38 M28 30 V38', 'stroke-width': sw(3) }));
-      children.push(h('circle', { cx: '38', cy: '36', r: '4', fill: '#E9C46A' }));
+      children.push(h('circle', { cx: '14', cy: '14', r: '7.5', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M25 9L28 6M6 25L8 23', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M13 31V40M34 31V40', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M6 35L15 18H41L35 35Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M13 26H36M23 20L17 33M32 20L27 33', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

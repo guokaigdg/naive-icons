@@ -11,11 +11,11 @@ export const YoyoIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 15.5 C 24 10 21 9 21 8', 'stroke-width': sw(2.8), fill: 'none' }));
-      children.push(h('circle', { cx: '19', cy: '7.5', r: '2.8', 'stroke-width': sw(2.4) }));
-      children.push(h('circle', { cx: '24', cy: '28.5', r: '13', fill: '#2A9D8F' }));
-      children.push(h('circle', { cx: '24', cy: '28.5', r: '5', fill: '#E9C46A', 'stroke-width': sw(2.6) }));
-      children.push(h('circle', { cx: '24', cy: '28.5', r: '1.6', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M28 25L19 11C16 3 6 6 10 12Q13 16 19 11', fill: 'none', stroke: '#264653', 'stroke-width': sw(3.5) }));
+      children.push(h('ellipse', { cx: '23', cy: '30', rx: '11', ry: '12', fill: '#2A9D8F' }));
+      children.push(h('ellipse', { cx: '31', cy: '29', rx: '9', ry: '13', fill: '#E9C46A' }));
+      children.push(h('ellipse', { cx: '32', cy: '29', rx: '5', ry: '7', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('circle', { cx: '32', cy: '29', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

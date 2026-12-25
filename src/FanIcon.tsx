@@ -19,12 +19,9 @@ export const FanIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="20" r="13" fill="#FAEDCD"/>
-<path d="M24 20 C21 15 24 8.5 27.5 8 C31 12 29 17 24 20 Z" fill="#2A9D8F" stroke="none"/>
-<path d="M24 20 C21 15 24 8.5 27.5 8 C31 12 29 17 24 20 Z" fill="#2A9D8F" stroke="none" transform="rotate(120 24 20)"/>
-<path d="M24 20 C21 15 24 8.5 27.5 8 C31 12 29 17 24 20 Z" fill="#2A9D8F" stroke="none" transform="rotate(240 24 20)"/>
-<circle cx="24" cy="20" r="2.6" fill="#264653" stroke="none"/>
-<path d="M24 33 L24 41 M18 41 L30 41" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
+<circle cx="24" cy="24" r="18" fill="#264653"/>
+<path d="M24 24C4 17 28 0 27 17L24 24C40 10 43 39 29 30L24 24C28 45 2 33 17 26Z" fill="#2A9D8F" stroke="none"/>
+<circle cx="24" cy="24" r="4.5" fill="#E9C46A" stroke="none"/>
 
     </svg>
   );

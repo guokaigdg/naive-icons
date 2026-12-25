@@ -11,13 +11,12 @@ export const YachtIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M5 29 H43 L37 38 C 29 39.5 17 39.5 12 38 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M9 32.5 H39', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('rect', { x: '15', y: '20', width: '16', height: '9', rx: '2', fill: '#264653' }));
-      children.push(h('rect', { x: '17.5', y: '22.5', width: '4', height: '3.5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '23', y: '22.5', width: '4', height: '3.5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 20 L24 12', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.8), fill: 'none' }));
-      children.push(h('path', { d: 'M24 12 L33 14.5 L24 17 Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M12 12H27', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M10 28L19 12H25L35 25Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M17 21L20 15H24L29 21Z', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M6 26Q26 27 42 22Q39 32 31 35H12Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M14 30H24', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M6 40Q10 37 15 40T24 40T33 40T42 40', fill: 'none', stroke: '#264653', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

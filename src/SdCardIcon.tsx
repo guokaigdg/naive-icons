@@ -19,11 +19,9 @@ export const SdCardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M14 7 L30 7 L38 15 L38 41 L14 41 Z" fill="#264653"/>
-<path d="M30 7 L30 15 L38 15" stroke={props.color ?? '#2A2A2A'} fill="none"/>
-<rect x="19" y="18" width="4" height="8" fill="#FAEDCD" stroke="none"/>
-<rect x="25" y="18" width="4" height="8" fill="#FAEDCD" stroke="none"/>
-<rect x="31" y="18" width="4" height="8" fill="#FAEDCD" stroke="none"/>
+<path d="M11 17L21 7H37V41H11Z" fill="#264653"/>
+<path d="M22 12V19M27 12V19M32 12V19" fill="none" stroke="#E9C46A" strokeWidth={sw(3)}/>
+<rect x="16" y="26" width="17" height="11" rx="2" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

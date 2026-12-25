@@ -11,13 +11,16 @@ export const PetriDishIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '24', cy: '24', r: '12', fill: '#FFFFFF', 'stroke-width': sw(2.4) }));
-      children.push(h('circle', { cx: '19.5', cy: '20', r: '2.2', fill: '#2A9D8F', stroke: 'none' }));
-      children.push(h('circle', { cx: '28', cy: '19.5', r: '1.8', fill: '#588157', stroke: 'none' }));
-      children.push(h('circle', { cx: '21', cy: '27.5', r: '2.1', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('circle', { cx: '29', cy: '27', r: '1.6', fill: '#2A9D8F', stroke: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '23.5', r: '1.5', fill: '#588157', stroke: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(-11 24 24)' }, [
+          h('path', { d: 'M7.5 21H40.5V27C40.5 42 7.5 42 7.5 27Z', fill: '#2A9D8F' }),
+          h('ellipse', { cx: '24', cy: '20', rx: '16.5', ry: '10.5', fill: '#FAEDCD' }),
+          h('ellipse', { cx: '17', cy: '19', rx: '4.8', ry: '3.7', fill: '#E76F51', stroke: 'none' }),
+          h('circle', { cx: '27', cy: '23', r: '3.8', fill: '#2A9D8F', stroke: 'none' }),
+          h('circle', { cx: '32.5', cy: '16.5', r: '2.5', fill: '#588157', stroke: 'none' }),
+          h('path', { d: 'M14 33Q18 35 24 35', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

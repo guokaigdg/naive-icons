@@ -11,11 +11,10 @@ export const PencilIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M13 31 L 31 13 L 35 17 L 17 35 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M13 31 L 7 41 L 17 35 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M9.5 38.5 L 7 41 L 10.5 39.5 Z', fill: '#2A2A2A' }));
-      children.push(h('path', { d: 'M31 13 L 35 9 L 39 13 L 35 17 Z', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M31 13 L 35 17', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }));
+      children.push(h('path', { d: 'M13 28L29 12L36 19L21 35L9 39Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M29 12L34 7L41 14L36 19Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M12 32L18 36L10 38Z', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M15 27L22 23', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

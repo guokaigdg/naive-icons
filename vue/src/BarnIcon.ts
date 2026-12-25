@@ -11,9 +11,11 @@ export const BarnIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 20 L16 12 H32 L40 20 V40 H8 Z', fill: '#E76F51' }));
-      children.push(h('rect', { x: '16', y: '26', width: '16', height: '14', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M16 33 H32 M24 26 V40', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M6 24L17 10L41 16V35L20 41L6 37Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M17 10L32 7L42 20L21 25Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M21 24V40', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M9 26L16 28V38L9 36Z', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M25 28L30 27V33L25 34ZM34 26L38 25V31L34 32Z', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

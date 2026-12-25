@@ -19,7 +19,8 @@ export const TextAlignIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 12 L40 12 M12 20 L36 20 M8 28 L40 28 M12 36 L36 36" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
+<path d="M7 11H41M7 37H41" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
+<path d="M14 24H34" fill="none" strokeWidth={sw(4)}/>
 
     </svg>
   );

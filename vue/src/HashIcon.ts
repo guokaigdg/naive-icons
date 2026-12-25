@@ -11,10 +11,8 @@ export const HashIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M18 8 L14 40', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M32 8 L28 40', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M8 18 L40 18', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M8 30 L40 30', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('path', { d: 'M20 8L12 40M36 8L28 40', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M10 18H41M7 30H38', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

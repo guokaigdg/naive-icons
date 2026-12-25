@@ -19,9 +19,9 @@ export const AxeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M31 14 V41" stroke="#8B5E3C" strokeWidth={sw(6)} fill="none"/>
-<path d="M31 7 C21 6 11 11 8 20 C14 19 21 23 25 29 L31 27 Z" fill="#FAEDCD"/>
-<rect x="29" y="8" width="8" height="18" rx="3" fill="#264653"/>
+<path d="M25 8H32Q30 22 34 39Q30 43 24 41L24 20Z" fill="#8B5E3C"/>
+<path d="M29 10H38V20H28Q18 20 13 27Q5 19 9 7Q18 12 29 10Z" fill="#264653"/>
+<path d="M12 12Q11 17 14 21" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

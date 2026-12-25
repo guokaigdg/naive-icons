@@ -11,10 +11,10 @@ export const HumidifierIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 22 C12 15 17 11 24 11 C31 11 36 15 36 22 V38 C36 40 34 42 30 42 H18 C14 42 12 40 12 38 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M20 11 C18 8 22 8 20 5', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M28 11 C26 8 30 8 28 5', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M20 26 C18 30 22 32 20 36', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M17 16C11 12 21 10 16 6M28 16C22 12 32 10 28 6', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M12 20Q23 17 36 20Q43 28 38 39Q23 43 10 39Q5 28 12 20Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M13 34Q24 37 35 34', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M24 22C22 25 17 31 24 31C31 31 26 25 24 22Z', fill: '#FFFFFF', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

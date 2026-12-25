@@ -19,9 +19,11 @@ export const NoodleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 24 L40 24 C40 34 34 40 24 40 C14 40 8 34 8 24 Z" fill="#E76F51"/>
-<path d="M20 20 C18 16 22 14 20 10 M28 20 C26 16 30 14 28 10" stroke="#2A9D8F" strokeWidth={sw(3)} fill="none"/>
-<path d="M30 20 L42 6 M25 20 L37 6" stroke="#8B5E3C" strokeWidth={sw(3)} fill="none"/>
+<path d="M13 10L41 6M13 13L41 13" fill="none" stroke="#8B5E3C" strokeWidth={sw(2.5)}/>
+<path d="M16 12C13 18 20 19 16 28M23 12C20 18 27 19 23 28M30 13C27 18 34 19 30 28" fill="none" stroke="#E9C46A" strokeWidth={sw(3.4)}/>
+<path d="M6 25Q24 27 42 25Q40 37 29 39H19Q8 36 6 25Z" fill="#E76F51"/>
+<path d="M18 41H30" fill="none" strokeWidth={sw(3)}/>
+<path d="M12 30L17 34" fill="none" stroke="#FAEDCD" strokeWidth={sw(2.6)}/>
 
     </svg>
   );

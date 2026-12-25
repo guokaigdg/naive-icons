@@ -19,10 +19,10 @@ export const ToolboxIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="20" width="36" height="20" rx="3" fill="#E76F51"/>
-<rect x="6" y="16" width="36" height="6" rx="2" fill="#264653"/>
-<path d="M17 16 C 17 10 31 10 31 16" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<rect x="21" y="22" width="6" height="5" rx="1" fill="#E9C46A" stroke="none"/>
+<path d="M16 9H32V16M16 15V9" fill="none" strokeWidth={sw(4)}/>
+<rect x="7" y="15" width="34" height="25" rx="4" fill="#E76F51"/>
+<path d="M7 26H41" fill="none" strokeWidth={sw(3)}/>
+<rect x="19" y="22" width="11" height="9" rx="2" fill="#E9C46A"/>
 
     </svg>
   );

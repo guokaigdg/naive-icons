@@ -11,10 +11,10 @@ export const LockIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M16 21 L 16 15 C 16 7 32 7 32 15 L 32 21', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('rect', { x: '10', y: '21', width: '28', height: '19', rx: '3', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '24', cy: '29', r: '3', fill: '#2A2A2A' }));
-      children.push(h('path', { d: 'M24 29 L 21.5 35 L 26.5 35 Z', fill: '#2A2A2A' }));
+      children.push(h('path', { d: 'M15 22V16C15 4 33 4 33 16V22', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('rect', { x: '9', y: '19', width: '30', height: '22', rx: '5', fill: '#E9C46A' }));
+      children.push(h('circle', { cx: '24', cy: '28', r: '4', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 28V35', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

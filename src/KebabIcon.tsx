@@ -19,12 +19,10 @@ export const KebabIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<g transform="rotate(-35 24 24)">
-<path d="M6 24 L42 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)}/>
-<rect x="12" y="19" width="10" height="10" rx="2.5" fill="#8B5E3C"/>
-<rect x="26" y="19.5" width="9" height="9" rx="2.5" fill="#588157"/>
-<circle cx="39" cy="24" r="4.5" fill="#E76F51"/>
-</g>
+<path d="M9 39L39 9" fill="none" stroke="#8B5E3C" strokeWidth={sw(4)}/>
+<rect x="10" y="23" width="14" height="13" rx="3" fill="#E76F51"/>
+<rect x="19" y="21" width="15" height="9" rx="4" fill="#588157"/>
+<rect x="21" y="10" width="14" height="13" rx="4" fill="#E9C46A"/>
 
     </svg>
   );

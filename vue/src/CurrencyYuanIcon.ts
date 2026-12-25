@@ -11,8 +11,8 @@ export const CurrencyYuanIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M18 14 L24 23 L30 14 M24 23 L24 35 M18 28 L30 28', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M16 15L24 23L32 15M24 23V34M17 26H31', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const PiggyBankIcon = defineComponent({
   name: 'PiggyBankIcon',
@@ -8,16 +8,14 @@ export const PiggyBankIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 28 C8 19 15 14 25 14 C34 14 40 20 40 28 C40 36 34 40 25 40 C15 40 8 36 8 28 Z', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M28 15 C27 9 34 8 35 15 C33 16 30 16 28 15 Z', fill: '#F4A6A4' }));
-      children.push(h('ellipse', { cx: '39', cy: '28', rx: '4', ry: '5', fill: '#F4A6A4' }));
-      children.push(h('circle', { cx: '40', cy: '26', r: '1', fill: '#264653', stroke: 'none' }));
-      children.push(h('circle', { cx: '40', cy: '30', r: '1', fill: '#264653', stroke: 'none' }));
-      children.push(h('rect', { x: '19', y: '13', width: '10', height: '2.5', rx: '1.25', fill: '#264653', stroke: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '9', r: '3', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '33', cy: '24', r: '1.4', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '21', cy: '10', r: '5', fill: '#E9C46A', 'stroke-width': sw(2.6) }));
+      children.push(h('path', { d: 'M9 26Q11 15 28 18L35 14V22L41 25V32L35 34L33 41H27L25 37H18L16 41H10V34Q8 30 9 26Z', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M9 28Q5 29 5 24Q5 20 8 22M17 22H25', fill: 'none', 'stroke-width': sw(2.7) }));
+      children.push(h('circle', { cx: '31', cy: '26', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M37 27H40V30H37Z', fill: '#8B5E3C', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

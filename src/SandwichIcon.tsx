@@ -19,10 +19,10 @@ export const SandwichIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M7 15 C7 8 41 8 41 15 L41 19 L7 19 Z" fill="#E9C46A"/>
-<path d="M7 19 C13 23 19 17 25 21 C31 25 37 19 41 21 L41 25 L7 25 Z" fill="#588157"/>
-<rect x="7" y="25" width="34" height="6" rx="2" fill="#E76F51"/>
-<rect x="8" y="31" width="32" height="9" rx="3" fill="#E9C46A"/>
+<path d="M7 28L33 13L41 32L12 38Z" fill="#E9C46A"/>
+<path d="M8 26L14 31L39 30" fill="none" stroke="#588157" strokeWidth={sw(4)}/>
+<path d="M7 22L32 8L41 26L12 31Z" fill="#FAEDCD"/>
+<path d="M21 20L27 17" fill="none" stroke="#8B5E3C" strokeWidth={sw(3)}/>
 
     </svg>
   );

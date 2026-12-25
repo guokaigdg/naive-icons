@@ -11,10 +11,9 @@ export const StarEyesIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M18 15.5 L19.4 19.1 L23 20.5 L19.4 21.9 L18 25.5 L16.6 21.9 L13 20.5 L16.6 19.1 Z', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M30 15.5 L31.4 19.1 L35 20.5 L31.4 21.9 L30 25.5 L28.6 21.9 L25 20.5 L28.6 19.1 Z', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M17 31 C 20 35 28 35 31 31', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.6), fill: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M16 12L18 17H23L19 21L20 26L16 23L11 26L12 21L9 17H14M32 12L34 17H39L35 21L36 26L32 23L27 26L28 21L25 17H30Z', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M18 29Q24 38 30 29', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

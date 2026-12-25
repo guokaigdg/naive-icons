@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const HeartCrackIcon = defineComponent({
   name: 'HeartCrackIcon',
@@ -8,10 +8,11 @@ export const HeartCrackIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M22 17 C21 12 17 9 12 12 C4 18 8 30 22 40 L19 34 L23 28 L18 23 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M26 17 C27 12 31 9 36 12 C44 18 40 30 26 40 L23 34 L27 28 L22 23 Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M24 40C12 33 1 21 8 12Q15 5 24 14Q33 4 40 13C47 23 34 34 24 40Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M24 14L19 24L28 22L24 33', fill: 'none', 'stroke-width': sw(3.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

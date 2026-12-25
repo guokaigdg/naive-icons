@@ -10,8 +10,8 @@ export const QuoteIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M9 30 C9 21 13 14 20 10 L20 17 C16 20 14 24 14 30 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M25 30 C25 21 29 14 36 10 L36 17 C32 20 30 24 30 30 Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M6 20Q6 13 20 13V24Q20 35 8 37L13 27H6Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M26 20Q26 13 40 13V24Q40 35 28 37L33 27H26Z', fill: '#E76F51' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

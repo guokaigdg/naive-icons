@@ -19,17 +19,14 @@ export const PenguinIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<ellipse cx="24" cy="25.83" rx="11.89" ry="15.54" fill="#264653"/>
-<ellipse cx="24" cy="29.49" rx="6.86" ry="9.14" fill="#FFFFFF"/>
-<circle cx="19.43" cy="19.43" r="2.29" fill="#FFFFFF"/>
-<circle cx="28.57" cy="19.43" r="2.29" fill="#FFFFFF"/>
-<circle cx="19.43" cy="20.34" r="1.19" fill="#2A2A2A"/>
-<circle cx="28.57" cy="20.34" r="1.19" fill="#2A2A2A"/>
-<path d="M21.26 23.09 L26.74 23.09 L24 26.29 Z" fill="#E76F51" stroke="none"/>
-<path d="M12.11 25.83 C 8.46 29.49 9.37 34.97 13.03 36.8" fill="none" stroke={props.color ?? '#2A2A2A'}/>
-<path d="M35.89 25.83 C 39.54 29.49 38.63 34.97 34.97 36.8" fill="none" stroke={props.color ?? '#2A2A2A'}/>
-<ellipse cx="18.51" cy="41.37" rx="4.4" ry="2.1" fill="#E76F51" stroke="none"/>
-<ellipse cx="29.49" cy="41.37" rx="4.4" ry="2.1" fill="#E76F51" stroke="none"/>
+<path d="M14 41L21 39M27 39L34 41" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
+<path d="M12 24C6 0 42 0 36 24Q43 28 42 34L35 31C34 43 14 43 13 31L6 34Q5 28 12 24Z" fill="#264653"/>
+<path d="M24 14C15 7 10 25 24 24C38 25 33 7 24 14Z" fill="#FFFFFF" stroke="none"/>
+<ellipse cx="24" cy="31.5" rx="6.5" ry="5.6" fill="#FFFFFF" stroke="none"/>
+<circle cx="19.5" cy="17" r="1.7" fill="#2A2A2A" stroke="none"/>
+<circle cx="28.5" cy="17" r="1.7" fill="#2A2A2A" stroke="none"/>
+<path d="M20 20Q24 17 28 20L24 23.3Z" fill="#E9C46A" stroke="none"/>
+<path d="M13 25Q24 28 35 25M29.5 27L34 33" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

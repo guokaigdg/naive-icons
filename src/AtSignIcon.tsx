@@ -19,9 +19,7 @@ export const AtSignIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="20" cy="21" r="7" fill="#E9C46A"/>
-<path d="M27 21 L27 24 C 27 28 31 30 35 27" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M35 27 C 38 24 39 19 38 15 C 36 9 29 5 21 5 C 11 5 5 13 5 22 C 5 31 12 37 21 37" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
+<path d="M33 38C17 48 1 33 8 17C14 3 36 2 41 18C45 33 29 36 30 25L31 16C26 13 16 16 16 25C16 34 28 32 30 24" fill="none" strokeWidth={sw(4)}/>
 
     </svg>
   );

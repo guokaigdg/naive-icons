@@ -11,12 +11,10 @@ export const CinemaIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '12', width: '36', height: '28', rx: '2', fill: '#264653' }));
-      children.push(h('rect', { x: '12', y: '24', width: '24', height: '11', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M18 24 L18 35 M24 24 L24 35 M30 24 L30 35', stroke: '#264653', 'stroke-width': sw(1.8), fill: 'none' }));
-      children.push(h('circle', { cx: '12', cy: '16', r: '1.5', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '16', r: '1.5', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('circle', { cx: '36', cy: '16', r: '1.5', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('rect', { x: '7', y: '15', width: '35', height: '25', rx: '4', fill: '#264653' }));
+      children.push(h('path', { d: 'M7 12L39 6L41 14L9 20Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M14 12L21 17M24 10L31 15', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M20 25L30 29L20 35Z', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

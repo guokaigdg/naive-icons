@@ -19,10 +19,14 @@ export const VanIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M6 18 L24 18 L34 26 L41 26 L41 34 L6 34 Z" fill="#FAEDCD"/>
-<path d="M24 18 L24 26 L34 26" stroke="#264653" strokeWidth={sw(2)} fill="none"/>
-<circle cx="14" cy="36" r="4" fill="#264653"/>
-<circle cx="34" cy="36" r="4" fill="#264653"/>
+<path d="M7 13H32L41 24V35H7Z" fill="#FAEDCD"/>
+<path d="M24 17H31L37 24H24Z" fill="#264653" stroke="none"/>
+<rect x="11" y="17" width="9" height="8" rx="2" fill="#2A9D8F" stroke="none"/>
+<path d="M9 29H39" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
+<circle cx="14" cy="36" r="5" fill="#264653"/>
+<circle cx="34" cy="36" r="5" fill="#264653"/>
+<circle cx="14" cy="36" r="2" fill="#FAEDCD" stroke="none"/>
+<circle cx="34" cy="36" r="2" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

@@ -11,16 +11,16 @@ export const BeeIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('ellipse', { cx: '17', cy: '13', rx: '6', ry: '4', transform: 'rotate(-25 17 13)', fill: '#FAEDCD' }));
-      children.push(h('ellipse', { cx: '31', cy: '13', rx: '6', ry: '4', transform: 'rotate(25 31 13)', fill: '#FAEDCD' }));
-      children.push(h('ellipse', { cx: '24', cy: '29', rx: '12', ry: '10', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M19 20 C 17 25 17 33 19 38', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M27 19.5 C 25.5 25 25.5 33 27 38.5', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M36 29 L41 27 L40 32 Z', fill: '#2A2A2A' }));
-      children.push(h('circle', { cx: '15', cy: '26', r: '1.6', fill: '#2A2A2A' }));
-      children.push(h('path', { d: 'M13 31 Q 15 33 17.5 32', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
-      children.push(h('path', { d: 'M20 19 C 17 13 14 11 11 12', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
-      children.push(h('path', { d: 'M28 19 C 31 13 34 11 37 12', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
+      children.push(
+        h('g', { transform: 'rotate(-13 24 24)' }, [
+          h('path', { d: 'M22 19C9 18 11 2 19 7Q25 9 22 19Q29 2 35 10Q40 19 22 19Z', fill: '#FAEDCD' }),
+          h('ellipse', { cx: '21', cy: '27', rx: '13', ry: '11', fill: '#E9C46A' }),
+          h('path', { d: 'M16 18Q20 27 17 37M24 17Q29 27 25 37', fill: 'none', 'stroke-width': sw(4) }),
+          h('path', { d: 'M8 27L5 27M34 21L38 16', fill: 'none', 'stroke-width': sw(3) }),
+          h('circle', { cx: '34', cy: '26', r: '7', fill: '#264653' }),
+          h('circle', { cx: '36', cy: '25', r: '2', fill: '#FAEDCD', stroke: 'none' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

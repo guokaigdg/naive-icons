@@ -11,10 +11,10 @@ export const WhistleIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '27', cy: '25', r: '12', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '5', y: '20', width: '12', height: '8', rx: '3', fill: '#264653' }));
-      children.push(h('circle', { cx: '27', cy: '23', r: '3.6', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '36', cy: '13', r: '3.2', stroke: '#264653', 'stroke-width': sw(2.6) }));
+      children.push(h('path', { d: 'M12 17C4 16 3 6 13 6Q19 6 21 13', fill: 'none', stroke: '#264653', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M9 17Q17 9 25 16L41 32L34 40L23 29Q16 35 10 29Q4 24 9 17Z', fill: '#E76F51' }));
+      children.push(h('circle', { cx: '17', cy: '23', r: '5.5', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M27 19L32 24L28.5 27.5L23.5 22.5Z', fill: '#2A2A2A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,11 +19,10 @@ export const WorriedIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="16" fill="#E9C46A"/>
-<path d="M14 17 L20 19 M34 17 L28 19" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="18" cy="22" r="1.8" fill="#2A2A2A" stroke="none"/>
-<circle cx="30" cy="22" r="1.8" fill="#2A2A2A" stroke="none"/>
-<path d="M18 32 C21 30 23 33 26 31" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<circle cx="24" cy="24" r="18" fill="#E9C46A"/>
+<path d="M13 17L19 13M29 13L35 17M17 32L21 29L26 32L30 30" fill="none" strokeWidth={sw(3)}/>
+<ellipse cx="17" cy="22" rx="2" ry="3" fill="#2A2A2A" stroke="none"/>
+<ellipse cx="31" cy="22" rx="2" ry="3" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

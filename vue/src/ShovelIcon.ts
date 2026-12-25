@@ -11,9 +11,15 @@ export const ShovelIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 10 L24 26', stroke: '#8B5E3C', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M19 10 L29 10', stroke: '#8B5E3C', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M18 26 L30 26 L30 34 C30 38 24 42 24 42 C24 42 18 38 18 34 Z', fill: '#2A9D8F' }));
+      children.push(
+        h('g', { transform: 'rotate(39 24 24)' }, [
+          h('path', { d: 'M24 13V31', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(6) }),
+          h('path', { d: 'M16 6H32Q32 16 24 16Q16 16 16 6Z', fill: '#E76F51' }),
+          h('path', { d: 'M20 9H28Q28 13 24 13Q20 13 20 8Z', fill: '#FAEDCD', stroke: 'none' }),
+          h('path', { d: 'M13 26H35Q36 39 24 44Q12 39 13 26Z', fill: '#2A9D8F' }),
+          h('path', { d: 'M24 28V36', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

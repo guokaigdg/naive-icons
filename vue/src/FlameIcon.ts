@@ -10,8 +10,8 @@ export const FlameIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 5 C 19 13 12 17 12 27 C 12 36 17 42 24 42 C 31 42 36 36 36 27 C 36 19 30 15 29 9 C 26 13 23 11 24 5 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 20 C 20 25 18 28 18 32 C 18 37 21 40 24 40 C 27 40 30 37 30 32 C 30 28 26 26 24 20 Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M23 6C25 16 8 18 9 30C11 46 40 45 39 24Q38 20 35 15Q34 21 30 22Q33 11 23 6Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M24 22C22 29 15 31 19 37C23 42 33 37 30 31Q28 26 24 22Z', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

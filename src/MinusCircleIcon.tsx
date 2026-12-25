@@ -19,8 +19,8 @@ export const MinusCircleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<path d="M15 24 L33 24" stroke="#588157" strokeWidth={sw(4.5)}/>
+<circle cx="24" cy="24" r="18" fill="#FAEDCD"/>
+<path d="M14 24H34" fill="none" stroke="#E76F51" strokeWidth={sw(5)}/>
 
     </svg>
   );

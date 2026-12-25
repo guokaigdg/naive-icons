@@ -19,11 +19,11 @@ export const MailQuestionIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="11" width="36" height="23" rx="3" fill="#FAEDCD"/>
-<path d="M6 14 L24 26 L42 14" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="35" cy="34" r="5.5" fill="#E76F51"/>
-<path d="M33 32.5 C33 30.5 37 30.5 37 32.5 C37 34 35 34 35 35" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
-<circle cx="35" cy="37" r="1.2" fill="#FAEDCD" stroke="none"/>
+<rect x="7" y="13" width="32" height="26" rx="5" fill="#E9C46A"/>
+<path d="M9 16L23 27L38 16" fill="none" strokeWidth={sw(3)}/>
+<circle cx="33" cy="15" r="9" fill="#264653" strokeWidth={sw(2.5)}/>
+<path d="M30 12Q31 9 35 11Q37 13 33 15" fill="none" stroke="#E9C46A" strokeWidth={sw(2.5)}/>
+<circle cx="33" cy="19" r="2" fill="#E9C46A" stroke="none"/>
 
     </svg>
   );

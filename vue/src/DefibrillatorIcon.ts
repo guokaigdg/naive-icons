@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const DefibrillatorIcon = defineComponent({
   name: 'DefibrillatorIcon',
@@ -8,14 +8,11 @@ export const DefibrillatorIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '12', width: '32', height: '24', rx: '3', fill: '#E76F51' }));
-      children.push(h('rect', { x: '13', y: '17', width: '14', height: '9', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M19 19 L17 23 L20 23 L18 27', stroke: '#E76F51', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('circle', { cx: '34', cy: '19', r: '3', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M12 40 L36 40', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('rect', { x: '8', y: '8', width: '33', height: '32', rx: '7', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M24 34Q7 23 15 16Q19 12 24 16Q31 11 35 18Q39 24 24 34Z', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M25 16L18 25H23L22 31L30 21H24Z', fill: '#264653', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -11,9 +11,13 @@ export const CloverIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 22 C18 20 13 15 15 11 C17 7 22 9 24 14 C26 9 31 7 33 11 C35 15 30 20 24 22 Z', fill: '#588157' }));
-      children.push(h('path', { d: 'M24 22 C18 24 13 29 15 33 C17 37 22 35 24 30 C26 35 31 37 33 33 C35 29 30 24 24 22 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M24 30 C24 35 26 39 30 42', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(-7 24 24)' }, [
+          h('path', { d: 'M24 26Q24 38 33 42', fill: 'none', stroke: '#588157', 'stroke-width': sw(4) }),
+          h('path', { d: 'M13 11C13 3 26 6 24 18C22 6 35 3 35 11C44 11 40 24 28 22C40 20 44 33 35 33C35 42 22 38 24 26C26 38 13 42 13 33C4 33 8 20 20 22C8 24 4 11 13 11Z', fill: '#588157' }),
+          h('circle', { cx: '24', cy: '22', r: '3.5', fill: '#E9C46A', stroke: 'none' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

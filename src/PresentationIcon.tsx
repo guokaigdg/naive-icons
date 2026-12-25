@@ -19,11 +19,9 @@ export const PresentationIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="8" width="36" height="24" rx="3" fill="#264653"/>
-<rect x="9.5" y="11.5" width="29" height="17" rx="1.5" fill="#FAEDCD" stroke="none"/>
-<path d="M14 24 L20 17 L25 22 L32 15" stroke="#E76F51" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M24 32 L24 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
-<path d="M17 40 L31 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
+<path d="M24 34V42M15 35L10 42M33 35L38 42" fill="none" strokeWidth={sw(4)}/>
+<rect x="6" y="8" width="35" height="26" rx="5" fill="#FAEDCD"/>
+<path d="M14 27L21 19L26 24L34 15" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

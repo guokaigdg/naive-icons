@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const SinkIcon = defineComponent({
   name: 'SinkIcon',
@@ -8,11 +8,13 @@ export const SinkIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M5 22 H43 C43 31 36 36 24 36 C12 36 5 31 5 22 Z', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M24 22 V14 C24 11 29 11 29 15', fill: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '30', r: '2.5', fill: '#264653', stroke: 'none' }));
+      children.push(h('rect', { x: '7', y: '22', width: '32', height: '7', rx: '3', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M10 29H38Q38 40 24 40Q10 40 10 29Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M15 20V12Q24 4 30 12V16', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M30 20V23', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

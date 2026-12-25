@@ -11,14 +11,10 @@ export const PowerPlantIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '5', y: '27', width: '15', height: '13', rx: '1.5', fill: '#264653' }));
-      children.push(h('rect', { x: '8', y: '30', width: '4', height: '3', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '14', y: '30', width: '4', height: '3', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '8', y: '36', width: '4', height: '3', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M21 41 C 20 34 22 28 25 24 H29 C 32 28 34 34 33 41 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M30 41 C 29 34 31 28 34 24 H38 C 41 28 43 34 42 41 Z', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '26.5', cy: '20', r: '2.6', fill: '#FAEDCD', 'stroke-width': sw(2.4) }));
-      children.push(h('circle', { cx: '34', cy: '18', r: '2.4', fill: '#FAEDCD', 'stroke-width': sw(2.4) }));
+      children.push(h('path', { d: 'M7 39V26L21 20V39Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M19 14H37Q34 25 42 40H14Q22 27 19 14Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M28 18L22 29H27L25 36L35 25H30L32 18Z', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M23 9Q24 5 29 7T38 6', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

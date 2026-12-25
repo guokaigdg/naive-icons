@@ -11,8 +11,8 @@ export const PlayCircleIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('path', { d: 'M19 14 L34 24 L19 34 Z', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4.5), 'stroke-linejoin': 'round' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: 'none', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M17 14L34 24L17 34Z', fill: '#2A9D8F' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

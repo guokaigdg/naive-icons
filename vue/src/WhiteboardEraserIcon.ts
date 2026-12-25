@@ -11,9 +11,13 @@ export const WhiteboardEraserIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '20', width: '32', height: '9', rx: '3', fill: '#264653' }));
-      children.push(h('rect', { x: '8', y: '29', width: '32', height: '8', rx: '3', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M14 24 L34 24', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(-19 24 24)' }, [
+          h('rect', { x: '8', y: '12', width: '32', height: '24', rx: '4', fill: '#264653' }),
+          h('rect', { x: '8', y: '12', width: '32', height: '17', rx: '5', fill: '#E9C46A' }),
+          h('path', { d: 'M14 18H30', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(3) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

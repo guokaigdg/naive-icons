@@ -19,9 +19,9 @@ export const InfoIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<circle cx="24" cy="15.5" r="2.2" fill="#2A9D8F"/>
-<path d="M24 22.5 L24 34" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
+<circle cx="24" cy="24" r="18" fill="#264653"/>
+<circle cx="24" cy="15" r="3" fill="#E9C46A" stroke="none"/>
+<path d="M20 23H24V34M19 34H30" fill="none" stroke="#FAEDCD" strokeWidth={sw(4)}/>
 
     </svg>
   );

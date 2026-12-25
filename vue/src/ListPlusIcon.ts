@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const ListPlusIcon = defineComponent({
   name: 'ListPlusIcon',
@@ -8,15 +8,11 @@ export const ListPlusIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M22 14 H39' }));
-      children.push(h('path', { d: 'M22 26 H39' }));
-      children.push(h('path', { d: 'M22 38 H39' }));
-      children.push(h('path', { d: 'M11 7 V15' }));
-      children.push(h('path', { d: 'M7 11 H15' }));
-      children.push(h('circle', { cx: '11', cy: '26', r: '2', fill: '#264653', stroke: 'none' }));
-      children.push(h('circle', { cx: '11', cy: '38', r: '2', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M9 11H39M9 23H20M9 35H20', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M26 29H42M34 21V37', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const BanknoteIcon = defineComponent({
   name: 'BanknoteIcon',
@@ -8,13 +8,12 @@ export const BanknoteIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '13', width: '36', height: '22', rx: '3', fill: '#588157' }));
-      children.push(h('circle', { cx: '24', cy: '24', r: '6', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 19 L24 24 L28 28', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M11 19 L11 29 M37 19 L37 29', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('rect', { x: '6', y: '12', width: '35', height: '24', rx: '4', fill: '#588157' }));
+      children.push(h('circle', { cx: '13', cy: '24', r: '3', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '35', cy: '24', r: '3', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '8', fill: '#E9C46A' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

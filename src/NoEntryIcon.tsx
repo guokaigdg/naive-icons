@@ -19,8 +19,9 @@ export const NoEntryIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="18" fill="#E76F51"/>
-<rect x="12" y="21" width="24" height="6" rx="3" fill="#FFFFFF" stroke="none"/>
+<path d="M24 34V41M17 41H31" fill="none" strokeWidth={sw(5)}/>
+<circle cx="24" cy="20" r="15" fill="#E76F51"/>
+<rect x="13" y="18" width="22" height="5" rx="1" fill="#FFFFFF" stroke="none"/>
 
     </svg>
   );

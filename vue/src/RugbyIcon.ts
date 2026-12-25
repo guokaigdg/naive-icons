@@ -11,9 +11,9 @@ export const RugbyIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('ellipse', { cx: '24', cy: '24', rx: '17', ry: '11', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M14 24 L34 24', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M18 21 L18 27 M24 21 L24 27 M30 21 L30 27', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M7 38C5 17 16 6 37 7Q41 7 41 12C41 33 29 42 11 41Q7 41 7 38Z', fill: '#8B5E3C' }));
+      children.push(h('path', { d: 'M9 30L18 39H12Q9 39 9 36ZM30 9L39 18V12Q39 9 36 9Z', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M17 31L31 17M16 25L23 32M21 20L28 27M26 15L33 22', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

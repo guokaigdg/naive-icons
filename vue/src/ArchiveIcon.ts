@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const ArchiveIcon = defineComponent({
   name: 'ArchiveIcon',
@@ -8,11 +8,12 @@ export const ArchiveIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '12', width: '34', height: '10', rx: '3', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M9 22 L9 40 L39 40 L39 22', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '19', y: '28', width: '10', height: '6', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('rect', { x: '9', y: '14', width: '30', height: '27', rx: '4', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '6', y: '9', width: '35', height: '10', rx: '3', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M19 26H29', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

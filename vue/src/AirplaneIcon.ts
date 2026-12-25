@@ -10,8 +10,16 @@ export const AirplaneIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M22 8 L26 8 L28 20 L42 22 L42 26 L28 28 L26.7 33 L33 40 L15 40 L20.8 33 L20 28 L6 26 L6 22 L20 20 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M22 20 L26 20 L26 28 L22 28 Z', fill: '#E76F51' }));
+      children.push(
+        h('g', { transform: 'rotate(-18 24 24)' }, [
+          h('path', { d: 'M17 19L14 9H20L31 20Z', fill: '#2A9D8F' }),
+          h('path', { d: 'M8 12H13L16 18H33Q40 18 42 26Q41 30 34 30H16Q10 30 9 25Z', fill: '#FAEDCD' }),
+          h('path', { d: 'M20 27L13 38H20L31 27Z', fill: '#2A9D8F' }),
+          h('circle', { cx: '18', cy: '22.4', r: '1.5', fill: '#2A2A2A', stroke: 'none' }),
+          h('circle', { cx: '24', cy: '22.4', r: '1.5', fill: '#2A2A2A', stroke: 'none' }),
+          h('circle', { cx: '30', cy: '22.4', r: '1.5', fill: '#2A2A2A', stroke: 'none' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

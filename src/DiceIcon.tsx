@@ -19,12 +19,14 @@ export const DiceIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="10" y="10" width="28" height="28" rx="5" fill="#FAEDCD"/>
-<circle cx="17" cy="17" r="2.5" fill="#2A2A2A" stroke="none"/>
-<circle cx="31" cy="17" r="2.5" fill="#2A2A2A" stroke="none"/>
-<circle cx="24" cy="24" r="2.5" fill="#2A2A2A" stroke="none"/>
-<circle cx="17" cy="31" r="2.5" fill="#2A2A2A" stroke="none"/>
-<circle cx="31" cy="31" r="2.5" fill="#2A2A2A" stroke="none"/>
+<g transform="rotate(-8 24 24)">
+<rect x="7" y="7" width="34" height="34" rx="8" fill="#FAEDCD"/>
+<circle cx="16" cy="16" r="4" fill="#E76F51" stroke="none"/>
+<circle cx="32" cy="32" r="4" fill="#E76F51" stroke="none"/>
+<circle cx="16" cy="32" r="4" fill="#264653" stroke="none"/>
+<circle cx="32" cy="16" r="4" fill="#264653" stroke="none"/>
+<circle cx="24" cy="24" r="3" fill="#2A2A2A" stroke="none"/>
+</g>
 
     </svg>
   );

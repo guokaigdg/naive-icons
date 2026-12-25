@@ -19,10 +19,10 @@ export const GymnasticRingsIcon = forwardRef<SVGSVGElement, IconProps>((props, r
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 7 H40" stroke={props.color ?? '#2A2A2A'} fill="none"/>
-<path d="M16 7 V15 M32 7 V15" stroke="#8B5E3C" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="16" cy="26" r="9" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/>
-<circle cx="32" cy="26" r="9" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/>
+<path d="M8 7H40M13 7V21M35 7V21" fill="none" stroke="#264653" strokeWidth={sw(3.5)}/>
+<circle cx="13.5" cy="30" r="7.7" fill="none" stroke="#8B5E3C" strokeWidth={sw(4.5)}/>
+<circle cx="34.5" cy="30" r="7.7" fill="none" stroke="#8B5E3C" strokeWidth={sw(4.5)}/>
+<path d="M13 18V22M35 18V22" fill="none" stroke="#E9C46A" strokeWidth={sw(4)}/>
 
     </svg>
   );

@@ -19,7 +19,9 @@ export const ChevronDownIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M12 19 L 24 31 L 36 19" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
+<g transform="rotate(90 24 24)">
+<path d="M17 10L31 24L17 38" fill="none" stroke="#2A9D8F" strokeWidth={sw(6)}/>
+</g>
 
     </svg>
   );

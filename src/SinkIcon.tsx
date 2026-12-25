@@ -19,9 +19,10 @@ export const SinkIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M5 22 H43 C43 31 36 36 24 36 C12 36 5 31 5 22 Z" fill="#FFFFFF"/>
-<path d="M24 22 V14 C24 11 29 11 29 15" fill="none"/>
-<circle cx="24" cy="30" r="2.5" fill="#264653" stroke="none"/>
+<rect x="7" y="22" width="32" height="7" rx="3" fill="#FAEDCD"/>
+<path d="M10 29H38Q38 40 24 40Q10 40 10 29Z" fill="#2A9D8F"/>
+<path d="M15 20V12Q24 4 30 12V16" fill="none" strokeWidth={sw(4)}/>
+<path d="M30 20V23" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
 
     </svg>
   );

@@ -11,11 +11,14 @@ export const HairDryerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 16 C10 12 13 10 16 10 H28 C34 10 38 15 38 21 C38 27 34 32 28 32 H16 C13 32 10 30 10 26 Z', fill: '#E76F51' }));
-      children.push(h('rect', { x: '24', y: '30', width: '10', height: '12', rx: '2', fill: '#264653' }));
-      children.push(h('path', { d: 'M8 18 V26', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M12 18 V26', stroke: '#FAEDCD', 'stroke-width': sw(2) }));
-      children.push(h('path', { d: 'M16 18 V26', stroke: '#FAEDCD', 'stroke-width': sw(2) }));
+      children.push(
+        h('g', { transform: 'rotate(12 24 24)' }, [
+          h('path', { d: 'M24 23H34L31 40Q28 43 22 40Z', fill: '#2A9D8F' }),
+          h('path', { d: 'M7 13L15 15C35 -1 50 23 36 29C29 33 21 28 15 25L7 27Z', fill: '#E76F51' }),
+          h('path', { d: 'M15 15V25', fill: 'none', 'stroke-width': sw(3) }),
+          h('path', { d: 'M28 15V23M34 16V22', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

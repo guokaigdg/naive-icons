@@ -19,9 +19,8 @@ export const CurrencyEuroIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="16" fill="#E9C46A"/>
-<path d="M31 15 C26 10 17 13 17 24 C17 35 26 38 31 33" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<path d="M15 21 L27 21 M15 27 L25 27" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
+<circle cx="24" cy="24" r="18" fill="#264653"/>
+<path d="M31 16C17 6 15 42 31 32M14 21H27M14 27H27" fill="none" stroke="#FAEDCD" strokeWidth={sw(3.5)}/>
 
     </svg>
   );

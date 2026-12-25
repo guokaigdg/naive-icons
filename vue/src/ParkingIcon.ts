@@ -11,8 +11,9 @@ export const ParkingIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '10', y: '6', width: '28', height: '36', rx: '4', fill: '#264653' }));
-      children.push(h('path', { d: 'M19 36 L19 14 L28 14 C33 14 33 24 28 24 L19 24', stroke: '#FAEDCD', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('rect', { x: '6', y: '6', width: '35', height: '35', rx: '10', fill: '#264653' }));
+      children.push(h('path', { d: 'M17 34V14H26C36 14 36 26 26 26H17', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(5) }));
+      children.push(h('circle', { cx: '31', cy: '34', r: '3', fill: '#2A9D8F', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

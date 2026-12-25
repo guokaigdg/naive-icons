@@ -19,8 +19,9 @@ export const ParkingIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="10" y="6" width="28" height="36" rx="4" fill="#264653"/>
-<path d="M19 36 L19 14 L28 14 C33 14 33 24 28 24 L19 24" stroke="#FAEDCD" strokeWidth={sw(4)} fill="none"/>
+<rect x="6" y="6" width="35" height="35" rx="10" fill="#264653"/>
+<path d="M17 34V14H26C36 14 36 26 26 26H17" fill="none" stroke="#FAEDCD" strokeWidth={sw(5)}/>
+<circle cx="31" cy="34" r="3" fill="#2A9D8F" stroke="none"/>
 
     </svg>
   );

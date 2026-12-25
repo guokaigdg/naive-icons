@@ -19,12 +19,10 @@ export const BootIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M16 8 L29 8 L29 27 C29 31 33 32 38 32 C41 32 42 34 42 38 C42 41 39 42 35 42 L14 42 C11 42 10 40 11 37 L13 21 C13 16 14 13 16 12 Z" fill="#8B5E3C"/>
-<path d="M11 38 C20 38 32 38 42 38" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<path d="M18 15 L27 19" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
-<path d="M18 21 L27 25" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
-<path d="M16 11 L29 11" stroke="#FAEDCD" strokeWidth={sw(1.8)} fill="none"/>
-<path d="M33 33 C36 37 39 39 41 39" stroke="#FAEDCD" strokeWidth={sw(1.5)} fill="none"/>
+<path d="M9 11H27V21Q27 25 34 26Q42 27 42 35H7Q7 29 9 25Z" fill="#8B5E3C"/>
+<rect x="8" y="6" width="21" height="8" rx="3" fill="#E9C46A"/>
+<path d="M7 34H42V39Q42 41 38 41H24L20 39H18V41H7Z" fill="#264653"/>
+<path d="M21 20L27 19M23 25L29 24" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

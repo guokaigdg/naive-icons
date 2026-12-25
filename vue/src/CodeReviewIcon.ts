@@ -11,10 +11,11 @@ export const CodeReviewIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '9', width: '34', height: '30', rx: '4', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M13 17 H27 M13 23 H22 M13 29 H25', 'stroke-width': sw(2.2), fill: 'none' }));
-      children.push(h('circle', { cx: '34', cy: '30', r: '6', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M31 30 L33.5 32.5 L38 27.5', stroke: '#FFFFFF', 'stroke-width': sw(2.4), fill: 'none' }));
+      children.push(h('rect', { x: '8', y: '8', width: '31', height: '26', rx: '4', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M16 15L11 19L16 23M24 15L29 19L24 23', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M36 35L41 40', fill: 'none', 'stroke-width': sw(5) }));
+      children.push(h('circle', { cx: '30', cy: '29', r: '9', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M27 30L32 26', fill: 'none', stroke: '#264653', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

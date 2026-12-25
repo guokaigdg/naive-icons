@@ -19,12 +19,10 @@ export const RopeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<ellipse cx="24" cy="19" rx="15" ry="7" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(8.5)} fill="none"/>
-<ellipse cx="24" cy="19" rx="15" ry="7" stroke="#8B5E3C" strokeWidth={sw(5)} fill="none"/>
-<ellipse cx="24" cy="28" rx="15" ry="7" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(8.5)} fill="none"/>
-<ellipse cx="24" cy="28" rx="15" ry="7" stroke="#8B5E3C" strokeWidth={sw(5)} fill="none"/>
-<path d="M37 31 C 40 33 40 37 38 39" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(8.5)} fill="none"/>
-<path d="M37 31 C 40 33 40 37 38 39" stroke="#8B5E3C" strokeWidth={sw(5)} fill="none"/>
+<path d="M17 39C17 28 33 27 33 16C33 3 10 5 10 18C10 31 36 21 39 34" fill="none" strokeWidth={sw(8)}/>
+<path d="M17 39C17 28 33 27 33 16C33 3 10 5 10 18C10 31 36 21 39 34" fill="none" stroke="#E9C46A" strokeWidth={sw(3.5)}/>
+<rect x="16" y="21" width="13" height="10" rx="4" fill="#8B5E3C" strokeWidth={sw(2.5)} transform="rotate(-22 22 26)"/>
+<path d="M21 24L23 28" fill="none" stroke="#FAEDCD" strokeWidth={sw(2.5)}/>
 
     </svg>
   );

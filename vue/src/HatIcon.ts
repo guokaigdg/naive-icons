@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const HatIcon = defineComponent({
   name: 'HatIcon',
@@ -8,11 +8,12 @@ export const HatIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M13 29.5 V16 C 13 8.5 35 8.5 35 16 V29.5 Z', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '14.2', y: '22.5', width: '19.6', height: '4.5', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('rect', { x: '5', y: '29', width: '38', height: '7', rx: '3.5', fill: '#264653' }));
+      children.push(h('path', { d: 'M12 30L15 14Q16 9 24 13Q31 8 33 14L36 30Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M14 25H34', fill: 'none', stroke: '#264653', 'stroke-width': sw(5) }));
+      children.push(h('ellipse', { cx: '24', cy: '32', rx: '17', ry: '5', fill: '#E9C46A', 'stroke-width': sw(2.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

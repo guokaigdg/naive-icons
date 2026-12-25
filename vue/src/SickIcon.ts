@@ -11,10 +11,13 @@ export const SickIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#588157' }));
-      children.push(h('path', { d: 'M15 19.5 C 17 22 19 22 21 19.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.4), fill: 'none' }));
-      children.push(h('path', { d: 'M27 19.5 C 29 22 31 22 33 19.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.4), fill: 'none' }));
-      children.push(h('path', { d: 'M18 31.5 C 20.5 29 22.5 34 24 31.5 C 25.5 29 27.5 34 30 31.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.4), fill: 'none' }));
+      children.push(h('circle', { cx: '23', cy: '23', r: '17.5', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M13 20L19 18M27 18L33 20M17 32Q21 27 26 31', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('ellipse', { cx: '14', cy: '25', rx: '4', ry: '2.6', fill: '#F4A6A4', stroke: 'none' }));
+      children.push(h('ellipse', { cx: '32', cy: '25', rx: '4', ry: '2.6', fill: '#F4A6A4', stroke: 'none' }));
+      children.push(h('path', { d: 'M25 34Q21 31 25 28L41 35Q45 40 39 42Z', fill: '#FFFFFF', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M30 33.5L39 38', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(2) }));
+      children.push(h('circle', { cx: '39', cy: '38', r: '2.4', fill: '#E76F51', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

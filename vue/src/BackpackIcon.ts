@@ -11,11 +11,10 @@ export const BackpackIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '9', y: '14', width: '30', height: '26', rx: '7', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M18 14 C 18 8 30 8 30 14', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('rect', { x: '16', y: '27', width: '16', height: '9', rx: '3', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M20 27 L28 27', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '32', r: '1.6', fill: '#8B5E3C', stroke: 'none' }));
+      children.push(h('path', { d: 'M17 13Q24 1 31 13', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M8 37V23C8 5 40 5 40 23V37Q40 41 35 41H13Q8 41 8 37Z', fill: '#E76F51' }));
+      children.push(h('rect', { x: '13', y: '26', width: '22', height: '12', rx: '4', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M16 20H30M28 27V31', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,9 +19,9 @@ export const AlertCircleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<path d="M24 14 L24 27" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
-<circle cx="24" cy="33" r="2.2" fill="#E76F51"/>
+<circle cx="24" cy="24" r="18" fill="#E76F51"/>
+<path d="M24 14V25" fill="none" stroke="#FFFFFF" strokeWidth={sw(5)}/>
+<circle cx="24" cy="33" r="3" fill="#FFFFFF" stroke="none"/>
 
     </svg>
   );

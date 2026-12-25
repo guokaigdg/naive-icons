@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const EggIcon = defineComponent({
   name: 'EggIcon',
@@ -8,10 +8,13 @@ export const EggIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 28 C 8 20 14 14 22 14 C 26 10 34 12 38 18 C 42 24 38 34 30 36 C 22 38 12 36 10 28 Z', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '24', cy: '25', r: '7', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M7 25C6 17 10 7 16 7C22 7 27 19 26 26Q24 34 16 34Q7 34 7 25Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M12 20L14 15', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M18 29C20 23 29 16 35 17C43 18 45 32 37 38C29 44 14 41 18 29Z', fill: '#FFFFFF' }));
+      children.push(h('circle', { cx: '29', cy: '30', r: '6.5', fill: '#E76F51', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -11,12 +11,10 @@ export const HospitalBedIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '13', width: '6', height: '25', rx: '2.5', fill: '#264653' }));
-      children.push(h('path', { d: 'M11 19 L11 25 M8.5 22 L13.5 22', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('rect', { x: '12', y: '26', width: '28', height: '8', rx: '3.5', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '15', y: '21', width: '7', height: '6', rx: '2', fill: '#F4A6A4' }));
-      children.push(h('rect', { x: '24', y: '25', width: '15', height: '7', rx: '2.5', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M15 34 L15 40 M37 34 L37 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M7 40V15M41 40V26M7 34H41', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('rect', { x: '8', y: '19', width: '13', height: '10', rx: '3', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '21', y: '20', width: '20', height: '12', rx: '4', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M30 7V15M26 11H34', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

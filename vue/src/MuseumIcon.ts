@@ -11,11 +11,10 @@ export const MuseumIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M16 20 C16 12 32 12 32 20', fill: '#E76F51' }));
-      children.push(h('rect', { x: '10', y: '20', width: '28', height: '18', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M10 38 H38', 'stroke-width': sw(3) }));
-      children.push(h('rect', { x: '18', y: '26', width: '12', height: '12', fill: '#264653', stroke: 'none' }));
-      children.push(h('path', { d: 'M13 22 V34 M35 22 V34', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M7 18L24 6L41 18Z', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '8', y: '20', width: '32', height: '20', rx: '2', fill: '#264653' }));
+      children.push(h('path', { d: 'M15 25V34M24 25V34M33 25V34', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M6 40H42', fill: 'none', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

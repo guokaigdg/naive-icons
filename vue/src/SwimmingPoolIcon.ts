@@ -11,9 +11,10 @@ export const SwimmingPoolIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '18', width: '36', height: '20', rx: '4', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M6 26 H42 M6 32 H42', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M16 18 V38 M32 18 V38', stroke: '#FFFFFF', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M6 21H42', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M6 28Q10 24 15 28Q20 32 25 28Q30 24 35 28L42 26V39H6Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M12 26V13Q12 6 19 8M26 26V13Q26 6 33 8M12 14H26', fill: 'none', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M12 34Q16 31 20 34T28 34T36 34', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

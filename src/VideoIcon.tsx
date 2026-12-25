@@ -19,9 +19,9 @@ export const VideoIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="4.8" y="14.4" width="26.88" height="19.2" rx="3.84" fill="#264653"/>
-<path d="M31.68 21.12 L 43.2 14.4 L 43.2 33.6 L 31.68 26.88 Z" fill="#E76F51"/>
-<path d="M14.4 20.16 L 23.04 24 L 14.4 27.84 Z" fill="#E9C46A"/>
+<path d="M27 21L42 12V36L27 28Z" fill="#E76F51"/>
+<rect x="6" y="12" width="25" height="24" rx="5" fill="#264653"/>
+<path d="M15 17L26 24L15 31Z" fill="#E9C46A" stroke="none"/>
 
     </svg>
   );

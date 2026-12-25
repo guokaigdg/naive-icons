@@ -19,11 +19,9 @@ export const HomeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M6 24 L24 8 L42 24" fill="#F4A6A4"/>
-<path d="M10 22 L10 40 L38 40 L38 22" fill="#E9C46A"/>
-<rect x="20" y="28" width="8" height="12" fill="#264653"/>
-<circle cx="16" cy="30" r="1.5" fill="#2A2A2A"/>
-<circle cx="32" cy="30" r="1.5" fill="#2A2A2A"/>
+<path d="M10 40V21L24 10L38 21V40Z" fill="#E9C46A"/>
+<path d="M6 22L24 6L42 22L38 26L24 15L10 26Z" fill="#E76F51"/>
+<rect x="20" y="27" width="8" height="13" rx="2" fill="#264653" stroke="none"/>
 
     </svg>
   );

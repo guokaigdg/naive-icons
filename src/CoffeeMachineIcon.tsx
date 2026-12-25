@@ -19,11 +19,12 @@ export const CoffeeMachineIcon = forwardRef<SVGSVGElement, IconProps>((props, re
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="10" y="6" width="20" height="26" rx="3" fill="#264653"/>
-<rect x="14" y="11" width="12" height="6" rx="2" fill="#E9C46A" stroke="none"/>
-<path d="M18 32 H28" strokeWidth={sw(3)}/>
-<path d="M15 35 H31 V38 C31 41 28 42 23 42 C18 42 15 40 15 36 Z" fill="#FFFFFF"/>
-<path d="M31 36 C35 36 35 41 31 41" fill="none"/>
+<path d="M8 12Q8 7 14 7H35Q40 7 40 12V18H17V34H40V41H8Z" fill="#2A9D8F"/>
+<path d="M28 19V23" fill="none" strokeWidth={sw(3.5)}/>
+<circle cx="34" cy="12.5" r="2.3" fill="#E9C46A" stroke="none"/>
+<path d="M14 12.5H21" fill="none" stroke="#FAEDCD" strokeWidth={sw(2.5)}/>
+<path d="M35 26C44 23 43 32 35 32" fill="none" strokeWidth={sw(2.6)}/>
+<path d="M21 25H36Q37 35 29 35Q21 35 21 25Z" fill="#E76F51" strokeWidth={sw(2.8)}/>
 
     </svg>
   );

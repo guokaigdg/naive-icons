@@ -11,9 +11,14 @@ export const AcornIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 21 C 31 21 35 26 35 31 C 35 38 30 42 24 42 C 18 42 13 38 13 31 C 13 26 17 21 24 21 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M13 23 C 13 16 18 12 24 12 C 30 12 35 16 35 23 Z', fill: '#8B5E3C' }));
-      children.push(h('path', { d: 'M24 12 L24 7', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(26 24 24)' }, [
+          h('path', { d: 'M11 20C11 29 13 35 20 38Q23 39 24 42Q25 39 29 38C35 35 37 28 37 20Z', fill: '#E9C46A' }),
+          h('path', { d: 'M9 21C7 15 15 10 24 10C34 10 40 15 39 21C38 25 30 21 24 21Q18 21 13 23Q10 24 9 21Z', fill: '#8B5E3C' }),
+          h('path', { d: 'M24 10Q24 6 28 5', fill: 'none', 'stroke-width': sw(3.5) }),
+          h('path', { d: 'M17 27Q17 31 20 33', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3.2) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

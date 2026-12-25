@@ -19,12 +19,10 @@ export const WinkIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="16" fill="#E9C46A"/>
-<circle cx="18" cy="20" r="2" fill="#2A2A2A" stroke="none"/>
-<path d="M27 20 Q 30 17 33 20" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M16 28 Q 24 36 32 28" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<circle cx="13.5" cy="26" r="2.2" fill="#F4A6A4" stroke="none"/>
-<circle cx="34.5" cy="26" r="2.2" fill="#F4A6A4" stroke="none"/>
+<circle cx="24" cy="24" r="18" fill="#E9C46A"/>
+<circle cx="17" cy="19" r="3" fill="#2A2A2A" stroke="none"/>
+<path d="M27 20Q31 16 35 20M16 27Q24 38 33 26" fill="none" strokeWidth={sw(3)}/>
+<circle cx="34" cy="25" r="3" fill="#F4A6A4" stroke="none"/>
 
     </svg>
   );

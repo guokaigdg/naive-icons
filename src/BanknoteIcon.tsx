@@ -19,10 +19,10 @@ export const BanknoteIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="13" width="36" height="22" rx="3" fill="#588157"/>
-<circle cx="24" cy="24" r="6" fill="#E9C46A" stroke="none"/>
-<path d="M24 19 L24 24 L28 28" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M11 19 L11 29 M37 19 L37 29" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
+<rect x="6" y="12" width="35" height="24" rx="4" fill="#588157"/>
+<circle cx="13" cy="24" r="3" fill="#FAEDCD" stroke="none"/>
+<circle cx="35" cy="24" r="3" fill="#FAEDCD" stroke="none"/>
+<circle cx="24" cy="24" r="8" fill="#E9C46A"/>
 
     </svg>
   );

@@ -10,9 +10,9 @@ export const LipstickIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '16', y: '22', width: '16', height: '20', rx: '2', fill: '#264653' }));
-      children.push(h('path', { d: 'M18 22 V12 L30 8 V22 Z', fill: '#E76F51' }));
-      children.push(h('rect', { x: '18', y: '27', width: '12', height: '4', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M17 26V14Q17 10 30 7V26Z', fill: '#E76F51' }));
+      children.push(h('rect', { x: '14', y: '25', width: '19', height: '16', rx: '2', fill: '#264653' }));
+      children.push(h('rect', { x: '16', y: '26', width: '15', height: '4', rx: '1', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

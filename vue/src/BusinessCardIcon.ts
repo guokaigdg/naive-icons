@@ -11,9 +11,10 @@ export const BusinessCardIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '5', y: '13', width: '38', height: '22', rx: '3', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '15', cy: '24', r: '4', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M23 20 L37 20 M23 25 L35 25 M23 30 L30 30', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('rect', { x: '7', y: '9', width: '31', height: '23', rx: '3', fill: '#2A9D8F', transform: 'rotate(-11 21 20)' }));
+      children.push(h('rect', { x: '11', y: '16', width: '31', height: '23', rx: '3', fill: '#FAEDCD' }));
+      children.push(h('circle', { cx: '19', cy: '25', r: '3.5', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M27 24H36M17 32H35', fill: 'none', 'stroke-width': sw(2.7) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,11 +19,10 @@ export const GitBranchIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="14" cy="36" r="5" fill="#2A9D8F"/>
-<circle cx="14" cy="12" r="5" fill="#E9C46A"/>
-<circle cx="32" cy="20" r="5" fill="#E76F51"/>
-<path d="M14 17 V31"/>
-<path d="M32 25 C32 32 14 28 14 31"/>
+<path d="M12 9V38M12 31Q35 31 35 15" fill="none" strokeWidth={sw(4)}/>
+<circle cx="12" cy="12" r="7" fill="#2A9D8F"/>
+<circle cx="12" cy="36" r="7" fill="#E9C46A"/>
+<circle cx="35" cy="15" r="6" fill="#E76F51"/>
 
     </svg>
   );

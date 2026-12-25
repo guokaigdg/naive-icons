@@ -19,13 +19,12 @@ export const PopcornIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M10 24 L38 24 L34 42 L14 42 Z" fill="#E76F51"/>
-<path d="M17 24 L15 42 M24 24 L24 42 M31 24 L33 42" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="14" cy="17" r="4" fill="#FAEDCD"/>
-<circle cx="21" cy="12" r="4.5" fill="#E9C46A"/>
-<circle cx="28" cy="15" r="4" fill="#FAEDCD"/>
-<circle cx="34" cy="18" r="3.5" fill="#E9C46A"/>
-<circle cx="24" cy="20" r="3.5" fill="#FAEDCD"/>
+<path d="M9 23C3 21 5 12 12 12Q14 4 23 9Q32 3 35 13C43 11 45 23 37 24Z" fill="#FAEDCD"/>
+<path d="M8 21H40L35 41H13Z" fill="#E76F51"/>
+<path d="M14 23H19L21 39H17Z" fill="#FAEDCD" stroke="none"/>
+<path d="M28 23H34L31 39H27Z" fill="#FAEDCD" stroke="none"/>
+<circle cx="16" cy="15" r="3" fill="#E9C46A" stroke="none"/>
+<circle cx="29" cy="14" r="3" fill="#E9C46A" stroke="none"/>
 
     </svg>
   );

@@ -19,14 +19,10 @@ export const ClipboardListIcon = forwardRef<SVGSVGElement, IconProps>((props, re
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="10" y="10" width="28" height="32" rx="4" fill="#FAEDCD"/>
-<rect x="18" y="6" width="12" height="8" rx="3" fill="#E9C46A"/>
-<circle cx="17" cy="23" r="1.5" fill="#E76F51" stroke="none"/>
-<path d="M21 23 L31 23" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
-<circle cx="17" cy="30" r="1.5" fill="#2A9D8F" stroke="none"/>
-<path d="M21 30 L31 30" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
-<circle cx="17" cy="37" r="1.5" fill="#264653" stroke="none"/>
-<path d="M21 37 L28 37" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
+<rect x="10" y="8" width="28" height="34" rx="4" fill="#FAEDCD"/>
+<rect x="16" y="6" width="16" height="9" rx="4" fill="#E76F51"/>
+<path d="M15 20L17 22L20 18M15 30L17 32L20 28" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
+<path d="M25 21H33M25 31H33" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

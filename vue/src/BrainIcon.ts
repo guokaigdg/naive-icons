@@ -11,8 +11,8 @@ export const BrainIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 10 C18 6 11 10 13 17 C7 21 9 30 15 32 C15 38 22 39 24 36 C26 39 33 38 33 32 C39 30 41 21 35 17 C37 10 30 6 24 10 Z', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M24 10 L24 36 M18 17 C22 19 22 23 18 25 M30 17 C26 19 26 23 30 25 M15 29 C19 29 20 32 18 35', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M24 11Q17 3 12 12Q6 13 9 21Q2 29 11 33Q13 45 24 38Q35 45 37 33Q46 27 39 20Q42 13 35 12Q30 3 24 11Z', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M24 11V38M10 19Q17 17 17 23M38 29Q31 29 31 23M16 29L13 34M31 16L35 12', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

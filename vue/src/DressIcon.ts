@@ -11,9 +11,9 @@ export const DressIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M17 6.5 H31 L32.5 22 L38.5 40 H9.5 L15.5 22 Z', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M17 6.5 L24 11 L31 6.5', 'stroke-width': sw(2.6), fill: 'none' }));
-      children.push(h('path', { d: 'M15.5 22 H32.5', stroke: '#E9C46A', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('path', { d: 'M12 9L18 6Q24 16 30 6L36 9L30 21Q38 30 41 38Q24 45 7 38Q10 30 18 21Z', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M17 21H31', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M20 28L17 36M28 28L31 36', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

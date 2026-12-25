@@ -11,12 +11,11 @@ export const JellyfishIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M11 26 C 11 12 37 12 37 26 C 37 30 11 30 11 26 Z', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M17 29 C 16 34 19 37 17 42', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M24 30 C 24 35 23 38 24 42', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M31 29 C 32 34 29 37 31 42', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('circle', { cx: '19', cy: '21', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '29', cy: '21', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M12 23C6 30 19 33 12 38M23 23C17 31 32 34 23 42M34 23C28 29 42 33 35 38', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M6 23C6 0 42 0 42 23Q38 30 31 25Q24 31 17 25Q10 30 6 23Z', fill: '#F4A6A4' }));
+      children.push(h('circle', { cx: '18', cy: '20', r: '2.1', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '30', cy: '20', r: '2.1', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M14 14L18 11', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

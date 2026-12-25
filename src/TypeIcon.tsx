@@ -19,7 +19,8 @@ export const TypeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M9 10 L39 10 L39 17 L29 17 L29 39 L19 39 L19 17 L9 17 Z" fill="#264653"/>
+<path d="M6 36L15 10H18L27 36M10 28H23" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<path d="M30 22Q40 18 40 25V36M40 28C24 25 29 42 40 33" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

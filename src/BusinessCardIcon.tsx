@@ -19,9 +19,10 @@ export const BusinessCardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="5" y="13" width="38" height="22" rx="3" fill="#FAEDCD"/>
-<circle cx="15" cy="24" r="4" fill="#E76F51"/>
-<path d="M23 20 L37 20 M23 25 L35 25 M23 30 L30 30" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
+<rect x="7" y="9" width="31" height="23" rx="3" fill="#2A9D8F" transform="rotate(-11 21 20)"/>
+<rect x="11" y="16" width="31" height="23" rx="3" fill="#FAEDCD"/>
+<circle cx="19" cy="25" r="3.5" fill="#E76F51" stroke="none"/>
+<path d="M27 24H36M17 32H35" fill="none" strokeWidth={sw(2.7)}/>
 
     </svg>
   );

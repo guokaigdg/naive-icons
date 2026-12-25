@@ -19,8 +19,8 @@ export const ShirtIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M15 10 L6 16 L10 24 L15 21 L15 40 L33 40 L33 21 L38 24 L42 16 L33 10 C 30 16 18 16 15 10 Z" fill="#2A9D8F"/>
-<path d="M19 11 C 20 15 28 15 29 11" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M17 9Q24 18 31 9L42 16L37 25L33 23V40H15V23L10 25L6 16Z" fill="#2A9D8F"/>
+<path d="M25 22H31" fill="none" stroke="#E9C46A" strokeWidth={sw(3)}/>
 
     </svg>
   );

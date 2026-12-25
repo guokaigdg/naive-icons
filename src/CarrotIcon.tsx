@@ -19,12 +19,9 @@ export const CarrotIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 20 C18 16 15 10 18 6 Q19.5 4.5 21.5 7 C23 11 24 15 24 20 Z" fill="#588157"/>
-<path d="M24 20 C21.8 13 21.8 8 24 5 Q26.2 8 26.2 13 C26.2 17 25.8 19 24 20 Z" fill="#588157"/>
-<path d="M24 20 C30 16 33 10 30 6 Q28.5 4.5 26.5 7 C25 11 24 15 24 20 Z" fill="#588157"/>
-<path d="M16 20 C16 17 32 17 32 20 C30 29 26 35 24 38 C22 35 18 29 16 20 Z" fill="#E76F51"/>
-<path d="M19.5 25 Q24 27 28.5 25" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M21 30.5 Q24 32.5 27 30.5" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M26 18Q19 10 27 5Q32 6 30 13Q37 3 40 9Q41 12 35 16Q44 14 43 20Q40 24 30 22Z" fill="#588157" stroke="none"/>
+<path d="M7 37Q14 19 21 15C29 9 40 20 33 28Q27 35 11 41Q5 43 7 37Z" fill="#E76F51"/>
+<path d="M18 19L22 23M23 35L20 31" fill="none" stroke="#8B5E3C" strokeWidth={sw(3)}/>
 
     </svg>
   );

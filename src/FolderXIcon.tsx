@@ -19,9 +19,9 @@ export const FolderXIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M6 16 L6 38 L42 38 L42 18 L22 18 L18 12 L6 12 Z" fill="#E9C46A"/>
-<path d="M6 18 L42 18" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)}/>
-<path d="M19 24 L29 34 M29 24 L19 34" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/>
+<path d="M7 15Q7 10 12 10H21L26 15H38Q42 15 42 19V35Q42 39 38 39H11Q6 39 6 35Z" fill="#E9C46A"/>
+<path d="M7 19H41" fill="none" strokeWidth={sw(3)}/>
+<path d="M18 23L30 35M18 35L30 23" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

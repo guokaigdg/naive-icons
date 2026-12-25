@@ -19,10 +19,10 @@ export const TapeMeasureIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="18" cy="28" r="10" fill="#E9C46A"/>
-<circle cx="18" cy="28" r="4" fill="#264653" stroke="none"/>
-<rect x="26" y="22" width="16" height="6" fill="#FAEDCD"/>
-<path d="M30 22 L30 25 M34 22 L34 25 M38 22 L38 25" stroke="#264653" strokeWidth={sw(1.5)} fill="none"/>
+<path d="M6 18V30C6 37 18 38 27 36H42V25H30V18Z" fill="#2A9D8F"/>
+<ellipse cx="18" cy="18" rx="12" ry="8" fill="#E9C46A"/>
+<ellipse cx="18" cy="18" rx="5" ry="3" fill="#2A2A2A" stroke="none"/>
+<path d="M13 28V31M20 29V32M27 28V31M34 27V30" fill="none" stroke="#FAEDCD" strokeWidth={sw(2.5)}/>
 
     </svg>
   );

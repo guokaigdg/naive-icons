@@ -19,12 +19,11 @@ export const WateringCanIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M10 21 C10 19 12 18 14 18 H30 C33 18 35 20 35 23 V35 C35 38 33 40 30 40 H14 C11 40 10 38 10 35 Z" fill="#2A9D8F"/>
-<path d="M13 18 C12 10 32 10 31 18" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<path d="M33 31 C37 30 39 26 40 22 L43 21 C42 28 39 34 34 36 Z" fill="#2A9D8F"/>
-<ellipse cx="41" cy="20" rx="3.5" ry="2.5" fill="#264653" stroke="none"/>
-<circle cx="40" cy="20" r="1" fill="#FAEDCD" stroke="none"/>
-<circle cx="42" cy="20" r="1" fill="#FAEDCD" stroke="none"/>
+<path d="M12 15C20 1 32 10 28 21" fill="none" strokeWidth={sw(4)}/>
+<path d="M10 13L29 20L26 27L36 17L41 21L29 37Q27 41 21 39L10 35Q4 33 6 26Z" fill="#588157"/>
+<path d="M34 15Q43 13 43 23L37 24Z" fill="#E9C46A"/>
+<path d="M12 30L21 33" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M40 28Q46 37 40 37Q34 37 40 28Z" fill="#2A9D8F" stroke="none"/>
 
     </svg>
   );

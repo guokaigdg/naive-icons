@@ -19,9 +19,13 @@ export const VrHeadsetIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M7 16 H41 V26 C41 32 37 34 33 34 C29 34 27 30 24 30 C21 30 19 34 15 34 C11 34 7 32 7 26 Z" fill="#264653"/>
-<rect x="13" y="20" width="9" height="5" rx="2" fill="#2A9D8F" stroke="none"/>
-<rect x="26" y="20" width="9" height="5" rx="2" fill="#2A9D8F" stroke="none"/>
+<g transform="rotate(-12 24 24)">
+<path d="M10 22C10 3 33 3 37 18" fill="none" strokeWidth={sw(4)}/>
+<path d="M7 20L13 13L35 15Q41 16 42 24V30Q41 36 34 37L12 32Z" fill="#E76F51"/>
+<path d="M6 22Q6 17 12 17L31 21Q35 22 35 27V34Q35 40 29 39L24 37Q20 28 15 34L10 33Q6 32 6 28Z" fill="#FAEDCD"/>
+<rect x="10" y="23" width="4" height="5" rx="2" fill="#264653" stroke="none"/>
+<rect x="26" y="26" width="4" height="6" rx="2" fill="#264653" stroke="none"/>
+</g>
 
     </svg>
   );

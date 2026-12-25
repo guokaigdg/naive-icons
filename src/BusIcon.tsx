@@ -19,13 +19,14 @@ export const BusIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="8" width="32" height="28" rx="5" fill="#E76F51"/>
-<rect x="12" y="13" width="24" height="10" rx="2" fill="#FAEDCD" stroke="none"/>
-<path d="M12 27 L36 27" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<circle cx="16" cy="38" r="4" fill="#264653"/>
-<circle cx="32" cy="38" r="4" fill="#264653"/>
-<circle cx="16" cy="38" r="1.4" fill="#FAEDCD" stroke="none"/>
-<circle cx="32" cy="38" r="1.4" fill="#FAEDCD" stroke="none"/>
+<rect x="7" y="10" width="34" height="25" rx="5" fill="#E9C46A"/>
+<rect x="11" y="13" width="24" height="12" rx="2" fill="#264653" stroke="none"/>
+<path d="M19 25V15M28 25V15" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M36 30H39" fill="none" strokeWidth={sw(3)}/>
+<circle cx="14" cy="36" r="5" fill="#264653"/>
+<circle cx="34" cy="36" r="5" fill="#264653"/>
+<circle cx="14" cy="36" r="2" fill="#FAEDCD" stroke="none"/>
+<circle cx="34" cy="36" r="2" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

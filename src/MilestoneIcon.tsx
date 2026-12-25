@@ -19,9 +19,10 @@ export const MilestoneIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 6 L24 42" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<path d="M9 12 L33 12 L39 18 L33 24 L9 24 Z" fill="#E76F51"/>
-<path d="M14 18 L28 18" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M24 28V5" fill="none"/>
+<path d="M24 7Q29 4 34 7Q38 9 41 7V17Q36 18 33 16Q30 14 24 16Z" fill="#E76F51"/>
+<path d="M6 40L20 25Q24 20 28 25L42 40Z" fill="#2A9D8F"/>
+<path d="M16 32L22 25Q24 23 26 25L32 32L26 30L22 33L20 30Z" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

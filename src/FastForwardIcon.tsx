@@ -19,8 +19,8 @@ export const FastForwardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M10 12 L10 36 L22 24 Z" fill="#264653"/>
-<path d="M26 12 L26 36 L38 24 Z" fill="#264653"/>
+<path d="M7 11L25 24L7 37Z" fill="#2A9D8F"/>
+<path d="M24 11L42 24L24 37Z" fill="#E9C46A"/>
 
     </svg>
   );

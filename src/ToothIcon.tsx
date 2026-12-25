@@ -19,7 +19,8 @@ export const ToothIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M14 10 C10 14 10 24 12 30 L15 40 C16 42 20 42 21 39 L24 30 L27 39 C28 42 32 42 33 40 L36 30 C38 24 38 14 34 10 C30 6 18 6 14 10 Z" fill="#FFFFFF"/>
+<path d="M24 11C12 2 2 15 10 27C14 42 20 46 21 34Q24 22 27 34C28 46 34 42 38 27C46 15 36 2 24 11Z" fill="#FAEDCD"/>
+<path d="M15 20Q14 14 19 15" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
 
     </svg>
   );

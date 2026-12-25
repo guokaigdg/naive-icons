@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const GitBranchIcon = defineComponent({
   name: 'GitBranchIcon',
@@ -8,13 +8,13 @@ export const GitBranchIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '14', cy: '36', r: '5', fill: '#2A9D8F' }));
-      children.push(h('circle', { cx: '14', cy: '12', r: '5', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '32', cy: '20', r: '5', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M14 17 V31' }));
-      children.push(h('path', { d: 'M32 25 C32 32 14 28 14 31' }));
+      children.push(h('path', { d: 'M12 9V38M12 31Q35 31 35 15', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '12', cy: '12', r: '7', fill: '#2A9D8F' }));
+      children.push(h('circle', { cx: '12', cy: '36', r: '7', fill: '#E9C46A' }));
+      children.push(h('circle', { cx: '35', cy: '15', r: '6', fill: '#E76F51' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

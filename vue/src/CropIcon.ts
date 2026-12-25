@@ -11,9 +11,9 @@ export const CropIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '14', y: '15', width: '20', height: '18', rx: '2', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M6 19 L6 9 L16 9', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M42 29 L42 39 L32 39', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('path', { d: 'M14 6V34H42', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M6 14H34V42', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '14', cy: '14', r: '3', fill: '#E76F51', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

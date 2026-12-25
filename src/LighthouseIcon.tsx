@@ -19,10 +19,11 @@ export const LighthouseIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M17 42 L20 16 H28 L31 42 Z" fill="#FFFFFF"/>
-<path d="M19 26 H29 M18 34 H30" stroke="#E76F51" strokeWidth={sw(3)} fill="none"/>
-<rect x="18" y="8" width="12" height="8" rx="2" fill="#E76F51"/>
-<path d="M14 12 L18 10 M34 12 L30 10" stroke="#E9C46A" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M13 41L18 19H30L35 41Z" fill="#FAEDCD"/>
+<path d="M17 24H30L32 32H15Z" fill="#E76F51" stroke="none"/>
+<rect x="15" y="11" width="18" height="9" rx="2" fill="#E9C46A"/>
+<path d="M11 12L24 5L37 12Z" fill="#264653"/>
+<path d="M11 39H37" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

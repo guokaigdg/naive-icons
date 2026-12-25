@@ -19,11 +19,12 @@ export const SegwayIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="14" cy="36" r="5" fill="#264653"/>
-<circle cx="34" cy="36" r="5" fill="#264653"/>
-<rect x="11" y="31" width="26" height="4" rx="2" fill="#FAEDCD"/>
-<path d="M34 31 L34 18 L26 15" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M26 15 L32 15" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
+<circle cx="31" cy="32" r="8" fill="#264653"/>
+<path d="M15 9L28 30L18 33" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
+<path d="M10 11L21 6" fill="none" strokeWidth={sw(4)}/>
+<path d="M14 31L28 27L33 32L18 37Z" fill="#264653"/>
+<circle cx="16" cy="34" r="8" fill="#E9C46A"/>
+<circle cx="16" cy="34" r="3" fill="#264653" stroke="none"/>
 
     </svg>
   );

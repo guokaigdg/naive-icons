@@ -10,10 +10,10 @@ export const LayoutDashboardIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '7', width: '15', height: '15', rx: '3', fill: '#E76F51' }));
-      children.push(h('rect', { x: '26', y: '7', width: '15', height: '10', rx: '3', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '7', y: '26', width: '15', height: '15', rx: '3', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '26', y: '21', width: '15', height: '20', rx: '3', fill: '#264653' }));
+      children.push(h('rect', { x: '7', y: '7', width: '15', height: '19', rx: '4', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '28', y: '7', width: '13', height: '10', rx: '4', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '7', y: '31', width: '15', height: '10', rx: '4', fill: '#F4A6A4' }));
+      children.push(h('rect', { x: '28', y: '22', width: '13', height: '19', rx: '4', fill: '#264653' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

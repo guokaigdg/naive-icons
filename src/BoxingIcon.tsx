@@ -19,12 +19,10 @@ export const BoxingIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M16 10 C12 11 10 15 11 20 C12 25 16 28 21 28 C27 28 32 25 33 20 C34 15 32 11 28 10 Z" fill="#E76F51"/>
-<path d="M12 22 C9 22 8 25 9 27 C10 29 12 30 14 29 C14 26 13 23 12 22 Z" fill="#E76F51" strokeWidth={sw(2.5)}/>
-<path d="M17 28 L28 28 L29 34 C29 36 27 37 25 37 L19 37 C17 37 16 36 16 34 Z" fill="#E9C46A"/>
-<path d="M17 31 L28 31" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
-<path d="M20 13 C20 18 21 24 22 27" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
-<path d="M26 14 C29 16 30 20 29 24" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
+<path d="M14 34V27Q4 23 8 16Q10 12 15 16Q14 6 25 7Q40 7 40 19Q40 27 34 33Z" fill="#E76F51"/>
+<rect x="12" y="31" width="23" height="10" rx="3" fill="#264653"/>
+<path d="M15 16Q21 21 24 20" fill="none" strokeWidth={sw(3)}/>
+<path d="M20 36H28" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

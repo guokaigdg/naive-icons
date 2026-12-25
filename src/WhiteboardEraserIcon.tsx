@@ -19,9 +19,11 @@ export const WhiteboardEraserIcon = forwardRef<SVGSVGElement, IconProps>((props,
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="20" width="32" height="9" rx="3" fill="#264653"/>
-<rect x="8" y="29" width="32" height="8" rx="3" fill="#F4A6A4"/>
-<path d="M14 24 L34 24" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
+<g transform="rotate(-19 24 24)">
+<rect x="8" y="12" width="32" height="24" rx="4" fill="#264653"/>
+<rect x="8" y="12" width="32" height="17" rx="5" fill="#E9C46A"/>
+<path d="M14 18H30" fill="none" stroke="#8B5E3C" strokeWidth={sw(3)}/>
+</g>
 
     </svg>
   );

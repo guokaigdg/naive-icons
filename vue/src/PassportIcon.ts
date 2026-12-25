@@ -11,11 +11,10 @@ export const PassportIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '12', y: '6', width: '24', height: '36', rx: '3', fill: '#264653' }));
-      children.push(h('circle', { cx: '24', cy: '19', r: '6', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M18 19 H30', stroke: '#264653', 'stroke-width': sw(1.5), fill: 'none' }));
-      children.push(h('path', { d: 'M24 13 C21.5 16 21.5 22 24 25 C26.5 22 26.5 16 24 13', stroke: '#264653', 'stroke-width': sw(1.5), fill: 'none' }));
-      children.push(h('path', { d: 'M18 32 H30', stroke: '#E9C46A', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('rect', { x: '10', y: '6', width: '28', height: '36', rx: '4', fill: '#264653' }));
+      children.push(h('circle', { cx: '24', cy: '21', r: '10', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M15 21H33M24 12V30', fill: 'none', stroke: '#264653', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M18 35H30', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

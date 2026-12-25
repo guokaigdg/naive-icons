@@ -19,8 +19,11 @@ export const CottonSwabIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 43 V24" stroke="#8B5E3C" strokeWidth={sw(3.5)} fill="none"/>
-<ellipse cx="24" cy="15" rx="6" ry="8" fill="#FFFFFF"/>
+<g transform="rotate(36 24 24)">
+<path d="M24 16V32" fill="none" stroke="#264653" strokeWidth={sw(5)}/>
+<rect x="17" y="6" width="14" height="13" rx="6" fill="#FAEDCD"/>
+<rect x="17" y="29" width="14" height="13" rx="6" fill="#FAEDCD"/>
+</g>
 
     </svg>
   );

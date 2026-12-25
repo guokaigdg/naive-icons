@@ -11,10 +11,13 @@ export const BreadIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 32 C 8 22 15 18 24 18 C 33 18 40 22 40 32 L 40 34 C 40 40 8 40 8 34 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M16 24 C 18 28 16 32 18 36', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M24 22 C 26 27 24 32 26 38', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M32 24 C 34 28 32 32 34 36', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(-43 24 24)' }, [
+          h('path', { d: 'M4 24Q4 14 24 14Q44 14 44 24Q44 34 24 34Q4 34 4 24Z', fill: '#E9C46A' }),
+          h('path', { d: 'M12 19Q16 21 17 25M21 17.5Q25 19 27 23M31 18Q35 20 36 23', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(3) }),
+          h('path', { d: 'M13 28Q17 30 22 30', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.6) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

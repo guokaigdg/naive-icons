@@ -11,13 +11,10 @@ export const TrophyIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 12 C 6 12 6 22 14 22', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M34 12 C 42 12 42 22 34 22', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M14 7 L 34 7 L 34 17 C 34 25 29 29 24 29 C 19 29 14 25 14 17 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M24 29 L 24 37', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }));
-      children.push(h('rect', { x: '15', y: '37', width: '18', height: '4.5', rx: '2', fill: '#8B5E3C' }));
-      children.push(h('path', { d: 'M24 8.1 L 26.16 13.08 L 31.47 13.41 L 27.32 17.23 L 28.98 22.7 L 24 19.72 L 19.02 22.7 L 20.68 17.23 L 16.53 13.41 L 21.84 13.08 Z', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 11.09 L 25.27 14.03 L 28.41 14.22 L 25.96 16.48 L 26.94 19.71 L 24 17.95 L 21.06 19.71 L 22.04 16.48 L 19.59 14.22 L 22.73 14.03 Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M13 12H6Q6 26 17 26M35 12H42Q42 26 31 26M24 29V37', fill: 'none', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M13 8H35Q35 30 24 30Q13 30 13 8Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M19 13L20 19', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('rect', { x: '15', y: '35', width: '18', height: '7', rx: '2', fill: '#264653' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

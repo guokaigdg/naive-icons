@@ -11,13 +11,11 @@ export const IcecreamIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M15.36 23.04 L 24 42.24 L 32.64 23.04 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M18.24 27.84 L 29.76 27.84 M20.16 32.64 L 27.84 32.64', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(1.5) }));
-      children.push(h('circle', { cx: '24', cy: '16.32', r: '8.64', fill: '#F4A6A4' }));
-      children.push(h('circle', { cx: '24', cy: '7.2', r: '2.4', fill: '#E76F51' }));
-      children.push(h('circle', { cx: '21.12', cy: '15.36', r: '1.34', fill: '#2A2A2A' }));
-      children.push(h('circle', { cx: '26.88', cy: '15.36', r: '1.34', fill: '#2A2A2A' }));
-      children.push(h('path', { d: 'M21.6 18.72 Q 24 20.64 26.4 18.72', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.5) }));
+      children.push(h('path', { d: 'M12 25L21 40Q24 44 27 40L36 25Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M18 29L26 36', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(2.6) }));
+      children.push(h('path', { d: 'M13 27C7 27 7 19 13 18Q11 12 20 11Q24 10 22 6C29 6 33 11 32 15Q37 15 36 20C42 24 37 29 31 28Z', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M14 18Q22 20 28 16', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M14 27Q25 28 34 24', fill: 'none', 'stroke-width': sw(2.6) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

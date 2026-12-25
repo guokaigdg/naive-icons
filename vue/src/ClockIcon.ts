@@ -11,10 +11,9 @@ export const ClockIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M24 24 L24 13', stroke: '#FFFFFF', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M24 24 L33 28', stroke: '#FFFFFF', 'stroke-width': sw(3) }));
-      children.push(h('circle', { cx: '24', cy: '24', r: '2', fill: '#2A2A2A' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M24 13V24L34 30', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '3', fill: '#E76F51', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

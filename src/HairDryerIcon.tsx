@@ -19,11 +19,12 @@ export const HairDryerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M10 16 C10 12 13 10 16 10 H28 C34 10 38 15 38 21 C38 27 34 32 28 32 H16 C13 32 10 30 10 26 Z" fill="#E76F51"/>
-<rect x="24" y="30" width="10" height="12" rx="2" fill="#264653"/>
-<path d="M8 18 V26" strokeWidth={sw(3)}/>
-<path d="M12 18 V26" stroke="#FAEDCD" strokeWidth={sw(2)}/>
-<path d="M16 18 V26" stroke="#FAEDCD" strokeWidth={sw(2)}/>
+<g transform="rotate(12 24 24)">
+<path d="M24 23H34L31 40Q28 43 22 40Z" fill="#2A9D8F"/>
+<path d="M7 13L15 15C35 -1 50 23 36 29C29 33 21 28 15 25L7 27Z" fill="#E76F51"/>
+<path d="M15 15V25" fill="none" strokeWidth={sw(3)}/>
+<path d="M28 15V23M34 16V22" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+</g>
 
     </svg>
   );

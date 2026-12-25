@@ -1,3 +1,5 @@
 <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#2A2A2A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-<path d="M12 19 L 24 31 L 36 19" fill="none" stroke="#2A2A2A" stroke-width="3.5"/>
+<g transform="rotate(90 24 24)">
+<path d="M17 10L31 24L17 38" fill="none" stroke="#2A9D8F" stroke-width="6"/>
+</g>
 </svg>

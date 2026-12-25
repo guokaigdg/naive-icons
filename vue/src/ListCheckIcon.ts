@@ -11,12 +11,8 @@ export const ListCheckIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 12 L11 15 L16 9', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M22 12 H39' }));
-      children.push(h('path', { d: 'M8 24 L11 27 L16 21', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M22 24 H39' }));
-      children.push(h('path', { d: 'M8 36 L11 39 L16 33', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M22 36 H39' }));
+      children.push(h('path', { d: 'M21 11H40M21 24H40M21 37H40', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M6 11L9 14L15 7M6 24L9 27L15 20M6 37L9 40L15 33', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

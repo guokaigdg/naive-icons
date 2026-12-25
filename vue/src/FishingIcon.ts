@@ -11,10 +11,12 @@ export const FishingIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 40 L34 12', stroke: '#8B5E3C', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M34 12 C40 16 40 24 36 28', fill: 'none' }));
-      children.push(h('path', { d: 'M36 28 C31 30 31 36 36 36', fill: 'none', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M8 42 H40', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M8 40Q8 8 34 7V19', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M8 40L10 29', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(5) }));
+      children.push(h('circle', { cx: '15', cy: '30', r: '4', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M34 18Q22 21 27 32L21 39L34 42L33 35Q47 27 34 18Z', fill: '#2A9D8F' }));
+      children.push(h('circle', { cx: '34', cy: '24', r: '1.9', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M29 29L35 31', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.6) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

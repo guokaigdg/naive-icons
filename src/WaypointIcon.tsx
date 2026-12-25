@@ -19,9 +19,10 @@ export const WaypointIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 38 C14 30 18 34 24 24 C28 17 34 18 40 12" stroke="#2A9D8F" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M24 18 L30 24 L24 30 L18 24 Z" fill="#E76F51"/>
-<circle cx="24" cy="24" r="2.5" fill="#FFFFFF" stroke="none"/>
+<path d="M11 36L24 24L37 12" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<circle cx="11" cy="35" r="5" fill="#2A9D8F"/>
+<circle cx="24" cy="24" r="7" fill="#E9C46A"/>
+<circle cx="37" cy="14" r="5" fill="#E76F51"/>
 
     </svg>
   );

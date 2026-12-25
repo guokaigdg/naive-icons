@@ -19,9 +19,9 @@ export const ToggleRightIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="16" width="36" height="16" rx="8" fill="#FAEDCD"/>
-<circle cx="34" cy="24" r="5.5" fill="#2A9D8F"/>
-<path d="M16 24 L24 24" stroke="#8B5E3C" strokeWidth={sw(3)} fill="none"/>
+<rect x="5.5" y="12.5" width="37" height="23" rx="11.5" fill="#2A9D8F"/>
+<circle cx="30.5" cy="24" r="7.5" fill="#FAEDCD" stroke="none"/>
+<path d="M14.5 21V27" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

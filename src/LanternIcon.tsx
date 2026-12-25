@@ -19,15 +19,12 @@ export const LanternIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 4.6 V7" strokeWidth={sw(2.6)} fill="none"/>
-<rect x="14.5" y="10.5" width="19" height="4.5" rx="1.5" fill="#E9C46A"/>
-<path d="M18 15.5 H30 C 35 18 35 30 30 32.5 H18 C 13 30 13 18 18 15.5 Z" fill="#E76F51"/>
-<path d="M24 16 V32" stroke="#E9C46A" strokeWidth={sw(2)} fill="none"/>
-<path d="M19 17 C 17.2 20.5 17.2 27.5 19 31" stroke="#E9C46A" strokeWidth={sw(2)} fill="none"/>
-<path d="M29 17 C 30.8 20.5 30.8 27.5 29 31" stroke="#E9C46A" strokeWidth={sw(2)} fill="none"/>
-<rect x="15.5" y="32" width="17" height="4" rx="1.5" fill="#E9C46A"/>
-<path d="M24 36 V39.5" strokeWidth={sw(2.6)} fill="none"/>
-<path d="M21 39.5 H27 L26 44 H22 Z" fill="#E76F51" strokeWidth={sw(2)}/>
+<path d="M24 5V11" fill="none" strokeWidth={sw(3)}/>
+<rect x="15" y="8" width="18" height="28" rx="2" fill="#2A2A2A" stroke="none"/>
+<path d="M18 12H30C45 13 45 31 30 32H18C3 31 3 13 18 12Z" fill="#E76F51"/>
+<path d="M17.5 14.5H30.5L35.5 19.5V24.5L30.5 29.5H17.5L12.5 24.5V19.5Z" fill="#E9C46A" stroke="none"/>
+<path d="M18.8 16.6L20 17.5M17.4 19.6H21.6Q20.1 22.9 16.9 24.4M19.6 22.4V27.5M19.8 22.6L21.5 24.1M23.2 16.9H30.9M24 19.1H30.1V21.5H24ZM23.4 23.4H30.7V27.6H23.4ZM27 23.7V27.5M23.5 25.5H30.6" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(1.3)}/>
+<path d="M24 35V42" fill="none" stroke="#E9C46A" strokeWidth={sw(3.5)}/>
 
     </svg>
   );

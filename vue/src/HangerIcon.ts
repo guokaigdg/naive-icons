@@ -11,8 +11,8 @@ export const HangerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 9 C27 9 27 13 24 13 C21 13 21 9 24 9', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M24 15 L40 27 L40 30 L8 30 L8 27 Z', fill: 'none' }));
+      children.push(h('path', { d: 'M19 11Q19 6 24 6Q33 7 25 16V20M7 34H41', fill: 'none', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M6 33Q5 29 11 26L21 19H27L40 27Q44 30 41 34L24 27L7 34Z', fill: '#8B5E3C' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

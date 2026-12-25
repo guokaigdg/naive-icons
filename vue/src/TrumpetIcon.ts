@@ -11,12 +11,15 @@ export const TrumpetIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M30 18 L41 12 C 43 12 43 36 41 36 L30 30 Z', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '8', y: '21.5', width: '22', height: '5', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '4.6', y: '21', width: '4.4', height: '6', rx: '1.5', fill: '#264653', 'stroke-width': sw(2.4) }));
-      children.push(h('rect', { x: '14', y: '13', width: '4', height: '9', rx: '1.5', fill: '#E76F51', 'stroke-width': sw(2.2) }));
-      children.push(h('rect', { x: '20', y: '13', width: '4', height: '9', rx: '1.5', fill: '#E76F51', 'stroke-width': sw(2.2) }));
-      children.push(h('rect', { x: '26', y: '13', width: '4', height: '9', rx: '1.5', fill: '#E76F51', 'stroke-width': sw(2.2) }));
+      children.push(
+        h('g', { transform: 'rotate(-35 24 24)' }, [
+          h('path', { d: 'M5 21V27M5 24H14', fill: 'none', 'stroke-width': sw(3) }),
+          h('path', { d: 'M11 25V29Q11 36 20 36Q28 36 28 29V25', fill: 'none', 'stroke-width': sw(3.5) }),
+          h('path', { d: 'M11 20H27Q34 20 39 12V36Q34 27 27 27H11Z', fill: '#E9C46A' }),
+          h('path', { d: 'M14 14V28M20 14V28M26 14V28', fill: 'none', stroke: '#264653', 'stroke-width': sw(3) }),
+          h('path', { d: 'M13 14H15M19 14H21M25 14H27', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(3) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

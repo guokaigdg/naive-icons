@@ -11,8 +11,8 @@ export const ChevronsLeftRightIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M19 12 L8 24 L19 36', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('path', { d: 'M29 12 L40 24 L29 36', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M18 13L7 24L18 35', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(5) }));
+      children.push(h('path', { d: 'M30 13L41 24L30 35', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

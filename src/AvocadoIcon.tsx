@@ -19,10 +19,12 @@ export const AvocadoIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 42 C 16 42 12 34 12 28 C 12 20 18 18 20 12 C 22 6 26 6 28 12 C 30 18 36 20 36 28 C 36 34 32 42 24 42 Z" fill="#588157"/>
-<path d="M24 37 C 19 37 17 32 17 28 C 17 23 21 21 22 17 L26 17 C 27 21 31 23 31 28 C 31 32 29 37 24 37 Z" fill="#FAEDCD" stroke="none"/>
-<circle cx="24" cy="29" r="4.5" fill="#8B5E3C"/>
-<path d="M21 12 C 21 9 23 8 23 10" stroke="#FFFFFF" strokeWidth={sw(2)} fill="none"/>
+<g transform="rotate(16 24 24)">
+<path d="M24 6C32 6 32 13 36 20C44 32 36 42 24 42C12 42 4 32 12 20C16 13 16 6 24 6Z" fill="#588157"/>
+<path d="M24 10C29 10 29 17 33 23C39 33 31 38 24 38C17 38 9 33 15 23C19 17 19 10 24 10Z" fill="#FAEDCD" stroke="none"/>
+<circle cx="24" cy="28" r="7" fill="#8B5E3C" stroke="none"/>
+<path d="M21 26L23 24" fill="none" stroke="#E9C46A" strokeWidth={sw(2.6)}/>
+</g>
 
     </svg>
   );

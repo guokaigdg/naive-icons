@@ -11,8 +11,8 @@ export const CheckIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#588157' }));
-      children.push(h('path', { d: 'M15 24.5 L21 30.5 L32 18.5', stroke: '#FFFFFF', 'stroke-width': sw(4.5), fill: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M14 24L21 31L35 16', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

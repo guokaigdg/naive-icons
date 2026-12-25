@@ -19,14 +19,14 @@ export const PeacockIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="16" fill="#2A9D8F"/>
-<circle cx="24" cy="24" r="4" fill="#E9C46A" stroke="none"/>
-<circle cx="14" cy="14" r="2.5" fill="#E9C46A" stroke="none"/>
-<circle cx="34" cy="14" r="2.5" fill="#E9C46A" stroke="none"/>
-<circle cx="12" cy="27" r="2.5" fill="#E9C46A" stroke="none"/>
-<circle cx="36" cy="27" r="2.5" fill="#E9C46A" stroke="none"/>
-<ellipse cx="24" cy="34" rx="5" ry="7" fill="#264653"/>
-<circle cx="24" cy="27" r="3.5" fill="#264653"/>
+<path d="M20 36C6 38 2 28 8 23Q4 12 15 13C17 3 31 3 33 13Q44 12 40 23C47 29 37 39 28 36Z" fill="#2A9D8F"/>
+<path d="M21 13Q24 9 27 13L24 18ZM11 20Q12 16 16 18L18 24ZM37 20Q36 16 32 18L30 24Z" fill="#E9C46A" stroke="none"/>
+<circle cx="12" cy="29" r="2.4" fill="#F4A6A4" stroke="none"/>
+<circle cx="36" cy="29" r="2.4" fill="#F4A6A4" stroke="none"/>
+<path d="M24 19L21 15M26 18L28 14" fill="none" strokeWidth={sw(2.4)}/>
+<path d="M27 30C40 43 11 47 20 32C25 27 18 19 23 18Q29 16 30 21L27 25Z" fill="#264653" strokeWidth={sw(2.6)}/>
+<path d="M28 20L35 23L28 25Z" fill="#E76F51" stroke="none"/>
+<circle cx="25" cy="21" r="1.6" fill="#FFFFFF" stroke="none"/>
 
     </svg>
   );

@@ -11,12 +11,12 @@ export const PostcardIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '13', width: '34', height: '24', rx: '3', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M22 17 L22 37', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('rect', { x: '28', y: '16', width: '9', height: '7', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M13 21 L19 21 M13 26 L19 26 M13 31 L17 31', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M27 25 L37 25 M27 30 L35 30', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M25 19 C27 18 29 20 31 19 C33 18 35 20 37 19', stroke: '#264653', 'stroke-width': sw(1.5), fill: 'none' }));
+      children.push(h('path', { d: 'M6 10L42 12V38L6 36Z', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '29', y: '15', width: '8', height: '8', rx: '1', fill: '#E76F51', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M28 28H37M28 32H34', fill: 'none', 'stroke-width': sw(2.4) }));
+      children.push(h('path', { d: 'M8 30L14 21L19 26L24 20V35L8 34Z', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('circle', { cx: '14', cy: '17', r: '3.6', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 11V36', fill: 'none', 'stroke-width': sw(2.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

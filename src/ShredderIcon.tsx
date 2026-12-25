@@ -19,9 +19,11 @@ export const ShredderIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="19" width="32" height="20" rx="3" fill="#264653"/>
-<path d="M18 6 L30 6 L30 19" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M14 33 L14 41 M19 33 L19 41 M24 33 L24 41 M29 33 L29 41 M34 33 L34 41" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
+<rect x="14" y="8" width="20" height="18" rx="1" fill="#FAEDCD"/>
+<path d="M19 14H29" fill="none" strokeWidth={sw(3)}/>
+<rect x="7" y="19" width="33" height="14" rx="5" fill="#2A9D8F"/>
+<path d="M12 27H35" fill="none" strokeWidth={sw(3)}/>
+<path d="M15 30V39M21 31V42M27 31V39M33 31V41" fill="none" stroke="#8B5E3C" strokeWidth={sw(4)}/>
 
     </svg>
   );

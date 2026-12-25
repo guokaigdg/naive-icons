@@ -19,9 +19,9 @@ export const LetterTrayIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M7 20 L41 20 L37 33 L11 33 Z" fill="#E9C46A"/>
-<path d="M10 29 L38 29 L35 40 L13 40 Z" fill="#FAEDCD"/>
-<path d="M13 24 L35 24" stroke="#264653" strokeWidth={sw(2)} fill="none"/>
+<path d="M12 10H36L42 30H6Z" fill="#E9C46A"/>
+<rect x="13" y="19" width="23" height="13" rx="2" fill="#FAEDCD"/>
+<path d="M7 26H18V31H30V26H41V39H7Z" fill="#2A9D8F"/>
 
     </svg>
   );

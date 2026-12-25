@@ -19,9 +19,9 @@ export const DoorIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="12" y="6" width="24" height="36" rx="1" fill="#8B5E3C"/>
-<circle cx="30" cy="25" r="2" fill="#E9C46A" stroke="none"/>
-<path d="M9 42 H39" strokeWidth={sw(3)}/>
+<rect x="10" y="6" width="28" height="36" rx="2" fill="#E9C46A"/>
+<path d="M11 8L28 13V37L11 41Z" fill="#8B5E3C"/>
+<circle cx="22" cy="24" r="3" fill="#E9C46A" stroke="none"/>
 
     </svg>
   );

@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const XRayIcon = defineComponent({
   name: 'XRayIcon',
@@ -8,12 +8,16 @@ export const XRayIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '9', y: '5', width: '30', height: '38', rx: '3', fill: '#264653' }));
-      children.push(h('path', { d: 'M24 11v26', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M24 16c-4 0-7 2-8.5 5M24 16c4 0 7 2 8.5 5M24 22.5c-4 0-7 2-8.5 5M24 22.5c4 0 7 2 8.5 5M24 29c-3.5 0-6 1.5-7.5 4M24 29c3.5 0 6 1.5 7.5 4', stroke: '#FAEDCD', 'stroke-width': sw(2.6) }));
+      children.push(
+        h('g', { transform: 'rotate(-9 24 24)' }, [
+          h('rect', { x: '9', y: '7', width: '30', height: '34', rx: '3', fill: '#264653' }),
+          h('path', { d: 'M17 19C10 19 11 11 16 12C18 7 25 11 22 16L26 20L20 23ZM29 28C36 26 38 33 33 34C31 40 24 38 25 32L22 27L28 24Z', fill: '#FFFFFF', stroke: 'none' }),
+          h('circle', { cx: '33', cy: '12', r: '1.8', fill: '#2A9D8F', stroke: 'none' }),
+          h('circle', { cx: '15', cy: '35', r: '1.8', fill: '#2A9D8F', stroke: 'none' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

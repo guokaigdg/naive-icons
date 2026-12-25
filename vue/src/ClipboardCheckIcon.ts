@@ -11,9 +11,9 @@ export const ClipboardCheckIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '10', y: '10', width: '28', height: '32', rx: '4', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '18', y: '6', width: '12', height: '8', rx: '3', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M17 27 L22 32 L31 21', stroke: '#588157', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('rect', { x: '9', y: '9', width: '30', height: '33', rx: '5', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '16', y: '6', width: '16', height: '8', rx: '3', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M16 26L22 32L33 20', fill: 'none', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,9 +19,9 @@ export const SignpostIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="22" y="14" width="4" height="28" fill="#8B5E3C"/>
-<path d="M10 14 L32 14 L36 18 L32 22 L10 22 Z" fill="#E9C46A"/>
-<path d="M38 26 L16 26 L12 30 L16 34 L38 34 Z" fill="#2A9D8F"/>
+<path d="M24 6V42" fill="none" strokeWidth={sw(4)}/>
+<path d="M6 10H33L41 16L33 22H6Z" fill="#E9C46A"/>
+<path d="M42 27H14L7 33L14 39H42Z" fill="#2A9D8F"/>
 
     </svg>
   );

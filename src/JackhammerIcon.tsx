@@ -19,10 +19,10 @@ export const JackhammerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="16" y="8" width="16" height="12" rx="3" fill="#E76F51"/>
-<path d="M16 10 L8 6 M32 10 L40 6" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<path d="M24 20 L24 40" stroke="#264653" strokeWidth={sw(4)} fill="none"/>
-<path d="M20 30 L28 30" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
+<path d="M7 11H41M24 34V42" fill="none" strokeWidth={sw(5)}/>
+<rect x="13" y="10" width="22" height="16" rx="4" fill="#2A9D8F"/>
+<rect x="18" y="25" width="12" height="9" rx="2" fill="#E9C46A"/>
+<path d="M20 17H28" fill="none" stroke="#264653" strokeWidth={sw(3)}/>
 
     </svg>
   );

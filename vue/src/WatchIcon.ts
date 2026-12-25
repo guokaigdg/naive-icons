@@ -11,10 +11,9 @@ export const WatchIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '15', y: '6', width: '18', height: '10', rx: '2', fill: '#8B5E3C' }));
-      children.push(h('rect', { x: '15', y: '32', width: '18', height: '10', rx: '2', fill: '#8B5E3C' }));
-      children.push(h('circle', { cx: '24', cy: '24', r: '12', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M24 17 L24 24 L29 27', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('rect', { x: '17', y: '6', width: '14', height: '36', rx: '2', fill: '#8B5E3C' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '14', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M24 15V24L31 27', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

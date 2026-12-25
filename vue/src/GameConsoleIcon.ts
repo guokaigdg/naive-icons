@@ -11,12 +11,12 @@ export const GameConsoleIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '17', width: '36', height: '20', rx: '5', fill: '#264653' }));
-      children.push(h('path', { d: 'M11 26 H30', stroke: '#FAEDCD', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M11 21.5 H20', stroke: '#E76F51', 'stroke-width': sw(2.2), fill: 'none' }));
-      children.push(h('circle', { cx: '36', cy: '21.5', r: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '30', y: '30', width: '4.5', height: '3', rx: '1', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '36', y: '30', width: '4.5', height: '3', rx: '1', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('rect', { x: '6', y: '13', width: '34', height: '22', rx: '6', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '14', y: '11', width: '20', height: '26', rx: '3', fill: '#264653' }));
+      children.push(h('rect', { x: '33', y: '13', width: '9', height: '22', rx: '5', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M20 26L27 21', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '10', cy: '19', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '38', cy: '30', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

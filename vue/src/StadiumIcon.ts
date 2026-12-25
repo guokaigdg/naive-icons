@@ -11,10 +11,13 @@ export const StadiumIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('ellipse', { cx: '24', cy: '29', rx: '18', ry: '11', fill: '#FAEDCD' }));
-      children.push(h('ellipse', { cx: '24', cy: '29', rx: '10', ry: '5', fill: '#588157', stroke: 'none' }));
-      children.push(h('path', { d: 'M8 18 L8 26 M40 18 L40 26', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M6 18 L42 18', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M10 7V20M32 6V17', fill: 'none', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M10 5L20 8L10 12ZM32 4L42 7L32 11Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M6 23C6 9 42 9 42 23L38 35C35 43 13 43 10 35Z', fill: '#264653' }));
+      children.push(h('ellipse', { cx: '24', cy: '23', rx: '18', ry: '9', fill: '#E76F51', 'stroke-width': sw(3) }));
+      children.push(h('ellipse', { cx: '24', cy: '24', rx: '13.5', ry: '5.2', fill: '#588157', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 19V29', fill: 'none', stroke: '#FFFFFF', 'stroke-width': sw(1.7) }));
+      children.push(h('path', { d: 'M16 34V36M24 35V38M32 34V36', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.7) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

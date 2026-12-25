@@ -19,10 +19,9 @@ export const ChargingStationIcon = forwardRef<SVGSVGElement, IconProps>((props, 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="12" y="8" width="18" height="30" rx="3" fill="#2A9D8F"/>
-<rect x="16" y="13" width="10" height="6" rx="1" fill="#FAEDCD" stroke="none"/>
-<path d="M24 22 L20 28 H24 L21 34" stroke="#E9C46A" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M30 18 C38 18 38 30 34 32 C31 33.5 30 36 30 38" fill="none" strokeWidth={sw(3)}/>
+<rect x="8" y="8" width="25" height="32" rx="3" fill="#2A9D8F"/>
+<path d="M32 25Q36 24 36 30Q42 38 41 26L40 16L36 13M6 40H36" fill="none" strokeWidth={sw(4)}/>
+<path d="M21 13L13 26H20L17 34L28 21H22Z" fill="#E9C46A" stroke="none"/>
 
     </svg>
   );

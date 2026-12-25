@@ -11,12 +11,11 @@ export const ThinkingIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '26', r: '14', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '19', cy: '23', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '29', cy: '23', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M19 31 C22 33 26 33 29 31', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('circle', { cx: '38', cy: '12', r: '3', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '33', cy: '17', r: '2', fill: '#FAEDCD' }));
+      children.push(h('circle', { cx: '22', cy: '23', r: '17', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M12 18L20 15M28 17H34M18 28L26 27', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '19', cy: '20', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '32', cy: '21', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M13 34Q11 27 16 30L21 34L31 31Q37 31 34 36L24 41H18Z', fill: '#FAEDCD', 'stroke-width': sw(2.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

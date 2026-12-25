@@ -11,10 +11,10 @@ export const RubberStampIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '9', y: '26', width: '30', height: '10', rx: '2', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M16 26 L18 18 L30 18 L32 26 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M20 18 C20 12 28 12 28 18', fill: '#264653' }));
-      children.push(h('path', { d: 'M15 33 L33 33', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M8 31H40V36C40 43 8 43 8 36Z', fill: '#E76F51' }));
+      children.push(h('ellipse', { cx: '24', cy: '30', rx: '16', ry: '6', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M16 30Q21 24 17 19C5 2 43 2 31 19Q27 24 32 30Q24 33 16 30Z', fill: '#8B5E3C' }));
+      children.push(h('path', { d: 'M20 14Q20 11 24 11', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

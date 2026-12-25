@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const ToothIcon = defineComponent({
   name: 'ToothIcon',
@@ -8,9 +8,11 @@ export const ToothIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 10 C10 14 10 24 12 30 L15 40 C16 42 20 42 21 39 L24 30 L27 39 C28 42 32 42 33 40 L36 30 C38 24 38 14 34 10 C30 6 18 6 14 10 Z', fill: '#FFFFFF' }));
+      children.push(h('path', { d: 'M24 11C12 2 2 15 10 27C14 42 20 46 21 34Q24 22 27 34C28 46 34 42 38 27C46 15 36 2 24 11Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M15 20Q14 14 19 15', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

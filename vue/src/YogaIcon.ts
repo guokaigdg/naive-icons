@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const YogaIcon = defineComponent({
   name: 'YogaIcon',
@@ -8,13 +8,14 @@ export const YogaIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '21', width: '28', height: '16', rx: '3', fill: '#E76F51' }));
-      children.push(h('ellipse', { cx: '34', cy: '29', rx: '4', ry: '8', fill: '#FAEDCD' }));
-      children.push(h('ellipse', { cx: '34', cy: '29', rx: '1.8', ry: '3.5', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('rect', { x: '8', y: '9', width: '12', height: '9', rx: '2', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '18', y: '20', width: '4', height: '18', rx: '1', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('path', { d: 'M7 21L26 8Q34 12 42 25L21 40L9 33Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M8 19L26 7Q33 3 37 11Q40 17 35 22L18 34C10 40 2 25 8 19Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M8 19Q16 15 20 25C25 36 14 40 9 32Q4 25 8 19Z', fill: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M11 26C11 22 17 24 16 30', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(2.6) }));
+      children.push(h('path', { d: 'M23 16L29 12', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

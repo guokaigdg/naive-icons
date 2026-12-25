@@ -19,12 +19,11 @@ export const JellyfishIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M11 26 C 11 12 37 12 37 26 C 37 30 11 30 11 26 Z" fill="#F4A6A4"/>
-<path d="M17 29 C 16 34 19 37 17 42" stroke="#2A9D8F" strokeWidth={sw(3)} fill="none"/>
-<path d="M24 30 C 24 35 23 38 24 42" stroke="#2A9D8F" strokeWidth={sw(3)} fill="none"/>
-<path d="M31 29 C 32 34 29 37 31 42" stroke="#2A9D8F" strokeWidth={sw(3)} fill="none"/>
-<circle cx="19" cy="21" r="1.6" fill="#2A2A2A" stroke="none"/>
-<circle cx="29" cy="21" r="1.6" fill="#2A2A2A" stroke="none"/>
+<path d="M12 23C6 30 19 33 12 38M23 23C17 31 32 34 23 42M34 23C28 29 42 33 35 38" fill="none" stroke="#2A9D8F" strokeWidth={sw(3.5)}/>
+<path d="M6 23C6 0 42 0 42 23Q38 30 31 25Q24 31 17 25Q10 30 6 23Z" fill="#F4A6A4"/>
+<circle cx="18" cy="20" r="2.1" fill="#2A2A2A" stroke="none"/>
+<circle cx="30" cy="20" r="2.1" fill="#2A2A2A" stroke="none"/>
+<path d="M14 14L18 11" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

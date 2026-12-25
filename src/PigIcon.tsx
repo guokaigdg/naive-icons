@@ -19,14 +19,13 @@ export const PigIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="26" r="13" fill="#F4A6A4"/>
-<path d="M13 16 L11 8 L20 14 Z" fill="#F4A6A4"/>
-<path d="M35 16 L37 8 L28 14 Z" fill="#F4A6A4"/>
-<ellipse cx="24" cy="31" rx="6" ry="4.5" fill="#E76F51"/>
-<circle cx="22" cy="31" r="1.2" fill="#2A2A2A" stroke="none"/>
-<circle cx="26" cy="31" r="1.2" fill="#2A2A2A" stroke="none"/>
-<circle cx="19" cy="22" r="1.8" fill="#2A2A2A" stroke="none"/>
-<circle cx="29" cy="22" r="1.8" fill="#2A2A2A" stroke="none"/>
+<path d="M10 19Q7 10 12 10L22 14M26 14L36 10Q41 10 38 19Z" fill="#F4A6A4"/>
+<ellipse cx="24" cy="26" rx="15" ry="14" fill="#F4A6A4"/>
+<circle cx="17" cy="23" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="31" cy="23" r="2" fill="#2A2A2A" stroke="none"/>
+<ellipse cx="24" cy="32" rx="8" ry="5" fill="#E76F51" strokeWidth={sw(2.5)}/>
+<circle cx="19" cy="32" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="29" cy="32" r="2" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

@@ -19,9 +19,10 @@ export const RiceIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 24 L40 24 C40 34 34 40 24 40 C14 40 8 34 8 24 Z" fill="#2A9D8F"/>
-<ellipse cx="24" cy="24" rx="16" ry="4" fill="#FFFFFF" stroke="none"/>
-<path d="M20 17 C18 14 22 12 20 9 M28 17 C26 14 30 12 28 9" stroke="#FAEDCD" strokeWidth={sw(3)} fill="none"/>
+<path d="M8 25Q6 18 13 17Q13 10 20 12C23 5 32 10 32 14Q41 13 40 25Z" fill="#FFFFFF" strokeWidth={sw(3)}/>
+<path d="M6 23Q24 26 42 23C40 43 9 43 6 23Z" fill="#2A9D8F"/>
+<path d="M17 40H31" fill="none" strokeWidth={sw(3)}/>
+<path d="M13 29Q15 33 19 34" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

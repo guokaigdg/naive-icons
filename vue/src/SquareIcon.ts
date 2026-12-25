@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const SquareIcon = defineComponent({
   name: 'SquareIcon',
@@ -8,9 +8,11 @@ export const SquareIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '7', width: '34', height: '34', rx: '6', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '8', y: '8', width: '32', height: '32', rx: '8', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M14 24V18Q14 14 18 14H24', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

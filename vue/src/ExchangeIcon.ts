@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const ExchangeIcon = defineComponent({
   name: 'ExchangeIcon',
@@ -8,16 +8,10 @@ export const ExchangeIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '8', width: '20', height: '12', rx: '2', fill: '#588157' }));
-      children.push(h('circle', { cx: '16', cy: '14', r: '3.5', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('rect', { x: '22', y: '28', width: '20', height: '12', rx: '2', fill: '#E76F51' }));
-      children.push(h('circle', { cx: '32', cy: '34', r: '3.5', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M19 22 L29 26', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M19 22 L23 21 M19 22 L20 26', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M29 26 L25 27 M29 26 L28 22', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M6 20Q6 11 15 11H29V5L41 15L29 25V19H16Q11 19 6 23Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M42 28Q42 37 33 37H19V43L7 33L19 23V29H32Q37 29 42 25Z', fill: '#E76F51' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

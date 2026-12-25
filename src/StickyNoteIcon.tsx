@@ -19,9 +19,9 @@ export const StickyNoteIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M7 7 L41 7 L41 34 L34 41 L7 41 Z" fill="#E9C46A"/>
-<path d="M41 34 L34 34 L34 41 Z" fill="#FAEDCD" stroke="none"/>
-<path d="M13 15 L33 15 M13 23 L29 23 M13 31 L24 31" stroke="#8B5E3C" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M7 8H41V29Q40 40 23 41H7Z" fill="#E9C46A"/>
+<path d="M24 41Q28 35 27 28H41Q39 38 24 41Z" fill="#FAEDCD"/>
+<path d="M14 17H30M14 24H21" fill="none" stroke="#8B5E3C" strokeWidth={sw(3)}/>
 
     </svg>
   );

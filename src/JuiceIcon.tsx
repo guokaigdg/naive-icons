@@ -19,9 +19,10 @@ export const JuiceIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M15 15 L33 15 L31 42 L17 42 Z" fill="#E76F51"/>
-<path d="M28 7 L21 17" stroke="#2A9D8F" strokeWidth={sw(3)} fill="none"/>
-<circle cx="31" cy="9" r="3" fill="#E9C46A" stroke="none"/>
+<path d="M11 15H37L33 40H15Z" fill="#FAEDCD"/>
+<path d="M14 22H34L31 38H17Z" fill="#E9C46A" stroke="none"/>
+<path d="M24 19L30 6H38" fill="none" stroke="#8B5E3C" strokeWidth={sw(4)}/>
+<circle cx="14" cy="17" r="8" fill="#E76F51"/>
 
     </svg>
   );

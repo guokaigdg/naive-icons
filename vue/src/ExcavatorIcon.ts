@@ -11,12 +11,12 @@ export const ExcavatorIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '30', width: '28', height: '8', rx: '4', fill: '#264653' }));
-      children.push(h('rect', { x: '10', y: '16', width: '20', height: '14', rx: '3', fill: '#E76F51' }));
-      children.push(h('rect', { x: '14', y: '19', width: '10', height: '7', rx: '2', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M30 22 L39 13', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M39 13 L43 27', stroke: '#E76F51', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M43 27 L38 34 L34 30 L39 26 Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M27 25L20 9L8 17V26', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M21 31L27 12H37L41 31Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M30 17H34L36 24H28Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M7 22Q2 33 17 30L11 23Z', fill: '#E9C46A', 'stroke-width': sw(3) }));
+      children.push(h('rect', { x: '15', y: '31', width: '27', height: '10', rx: '5', fill: '#264653' }));
+      children.push(h('path', { d: 'M22 36H35', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

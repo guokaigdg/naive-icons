@@ -19,11 +19,12 @@ export const TramIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="10" y="12" width="28" height="24" rx="4" fill="#E9C46A"/>
-<rect x="14" y="16" width="20" height="10" rx="2" fill="#FFFFFF" stroke="none"/>
-<path d="M18 12 L24 6 L30 12" stroke={props.color ?? '#2A2A2A'} fill="none"/>
-<path d="M14 36 L14 42 M34 36 L34 42" stroke={props.color ?? '#2A2A2A'} fill="none"/>
-<circle cx="24" cy="30" r="2" fill="#E76F51" stroke="none"/>
+<rect x="9" y="14" width="27" height="25" rx="5" fill="#E9C46A"/>
+<path d="M23 14L16 9L24 5L31 9L24 14M14 19V30M14 39L12 42M31 39L33 42" fill="none" strokeWidth={sw(3)}/>
+<rect x="13" y="18" width="19" height="12" rx="1" fill="#264653" stroke="none"/>
+<path d="M23 20V28" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<circle cx="15" cy="34" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="30" cy="34" r="2" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

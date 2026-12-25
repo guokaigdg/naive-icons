@@ -19,9 +19,11 @@ export const StaplerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="29" width="32" height="8" rx="3" fill="#264653"/>
-<path d="M10 29 L36 15 L39 20 L13 34 Z" fill="#E76F51"/>
-<circle cx="37" cy="29" r="3" fill="#E9C46A"/>
+<path d="M7 19H16V33H41V39H7Z" fill="#264653"/>
+<path d="M12 20L36 14L37 21L13 27Z" fill="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M6 22Q6 15 13 13L34 8Q40 7 41 15L9 24Z" fill="#E76F51"/>
+<circle cx="12" cy="19" r="2" fill="#2A2A2A" stroke="none"/>
+<path d="M31 32H38" fill="none" stroke="#E76F51" strokeWidth={sw(3)}/>
 
     </svg>
   );

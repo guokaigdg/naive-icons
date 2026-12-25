@@ -19,7 +19,8 @@ export const ItalicIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M22 11 L33 11" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)} fill="none"/><path d="M31 11 L22 37" stroke="#E76F51" strokeWidth={sw(4.5)} fill="none"/><path d="M20 37 L31 37" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)} fill="none"/>
+<path d="M19 8H37M11 40H29" fill="none" stroke="#E76F51" strokeWidth={sw(5)}/>
+<path d="M29 10L19 38" fill="none" strokeWidth={sw(5)}/>
 
     </svg>
   );

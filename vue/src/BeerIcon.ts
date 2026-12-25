@@ -11,11 +11,10 @@ export const BeerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M13 16 L35 16 L33 40 L15 40 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M13 16 C13 10 20 8 24 12 C28 8 35 10 35 16 Z', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M18 22 L18 34 M24 22 L24 34 M30 22 L30 34', stroke: '#FFFFFF', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('circle', { cx: '21', cy: '27', r: '1.5', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('circle', { cx: '27', cy: '30', r: '1.5', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M33 19Q41 17 41 23V29Q41 34 33 34', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M9 15H34V37Q34 41 29 41H14Q9 41 9 37Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M9 19C3 16 7 8 14 10Q18 2 26 9C35 5 40 19 32 19H28V24Q24 28 21 23V18Z', fill: '#FFFFFF' }));
+      children.push(h('path', { d: 'M15 25V34M25 31V35', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

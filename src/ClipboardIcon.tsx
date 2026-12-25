@@ -19,7 +19,9 @@ export const ClipboardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="10" y="10" width="28" height="32" rx="4" fill="#FAEDCD"/><rect x="18" y="6" width="12" height="8" rx="3" fill="#E9C46A"/><path d="M18 24 L30 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/><path d="M18 32 L26 32" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<rect x="8" y="9" width="33" height="33" rx="4" fill="#E9C46A"/>
+<rect x="16" y="6" width="16" height="9" rx="4" fill="#2A9D8F"/>
+<path d="M15 22H33M15 29H33M15 35H25" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

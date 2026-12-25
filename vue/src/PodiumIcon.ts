@@ -11,10 +11,10 @@ export const PodiumIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '27', width: '11', height: '14', fill: '#264653' }));
-      children.push(h('rect', { x: '18', y: '16', width: '12', height: '25', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '31', y: '22', width: '11', height: '19', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M6 41 L42 41', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M6 25H18V16H30V30H42V41H6Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M18 25V40M30 30V40', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M20 9L24 6V11', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M24 23V30', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

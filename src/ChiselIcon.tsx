@@ -19,10 +19,11 @@ export const ChiselIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="17" y="5" width="14" height="18" rx="4" fill="#8B5E3C"/>
-<rect x="16" y="21" width="16" height="4" rx="1" fill="#264653" stroke="none"/>
-<path d="M19 25 H29 L31 40 H17 Z" fill="#FAEDCD"/>
-<path d="M17 40 H31" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
+<g transform="rotate(35 24 24)">
+<path d="M16 7H32L28 25H20Z" fill="#264653"/>
+<rect x="17" y="22" width="14" height="19" rx="6" fill="#E9C46A"/>
+<path d="M20 12H28" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+</g>
 
     </svg>
   );

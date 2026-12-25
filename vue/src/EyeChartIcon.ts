@@ -11,11 +11,9 @@ export const EyeChartIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 5 V11 M34 5 V11', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('rect', { x: '7', y: '11', width: '34', height: '32', rx: '3', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M15 16 H27 V19.5 H19 V22 H25 V25 H19 V27.5 H27 V31 H15 Z', fill: '#264653', stroke: 'none' }));
-      children.push(h('path', { d: 'M31 17 H37 M31 21 H37 M31 25 H37', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M15 36 H33 M15 39.5 H27', stroke: '#E76F51', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('rect', { x: '9', y: '6', width: '30', height: '36', rx: '2', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M29 12H19V24H29M19 18H26', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M14 29H20V35H14M34 35V29H27V35', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

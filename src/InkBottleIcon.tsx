@@ -19,10 +19,10 @@ export const InkBottleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M13 21 L13 37 C13 40 15 42 18 42 L30 42 C33 42 35 40 35 37 L35 21 Z" fill="#264653"/>
-<rect x="17" y="13" width="14" height="8" rx="2" fill="#E76F51"/>
-<rect x="20" y="8" width="8" height="5" rx="2" fill="#264653"/>
-<rect x="19" y="29" width="10" height="7" rx="1" fill="#FAEDCD" stroke="none"/>
+<path d="M16 13H32V19Q40 21 40 28V36Q40 40 35 40H13Q8 40 8 35V28Q8 21 16 19Z" fill="#264653"/>
+<rect x="14" y="8" width="20" height="8" rx="2" fill="#8B5E3C"/>
+<rect x="16" y="23" width="16" height="13" rx="3" fill="#FAEDCD" stroke="none"/>
+<ellipse cx="24" cy="30" rx="3" ry="4" fill="#2A9D8F" stroke="none"/>
 
     </svg>
   );

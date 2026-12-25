@@ -10,8 +10,8 @@ export const FolderOpenIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 14 L6 38 L40 38 L40 18 L22 18 L18 12 L6 12 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M8 22 L42 22 L34 40 L16 40 Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M7 15Q7 10 12 10H21L26 15H36Q39 15 39 19V35H7Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M13 22H42L36 38H7Z', fill: '#FAEDCD' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

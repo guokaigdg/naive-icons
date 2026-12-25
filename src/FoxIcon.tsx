@@ -19,15 +19,11 @@ export const FoxIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M11 18 L14 5 L21 14 Z" fill="#E76F51"/>
-<path d="M37 18 L34 5 L27 14 Z" fill="#E76F51"/>
-<path d="M13.5 15 L15 9 L18.5 13.5 Z" fill="#F4A6A4" stroke="none"/>
-<path d="M34.5 15 L33 9 L29.5 13.5 Z" fill="#F4A6A4" stroke="none"/>
-<path d="M24 13 C 14 13 9 20 10 26 L 24 41 L 38 26 C 39 20 34 13 24 13 Z" fill="#E76F51"/>
-<path d="M10 26 L 24 41 L 38 26 C 35 31 30 33 24 33 C 18 33 13 31 10 26 Z" fill="#FAEDCD" stroke="none"/>
-<circle cx="18" cy="22" r="1.6" fill="#2A2A2A"/>
-<circle cx="30" cy="22" r="1.6" fill="#2A2A2A"/>
-<ellipse cx="24" cy="37.5" rx="2.5" ry="2" fill="#2A2A2A"/>
+<path d="M7 10L20 16Q24 15 28 16L41 10L37 30L24 41L11 30Z" fill="#E76F51"/>
+<path d="M12 30Q18 18 24 33Q26 27 36 30L24 39Z" fill="#FAEDCD" stroke="none"/>
+<circle cx="17" cy="24" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="31" cy="24" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="24" cy="34" r="3" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

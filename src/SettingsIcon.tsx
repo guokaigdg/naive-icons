@@ -19,8 +19,8 @@ export const SettingsIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 6 L27 11 L33 10 L34 16 L40 18 L37 23 L40 28 L34 30 L33 36 L27 35 L24 40 L21 35 L15 36 L14 30 L8 28 L11 23 L8 18 L14 16 L15 10 L21 11 Z" fill="#264653"/>
-<circle cx="24" cy="23" r="6" fill="#E9C46A"/>
+<path d="M20 6H28L29 11L33 13L38 11L42 18L38 22V26L42 30L38 37L33 35L29 37L28 42H20L19 37L15 35L10 37L6 30L10 26V22L6 18L10 11L15 13L19 11Z" fill="#2A9D8F"/>
+<circle cx="24" cy="24" r="7" fill="#FAEDCD"/>
 
     </svg>
   );

@@ -19,7 +19,8 @@ export const AlignJustifyIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 12 L40 12 M8 21 L40 21 M8 30 L40 30 M8 39 L40 39" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)} fill="none"/>
+<path d="M7 9H41M7 29H41" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<path d="M7 19H41M7 39H41" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

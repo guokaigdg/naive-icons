@@ -11,12 +11,10 @@ export const MicroscopeIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '10', y: '38', width: '26', height: '4', rx: '2', fill: '#264653' }));
-      children.push(h('rect', { x: '14', y: '30', width: '18', height: '4', rx: '2', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M28 30 L31 24 L31 14', stroke: '#2A9D8F', 'stroke-width': sw(5), fill: 'none' }));
-      children.push(h('rect', { x: '26', y: '6', width: '10', height: '6', rx: '2', fill: '#E76F51' }));
-      children.push(h('rect', { x: '27', y: '12', width: '8', height: '9', rx: '3', fill: '#264653' }));
-      children.push(h('circle', { cx: '31', cy: '24', r: '1.8', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M27 15C45 19 36 38 21 38M10 40H39M10 31H24', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('rect', { x: '14', y: '11', width: '13', height: '13', rx: '3', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '17', y: '7', width: '5', height: '5', rx: '1', fill: '#264653' }));
+      children.push(h('path', { d: 'M18 17H23', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

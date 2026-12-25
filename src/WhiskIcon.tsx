@@ -19,10 +19,10 @@ export const WhiskIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="20" y="6" width="8" height="4.5" rx="2" fill="#E76F51"/>
-<path d="M24 10.5 L24 20" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
-<path d="M24 20 C14 22 12 32 24 40 C36 32 34 22 24 20 Z" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M24 20 C20 24 19 32 24 38 M24 20 C28 24 29 32 24 38" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<g transform="rotate(23 24 24)">
+<path d="M24 28C3 20 13 6 24 6C36 6 45 21 24 28M24 28Q12 17 24 6Q36 16 24 28" fill="none" strokeWidth={sw(3)}/>
+<rect x="19" y="25" width="10" height="17" rx="4" fill="#2A9D8F"/>
+</g>
 
     </svg>
   );

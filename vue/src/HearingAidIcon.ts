@@ -11,11 +11,11 @@ export const HearingAidIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M22 10 C16 10 14 16 16 20 L18 26', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('circle', { cx: '18', cy: '29', r: '4', fill: '#E76F51' }));
-      children.push(h('rect', { x: '24', y: '10', width: '12', height: '18', rx: '4', fill: '#264653' }));
-      children.push(h('circle', { cx: '30', cy: '16', r: '2', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M26 24 L34 24', stroke: '#E9C46A', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M6 20C4 3 33 1 31 19Q31 25 24 32Q21 42 14 41Q7 40 8 30Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M13 18C14 11 26 11 26 19Q26 25 20 25', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(2.6) }));
+      children.push(h('path', { d: 'M10 30Q9 23 15 21Q23 20 23 27Q23 33 17 33Q12 37 10 30Z', fill: '#2A9D8F' }));
+      children.push(h('circle', { cx: '16.5', cy: '27.5', r: '2.5', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M36 14Q39.5 19 36 24M40 8Q46 18 40 30', fill: 'none', stroke: '#264653', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

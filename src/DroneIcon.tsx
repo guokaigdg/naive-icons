@@ -19,12 +19,14 @@ export const DroneIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="19" y="20" width="10" height="8" rx="2" fill="#264653"/>
-<path d="M19 22 L12 15 M29 22 L36 15 M19 26 L12 33 M29 26 L36 33" strokeWidth={sw(2.5)}/>
-<ellipse cx="10" cy="13" rx="6" ry="2.5" fill="#E76F51" stroke="none"/>
-<ellipse cx="38" cy="13" rx="6" ry="2.5" fill="#E76F51" stroke="none"/>
-<ellipse cx="10" cy="35" rx="6" ry="2.5" fill="#E76F51" stroke="none"/>
-<ellipse cx="38" cy="35" rx="6" ry="2.5" fill="#E76F51" stroke="none"/>
+<path d="M12 11L36 37M12 37L36 11" fill="none" strokeWidth={sw(4)}/>
+<path d="M18 14Q24 12 30 14L31 30Q24 38 17 30Z" fill="#2A9D8F"/>
+<path d="M21 20H27" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M6 15L18 7M30 41L42 33M8 31L16 42M32 6L40 17" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
+<circle cx="12" cy="11" r="2.3" fill="#2A2A2A" stroke="none"/>
+<circle cx="36" cy="37" r="2.3" fill="#2A2A2A" stroke="none"/>
+<circle cx="12" cy="37" r="2.3" fill="#2A2A2A" stroke="none"/>
+<circle cx="36" cy="11" r="2.3" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

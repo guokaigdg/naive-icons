@@ -11,9 +11,9 @@ export const UserPlusIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '19', cy: '16', r: '8', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M5 42 C 5 33 11 29 19 29 C 26 29 31 31 34 36 L 34 42 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M37 28 L37 38 M32 33 L42 33', stroke: '#E76F51', 'stroke-width': sw(4.5) }));
+      children.push(h('circle', { cx: '18', cy: '14', r: '8', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M6 39Q6 25 18 25Q30 25 30 39Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M36 16V30M29 23H43', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

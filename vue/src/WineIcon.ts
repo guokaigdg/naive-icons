@@ -11,9 +11,9 @@ export const WineIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M19 6 L29 6 L29 12 C34 14 35 18 35 22 L35 42 L13 42 L13 22 C13 18 14 14 19 12 Z', fill: '#264653' }));
-      children.push(h('rect', { x: '17', y: '25', width: '14', height: '10', rx: '1', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M22 30 L26 30', stroke: '#E76F51', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M12 9H36C43 37 5 37 12 9Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M24 29V41M16 41H32', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M14 17H34Q32 28 24 28Q15 27 14 17Z', fill: '#E76F51', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

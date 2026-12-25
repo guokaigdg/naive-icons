@@ -19,9 +19,8 @@ export const CodeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M17 13 L 7 24 L 17 35" stroke="#2A9D8F" strokeWidth={sw(4)} fill="none"/>
-<path d="M31 13 L 41 24 L 31 35" stroke="#2A9D8F" strokeWidth={sw(4)} fill="none"/>
-<path d="M27 9 L 21 39" stroke="#E76F51" strokeWidth={sw(3.5)}/>
+<path d="M15 15L6 24L15 33M33 15L42 24L33 33" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<path d="M28 9L20 39" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

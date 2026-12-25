@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const FlashlightIcon = defineComponent({
   name: 'FlashlightIcon',
@@ -8,13 +8,17 @@ export const FlashlightIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M18 18 L18 40 L30 40 L30 18 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M14 8 L34 8 L30 18 L18 18 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M10 6 L14 12 M38 6 L34 12', stroke: '#E9C46A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '29', r: '2.5', fill: '#E9C46A', stroke: 'none' }));
+      children.push(
+        h('g', { transform: 'translate(-1 2)' }, [
+          h('g', { transform: 'rotate(37 24 24)' }, [
+          h('path', { d: 'M11 8H37L34 17L29 23V41H19V23L14 17Z', fill: '#264653' }),
+          h('path', { d: 'M15 10H33L31 15H17Z', fill: '#E9C46A', stroke: 'none' }),
+          h('circle', { cx: '24', cy: '30', r: '3', fill: '#E76F51', stroke: 'none' }),
+        ]),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

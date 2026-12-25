@@ -19,15 +19,10 @@ export const UniversityIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M5 20 L9 13 H39 L43 20 Z" fill="#E76F51"/>
-<rect x="9" y="20" width="30" height="19" fill="#FAEDCD"/>
-<rect x="10" y="23" width="28" height="16" fill="#264653"/>
-<rect x="12" y="24" width="4" height="14" fill="#FAEDCD"/>
-<rect x="19" y="24" width="4" height="14" fill="#FAEDCD"/>
-<rect x="26" y="24" width="4" height="14" fill="#FAEDCD"/>
-<rect x="33" y="24" width="4" height="14" fill="#FAEDCD"/>
-<circle cx="24" cy="16.5" r="2.2" fill="#E9C46A" stroke="none"/>
-<path d="M7 39 H41 M6 42 H42" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
+<rect x="10" y="25" width="28" height="16" rx="1" fill="#264653"/>
+<path d="M16 29V37M24 29V37M32 29V37" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M6 15L24 7L42 15L24 24Z" fill="#2A9D8F"/>
+<path d="M40 15V25" fill="none" stroke="#E9C46A" strokeWidth={sw(4)}/>
 
     </svg>
   );

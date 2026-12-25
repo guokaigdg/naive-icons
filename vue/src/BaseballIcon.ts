@@ -11,11 +11,9 @@ export const BaseballIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M14 12 C19 18 19 30 14 36', stroke: '#E76F51', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M34 12 C29 18 29 30 34 36', stroke: '#E76F51', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M14 18 L17 20 M14 24 L17 24 M14 30 L17 30', stroke: '#E76F51', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M34 18 L31 20 M34 24 L31 24 M34 30 L31 30', stroke: '#E76F51', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M9 31L6 17Q6 12 11 13L15 23L12 11Q12 6 17 8L21 20L20 9Q21 4 26 7L28 20L29 12Q31 7 35 11L33 25Q42 18 42 25Q38 33 30 40L16 41Z', fill: '#8B5E3C' }));
+      children.push(h('circle', { cx: '27', cy: '23', r: '10', fill: '#FFFFFF', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M22 17Q27 21 22 29M32 17Q28 24 32 29', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(2.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

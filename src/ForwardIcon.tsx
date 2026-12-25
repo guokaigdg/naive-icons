@@ -19,8 +19,7 @@ export const ForwardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M6 34 C 6 22 14 14 26 14 L36 14" stroke="#2A9D8F" strokeWidth={sw(4)} fill="none"/>
-<path d="M42 14 L33 9 L33 19 Z" fill="#E76F51" stroke="none"/>
+<path d="M8 37Q9 21 26 18V9L42 23L26 35V27Q16 27 8 37Z" fill="#2A9D8F"/>
 
     </svg>
   );

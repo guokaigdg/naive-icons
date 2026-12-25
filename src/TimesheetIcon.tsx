@@ -19,10 +19,11 @@ export const TimesheetIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="8" width="21" height="32" rx="3" fill="#FFFFFF"/>
-<path d="M12 16 L23 16 M12 22 L23 22 M12 28 L22 28 M12 34 L19 34" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="32" cy="31" r="7" fill="#E9C46A"/>
-<path d="M32 26 L32 31 L36 34" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<rect x="9" y="7" width="29" height="34" rx="4" fill="#FAEDCD"/>
+<path d="M16 13H30" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
+<path d="M15 21H23M15 28H19M15 35H19" fill="none" strokeWidth={sw(3)}/>
+<circle cx="32" cy="26" r="10" fill="#E9C46A"/>
+<path d="M32 21V27L36 29" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

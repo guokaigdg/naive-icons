@@ -19,11 +19,10 @@ export const OxygenTankIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="16" y="12" width="16" height="28" rx="8" fill="#2A9D8F"/>
-<rect x="20" y="6" width="8" height="6" rx="2" fill="#264653"/>
-<path d="M22 6 L22 4.5" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
-<path d="M24 9 L28 5" stroke="#E9C46A" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M18 22 L30 22" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
+<rect x="13" y="12" width="22" height="29" rx="8" fill="#2A9D8F"/>
+<rect x="19" y="6" width="10" height="10" rx="2" fill="#264653"/>
+<path d="M15 24H33" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<circle cx="24" cy="32" r="6" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

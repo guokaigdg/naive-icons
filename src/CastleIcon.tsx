@@ -19,10 +19,11 @@ export const CastleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M6 40 V16 H11 V12 H16 V16 H20 V12 H24 V16 H28 V12 H32 V16 H37 V12 H42 V16 V40 Z" fill="#264653"/>
-<rect x="20" y="28" width="8" height="12" fill="#FAEDCD" stroke="none"/>
-<rect x="12" y="23" width="4" height="5" fill="#E9C46A" stroke="none"/>
-<rect x="32" y="23" width="4" height="5" fill="#E9C46A" stroke="none"/>
+<path d="M7 12H13V18H18V12H22L26 12V18H33V12H41V41H7Z" fill="#FAEDCD"/>
+<path d="M18 41V32Q24 22 30 32V41Z" fill="#264653"/>
+<circle cx="14" cy="24" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="34" cy="24" r="2" fill="#2A2A2A" stroke="none"/>
+<path d="M24 12V6H31" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

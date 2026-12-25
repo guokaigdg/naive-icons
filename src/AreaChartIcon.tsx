@@ -19,8 +19,9 @@ export const AreaChartIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M7 8 L7 41 L41 41" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
-<path d="M11 34 L18 22 L26 28 L38 13 L38 38 L11 38 Z" fill="#2A9D8F"/>
+<path d="M8 7V40H42" fill="none" strokeWidth={sw(3)}/>
+<path d="M12 36L12 26L21 17L27 23L41 10V36Z" fill="#2A9D8F" stroke="none"/>
+<path d="M12 26L21 17L27 23L41 10" fill="none" stroke="#264653" strokeWidth={sw(3)}/>
 
     </svg>
   );

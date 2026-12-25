@@ -10,9 +10,9 @@ export const MagnetIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 8 L8 24 C 8 34 16 42 24 42 C 32 42 40 34 40 24 L40 8 L32 8 L32 24 C 32 30 28 32 24 32 C 20 32 16 30 16 24 L16 8 Z', fill: '#E76F51' }));
-      children.push(h('rect', { x: '8', y: '8', width: '8', height: '8', fill: '#264653' }));
-      children.push(h('rect', { x: '32', y: '8', width: '8', height: '8', fill: '#264653' }));
+      children.push(h('path', { d: 'M8 10V26C8 47 40 47 40 26V10H30V26C30 34 18 34 18 26V10Z', fill: '#E76F51' }));
+      children.push(h('rect', { x: '7', y: '7', width: '12', height: '10', rx: '2', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '29', y: '7', width: '12', height: '10', rx: '2', fill: '#FAEDCD' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

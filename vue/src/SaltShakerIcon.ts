@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const SaltShakerIcon = defineComponent({
   name: 'SaltShakerIcon',
@@ -8,15 +8,15 @@ export const SaltShakerIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M15 20 C 15 17.5 33 17.5 33 20 L34 37 C 34 40 14 40 14 37 Z', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '14.5', y: '12', width: '19', height: '8', rx: '3', fill: '#264653' }));
-      children.push(h('circle', { cx: '20', cy: '15.5', r: '1.3', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '14.8', r: '1.3', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '28', cy: '15.5', r: '1.3', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M16.5 24 L31.5 24 M17.5 30 L30.5 30', stroke: '#FFFFFF', 'stroke-width': sw(2) }));
+      children.push(h('path', { d: 'M15 15H33L37 40H11Z', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '13', y: '8', width: '22', height: '11', rx: '5', fill: '#2A9D8F' }));
+      children.push(h('circle', { cx: '20', cy: '14', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '28', cy: '14', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '19', cy: '31', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '28', cy: '33', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '23', cy: '26', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

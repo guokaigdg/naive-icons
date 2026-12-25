@@ -19,10 +19,12 @@ export const PostOfficeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M5 18 L24 7 L43 18 Z" fill="#E76F51"/>
-<rect x="7" y="18" width="34" height="22" rx="3" fill="#FAEDCD"/>
-<path d="M7 21 L24 33 L41 21" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M12 40 L36 40" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M9 16H39V40H9Z" fill="#E9C46A"/>
+<path d="M6 40H42" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<rect x="19" y="27" width="10" height="13" rx="1" fill="#264653" stroke="none"/>
+<path d="M14 28V33M34 28V33" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
+<rect x="12" y="7" width="24" height="16" rx="3" fill="#FAEDCD"/>
+<path d="M14 10L24 17L34 10" fill="none" strokeWidth={sw(2.6)}/>
 
     </svg>
   );

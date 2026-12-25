@@ -19,9 +19,9 @@ export const LayersIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 8 L40 16 L24 24 L8 16 Z" fill="#264653"/>
-<path d="M8 24 L24 32 L40 24"/>
-<path d="M8 32 L24 40 L40 32"/>
+<path d="M6 23L24 13L42 23L24 33Z" fill="#E9C46A"/>
+<path d="M6 14L24 6L42 14L24 23Z" fill="#2A9D8F"/>
+<path d="M7 32L24 41L41 32" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

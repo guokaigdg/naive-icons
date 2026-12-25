@@ -19,10 +19,12 @@ export const ScrewdriverIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="16" y="6" width="12" height="14" rx="4" fill="#E76F51"/>
-<rect x="20" y="20" width="4" height="16" fill="#264653"/>
-<path d="M19 36 L25 36 L24 42 L20 42 Z" fill="#E9C46A"/>
-<path d="M18 11 L26 11" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
+<g transform="rotate(42 24 24)">
+<path d="M24 9V25" fill="none" strokeWidth={sw(5)}/>
+<path d="M19 11L21 5H27L29 11L24 16Z" fill="#264653"/>
+<rect x="16" y="22" width="16" height="20" rx="6" fill="#E9C46A"/>
+<path d="M24 28V36" fill="none" stroke="#8B5E3C" strokeWidth={sw(3)}/>
+</g>
 
     </svg>
   );

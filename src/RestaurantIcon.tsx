@@ -19,11 +19,8 @@ export const RestaurantIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M13 8 L13 16 C13 20 19 20 19 16 L19 8" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
-<path d="M16 8 L16 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4)} fill="none"/>
-<path d="M10 8 L10 14 M22 8 L22 14" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<path d="M31 8 L31 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
-<path d="M31 8 C37 12 37 22 31 24 Z" fill="#E9C46A"/>
+<rect x="8" y="7" width="32" height="34" rx="8" fill="#E76F51"/>
+<path d="M14 14V21Q18 25 22 21V14M18 14V34M31 34V14Q25 21 31 26" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

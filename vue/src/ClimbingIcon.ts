@@ -11,13 +11,14 @@ export const ClimbingIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M43 6 L43 43 L26 43 L29.5 37 L26.5 31 L30 25 L26.5 19 L29.5 13 L26.5 7.5 Z', fill: '#8B5E3C' }));
-      children.push(h('circle', { cx: '21', cy: '14', r: '3.6', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M20.5 19 L18.5 27', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M20.5 20 L26.5 16', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M20.5 22.5 L26.5 24', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M18.5 27 L25.5 30', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M18.5 27 L15.5 34 L17 39', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(24 24 24)' }, [
+          h('path', { d: 'M10 19C10 2 38 2 38 18Q38 24 32 34C26 44 10 40 10 28ZM17 19V28C17 34 23 35 26 30C29 25 31 21 31 18C31 11 17 11 17 19Z', fill: '#E9C46A' }),
+          h('rect', { x: '8', y: '17', width: '11', height: '12', rx: '3', fill: '#264653', 'stroke-width': sw(3) }),
+          h('path', { d: 'M12 22H15M12 26H15', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }),
+          h('path', { d: 'M25 28C18 34 27 44 39 35', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

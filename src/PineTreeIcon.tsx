@@ -19,8 +19,9 @@ export const PineTreeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 7 L33 19 L29 19 L37 30 L30 30 L30 38 L18 38 L18 30 L11 30 L19 19 L15 19 Z" fill="#588157"/>
-<rect x="21" y="38" width="6" height="5" fill="#8B5E3C" stroke="none"/>
+<rect x="19" y="30" width="10" height="12" rx="2" fill="#8B5E3C"/>
+<path d="M24 5L35 18H30L39 27L33 26L41 36Q24 39 7 36L15 26L10 27L19 17L14 18Z" fill="#588157"/>
+<path d="M18 31L22 27" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

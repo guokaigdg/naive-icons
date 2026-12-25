@@ -11,13 +11,15 @@ export const SecurityCameraIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M9 10 H17', stroke: '#264653', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M13 10 V16', stroke: '#264653', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('rect', { x: '13', y: '17', width: '26', height: '12', rx: '5', fill: '#264653', transform: 'rotate(12 26 23)' }));
-      children.push(h('circle', { cx: '36', cy: '26', r: '5.5', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '36', cy: '26', r: '3', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '36', cy: '26', r: '1.3', fill: '#264653', stroke: 'none' }));
-      children.push(h('circle', { cx: '19', cy: '21', r: '1.1', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M10 8H26M18 8V19', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(
+        h('g', { transform: 'rotate(22 24 21)' }, [
+          h('path', { d: 'M9 17H39V32H17Q9 32 9 24Z', fill: '#264653' }),
+          h('ellipse', { cx: '38', cy: '24', rx: '5.5', ry: '8', fill: '#2A9D8F', 'stroke-width': sw(3) }),
+          h('ellipse', { cx: '38', cy: '24', rx: '2.3', ry: '4', fill: '#FAEDCD', stroke: 'none' }),
+          h('path', { d: 'M6 14H41V18L12 20Z', fill: '#E76F51', 'stroke-width': sw(3) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,10 +19,10 @@ export const VinylIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="#264653"/>
-<circle cx="24" cy="24" r="11.5" fill="none" stroke="#8B5E3C" strokeWidth={sw(1.5)}/>
-<circle cx="24" cy="24" r="6.5" fill="#E9C46A"/>
-<circle cx="24" cy="24" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="24" cy="24" r="18" fill="#264653"/>
+<circle cx="24" cy="24" r="9" fill="#E76F51"/>
+<circle cx="24" cy="24" r="3" fill="#FAEDCD" stroke="none"/>
+<path d="M11 25Q11 16 18 12M37 23Q37 32 30 36" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

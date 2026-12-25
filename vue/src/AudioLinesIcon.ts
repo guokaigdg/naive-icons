@@ -11,7 +11,8 @@ export const AudioLinesIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 18 L10 30 M17 12 L17 36 M24 16 L24 32 M31 9 L31 39 M38 15 L38 33', stroke: '#2A9D8F', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('path', { d: 'M7 19V29M23 10V38M39 19V29', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M15 13V35M31 15V33', fill: 'none', stroke: '#264653', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

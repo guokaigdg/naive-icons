@@ -19,11 +19,10 @@ export const TrafficLightIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="14" y="6" width="20" height="34" rx="6" fill="#264653"/>
-<circle cx="24" cy="14" r="5" fill="#E76F51" stroke="none"/>
-<circle cx="24" cy="23" r="5" fill="#E9C46A" stroke="none"/>
-<circle cx="24" cy="32" r="5" fill="#588157" stroke="none"/>
-<path d="M24 40 L24 42" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
+<rect x="13" y="6" width="22" height="36" rx="6" fill="#264653"/>
+<circle cx="24" cy="13" r="5" fill="#E76F51" stroke="none"/>
+<circle cx="24" cy="24" r="4" fill="#E9C46A" stroke="none"/>
+<circle cx="24" cy="35" r="5" fill="#588157" stroke="none"/>
 
     </svg>
   );

@@ -19,10 +19,11 @@ export const BreadIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 32 C 8 22 15 18 24 18 C 33 18 40 22 40 32 L 40 34 C 40 40 8 40 8 34 Z" fill="#E9C46A"/>
-<path d="M16 24 C 18 28 16 32 18 36" stroke="#8B5E3C" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M24 22 C 26 27 24 32 26 38" stroke="#8B5E3C" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M32 24 C 34 28 32 32 34 36" stroke="#8B5E3C" strokeWidth={sw(2.5)} fill="none"/>
+<g transform="rotate(-43 24 24)">
+<path d="M4 24Q4 14 24 14Q44 14 44 24Q44 34 24 34Q4 34 4 24Z" fill="#E9C46A"/>
+<path d="M12 19Q16 21 17 25M21 17.5Q25 19 27 23M31 18Q35 20 36 23" fill="none" stroke="#8B5E3C" strokeWidth={sw(3)}/>
+<path d="M13 28Q17 30 22 30" fill="none" stroke="#FAEDCD" strokeWidth={sw(2.6)}/>
+</g>
 
     </svg>
   );

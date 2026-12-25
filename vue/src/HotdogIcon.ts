@@ -11,9 +11,13 @@ export const HotdogIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '10', y: '27', width: '28', height: '10', rx: '5', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '9', y: '17.5', width: '30', height: '12', rx: '6', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M14 22 L17.5 25 L21 22 L24.5 25 L28 22 L31.5 25 L34 22.5', stroke: '#FAEDCD', 'stroke-width': sw(2.4), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(-30 24 24)' }, [
+          h('rect', { x: '8', y: '14', width: '32', height: '20', rx: '10', fill: '#E9C46A' }),
+          h('rect', { x: '10', y: '18', width: '28', height: '12', rx: '6', fill: '#E76F51', 'stroke-width': sw(2.5) }),
+          h('path', { d: 'M13 24Q16 18 20 24Q24 30 28 24Q33 18 35 24', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(2.5) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

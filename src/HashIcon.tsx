@@ -19,10 +19,8 @@ export const HashIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M18 8 L14 40" stroke="#264653" strokeWidth={sw(4)} fill="none"/>
-<path d="M32 8 L28 40" stroke="#264653" strokeWidth={sw(4)} fill="none"/>
-<path d="M8 18 L40 18" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/>
-<path d="M8 30 L40 30" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/>
+<path d="M20 8L12 40M36 8L28 40" fill="none" strokeWidth={sw(4)}/>
+<path d="M10 18H41M7 30H38" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
 
     </svg>
   );

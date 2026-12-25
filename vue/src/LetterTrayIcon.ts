@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const LetterTrayIcon = defineComponent({
   name: 'LetterTrayIcon',
@@ -8,12 +8,11 @@ export const LetterTrayIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M7 20 L41 20 L37 33 L11 33 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M10 29 L38 29 L35 40 L13 40 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M13 24 L35 24', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M12 10H36L42 30H6Z', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '13', y: '19', width: '23', height: '13', rx: '2', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M7 26H18V31H30V26H41V39H7Z', fill: '#2A9D8F' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

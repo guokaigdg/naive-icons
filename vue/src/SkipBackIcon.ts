@@ -11,8 +11,12 @@ export const SkipBackIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M40 10 L40 38 L16 24 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M9 12 V36', stroke: '#E76F51', 'stroke-width': sw(3.5) }));
+      children.push(
+        h('g', { transform: 'translate(48 0) scale(-1 1)' }, [
+          h('path', { d: 'M10 10L30 24L10 38Z', fill: '#2A9D8F' }),
+          h('path', { d: 'M37 9V39', fill: 'none', 'stroke-width': sw(5) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

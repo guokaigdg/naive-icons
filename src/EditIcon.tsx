@@ -19,9 +19,9 @@ export const EditIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8.64 37.44 L8.64 31.68 L29.76 10.56 L37.44 18.24 L16.32 39.36 L10.56 39.36 Z" fill="#E9C46A"/>
-<path d="M29.76 10.56 L35.52 4.8 L41.28 10.56 L37.44 16.32" fill="#F4A6A4"/>
-<path d="M8.64 37.44 L14.4 37.44" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)}/>
+<path d="M20 11H11Q7 11 7 15V36Q7 41 12 41H33Q37 41 37 36V27" fill="none" strokeWidth={sw(4)}/>
+<path d="M16 31L18 22L34 6L42 14L26 30L16 32Z" fill="#E9C46A"/>
+<path d="M29 11L37 19M18 23L25 30" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

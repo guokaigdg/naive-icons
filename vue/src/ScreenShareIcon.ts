@@ -11,11 +11,9 @@ export const ScreenShareIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '5', y: '9', width: '38', height: '24', rx: '3', fill: '#264653' }));
-      children.push(h('rect', { x: '8.5', y: '12.5', width: '31', height: '17', rx: '1.5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M20 29 L20 17', stroke: '#E76F51', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M15 22 L20 16 L25 22', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M24 33 L24 41 M16 41 L32 41', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(h('rect', { x: '6', y: '9', width: '35', height: '25', rx: '5', fill: '#264653' }));
+      children.push(h('path', { d: 'M24 41V34M16 41H32', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M15 27Q17 21 30 21M26 16L32 21L26 26', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

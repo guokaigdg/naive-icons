@@ -10,14 +10,14 @@ export const CalculatorIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '13', y: '6', width: '22', height: '36', rx: '4', fill: '#E76F51' }));
-      children.push(h('rect', { x: '17', y: '10', width: '14', height: '8', rx: '2', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '20', cy: '25', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '28', cy: '25', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '20', cy: '31', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '28', cy: '31', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '20', cy: '37', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '28', cy: '37', r: '1.6', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('rect', { x: '10', y: '6', width: '28', height: '36', rx: '5', fill: '#264653' }));
+      children.push(h('rect', { x: '14', y: '10', width: '20', height: '10', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '16', cy: '26', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '26', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '32', cy: '26', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '16', cy: '34', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '34', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '32', cy: '34', r: '3', fill: '#E76F51', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,9 +19,9 @@ export const LoanIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="18" r="10" fill="#E9C46A"/>
-<path d="M24 13 L24 23 M21 17 L27 17" stroke="#8B5E3C" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M24 31 L24 41 M18 35 L24 41 L30 35" stroke="#E76F51" strokeWidth={sw(3.5)} fill="none"/>
+<path d="M6 28H14L21 24H30L31 28L41 25L42 30L28 40L6 35Z" fill="#2A9D8F"/>
+<circle cx="20" cy="14" r="8" fill="#E9C46A"/>
+<path d="M35 19V8M30 13L35 8L40 13" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

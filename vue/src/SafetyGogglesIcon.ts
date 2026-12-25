@@ -11,12 +11,9 @@ export const SafetyGogglesIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '18', width: '15', height: '13', rx: '4.5', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '26', y: '18', width: '15', height: '13', rx: '4.5', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M22 23 H26', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M7 20 H4.7 M41 20 H43.3', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M11 22.5 H15', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M30 22.5 H34', stroke: '#2A9D8F', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M8 24Q9 10 24 10Q40 10 41 24', fill: 'none', 'stroke-width': sw(5) }));
+      children.push(h('path', { d: 'M6 18H42V28Q37 42 28 32L24 26L20 32Q11 42 6 28Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M13 27L17 23M31 27L35 23', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

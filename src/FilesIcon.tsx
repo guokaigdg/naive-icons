@@ -19,11 +19,9 @@ export const FilesIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="8" width="24" height="30" rx="3" fill="#F4A6A4"/>
-<path d="M16 14 L16 42 L38 42 L38 22 L30 14 Z" fill="#FAEDCD"/>
-<path d="M30 14 L30 22 L38 22" fill="#E9C46A"/>
-<path d="M21 28 L33 28" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
-<path d="M21 34 L33 34" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
+<rect x="7" y="14" width="28" height="28" rx="4" fill="#E9C46A"/>
+<rect x="14" y="6" width="27" height="29" rx="4" fill="#FAEDCD"/>
+<path d="M21 23H33M21 16H30" fill="none" stroke="#264653" strokeWidth={sw(3)}/>
 
     </svg>
   );

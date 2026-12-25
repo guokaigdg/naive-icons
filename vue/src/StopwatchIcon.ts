@@ -11,10 +11,10 @@ export const StopwatchIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '20', y: '7', width: '8', height: '6', rx: '2', fill: '#264653' }));
-      children.push(h('path', { d: 'M32 17 L36 14', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '27', r: '12', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M24 19 L24 27 L30 31', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M24 7V12M19 7H29M35 17L39 13', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '24', cy: '26', r: '15', fill: '#2A9D8F' }));
+      children.push(h('circle', { cx: '24', cy: '26', r: '10', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 26L30 20', fill: 'none', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

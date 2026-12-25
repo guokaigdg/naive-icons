@@ -19,11 +19,9 @@ export const MessagesIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M6 14 L30 14 L30 30 L20 30 L16 36 L16 30 L6 30 Z" fill="#E76F51"/>
-<path d="M18 8 L42 8 L42 26 L34 26 L30 32 L30 26 L18 26 Z" fill="#FAEDCD"/>
-<circle cx="25" cy="17" r="1.8" fill="#2A2A2A" stroke="none"/>
-<circle cx="32" cy="17" r="1.8" fill="#2A2A2A" stroke="none"/>
-<circle cx="39" cy="17" r="1.8" fill="#2A2A2A" stroke="none"/>
+<rect x="6" y="9" width="26" height="19" rx="6" fill="#E9C46A"/>
+<path d="M14 19Q14 15 19 15H36Q42 15 42 22V32Q42 37 36 37H32V42L24 37H20Q14 37 14 32Z" fill="#2A9D8F"/>
+<path d="M22 23H34M22 29H29" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

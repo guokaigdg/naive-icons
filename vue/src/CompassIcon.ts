@@ -11,9 +11,11 @@ export const CompassIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#264653' }));
-      children.push(h('path', { d: 'M24 10 L29 24 L24 38 L19 24 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 10 L24 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M24 7V11M24 37V41M7 24H11M37 24H41', fill: 'none', 'stroke-width': sw(2.6) }));
+      children.push(h('path', { d: 'M14 14L29 19L19 29Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M34 34L19 29L29 19Z', fill: '#264653', stroke: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '2.3', fill: '#FFFFFF', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

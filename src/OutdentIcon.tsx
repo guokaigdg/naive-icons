@@ -19,8 +19,8 @@ export const OutdentIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M14 10 L38 10 M14 18 L38 18 M14 30 L38 30 M14 38 L38 38" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<path d="M16 18 L6 24 L16 30" stroke="#E76F51" strokeWidth={sw(3)} fill="none"/>
+<path d="M7 9H41M22 20H41M22 28H41M7 39H41" fill="none" strokeWidth={sw(4)}/>
+<path d="M15 17L8 24L15 31" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

@@ -19,8 +19,11 @@ export const ThumbsDownIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="10" width="7" height="17" rx="2" fill="#2A9D8F"/>
-<path d="M16 10 L16 25 L23 36 C 25 38.5 27.5 37 26.5 34 L 24.5 28 L 33 28 C 36.5 28 38 25.5 37 22.5 L 34 13 C 33.3 11 31.8 10 29.5 10 Z" fill="#E9C46A"/>
+<g transform="rotate(180 24 24)">
+<path d="M12 22Q22 17 22 7C27 3 32 9 29 18H38Q45 19 41 26Q44 31 39 34Q39 40 33 40H23L12 37Z" fill="#E9C46A"/>
+<path d="M35 26H41M34 33H39" fill="none" strokeWidth={sw(2.6)}/>
+<rect x="6" y="20" width="9" height="20" rx="3" fill="#2A9D8F"/>
+</g>
 
     </svg>
   );

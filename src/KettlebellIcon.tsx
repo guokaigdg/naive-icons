@@ -19,8 +19,9 @@ export const KettlebellIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M16 20 C16 12 19 8 24 8 C29 8 32 12 32 20" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
-<path d="M13 28 C13 22 17 19 24 19 C31 19 35 22 35 28 L35 35 C35 38 13 38 13 35 Z" fill="#264653"/>
+<path d="M15 18Q11 6 24 7Q37 6 33 18" fill="none" strokeWidth={sw(5)}/>
+<path d="M14 17Q24 14 34 17Q45 28 35 40H13Q3 29 14 17Z" fill="#2A9D8F"/>
+<circle cx="24" cy="28" r="6" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

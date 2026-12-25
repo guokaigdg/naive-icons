@@ -10,11 +10,9 @@ export const HomeIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 24 L24 8 L42 24', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M10 22 L10 40 L38 40 L38 22', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '20', y: '28', width: '8', height: '12', fill: '#264653' }));
-      children.push(h('circle', { cx: '16', cy: '30', r: '1.5', fill: '#2A2A2A' }));
-      children.push(h('circle', { cx: '32', cy: '30', r: '1.5', fill: '#2A2A2A' }));
+      children.push(h('path', { d: 'M10 40V21L24 10L38 21V40Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M6 22L24 6L42 22L38 26L24 15L10 26Z', fill: '#E76F51' }));
+      children.push(h('rect', { x: '20', y: '27', width: '8', height: '13', rx: '2', fill: '#264653', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

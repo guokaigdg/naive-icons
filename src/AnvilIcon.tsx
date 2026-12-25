@@ -19,8 +19,9 @@ export const AnvilIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 16 L40 16 L36 24 L30 24 L32 32 L16 32 L18 24 L12 24 Z" fill="#264653"/>
-<path d="M7 38 L41 38" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
+<path d="M6 14H18V11H41V20Q31 20 31 28Q31 32 39 33V38H13V33Q21 32 21 27V24Q10 24 6 14Z" fill="#264653"/>
+<path d="M20 17H36" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
+<path d="M13 33H39V39H13Z" fill="#FAEDCD"/>
 
     </svg>
   );

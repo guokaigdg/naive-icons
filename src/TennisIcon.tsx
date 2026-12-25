@@ -19,9 +19,8 @@ export const TennisIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="#588157"/>
-<path d="M8 18 C16 23 32 23 40 18" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M8 30 C16 25 32 25 40 30" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
+<circle cx="24" cy="24" r="17.5" fill="#588157"/>
+<path d="M9 22C24 24 24 14 22 9M26 39C24 24 34 24 39 26" fill="none" stroke="#FAEDCD" strokeWidth={sw(4)}/>
 
     </svg>
   );

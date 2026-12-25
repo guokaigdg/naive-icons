@@ -19,12 +19,9 @@ export const CrosshairIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="12" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
-<circle cx="24" cy="24" r="2.5" fill="#E76F51" stroke="none"/>
-<path d="M24 6 L24 12" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M24 36 L24 42" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M6 24 L12 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M36 24 L42 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
+<circle cx="24" cy="24" r="13" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
+<path d="M24 6V14M24 34V42M6 24H14M34 24H42" fill="none" strokeWidth={sw(4)}/>
+<circle cx="24" cy="24" r="4" fill="#E76F51" stroke="none"/>
 
     </svg>
   );

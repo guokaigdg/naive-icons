@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const TurnLeftIcon = defineComponent({
   name: 'TurnLeftIcon',
@@ -8,11 +8,9 @@ export const TurnLeftIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 40 L24 24 L12 24', stroke: '#264653', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M12 24 L18 18 M12 24 L18 30', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M6 19L20 7V14H27Q40 14 40 27V40H30V28Q30 23 25 23H20V31Z', fill: '#2A9D8F' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

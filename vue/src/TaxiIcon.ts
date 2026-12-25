@@ -11,14 +11,11 @@ export const TaxiIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 26 L12 26 L16 16 L32 16 L36 26 L42 26 L42 34 L6 34 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M18 25 L19 19 L29 19 L30 25 Z', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '19', y: '9', width: '10', height: '5', rx: '2', fill: '#264653' }));
-      children.push(h('circle', { cx: '15', cy: '34', r: '4.5', fill: '#264653' }));
-      children.push(h('circle', { cx: '33', cy: '34', r: '4.5', fill: '#264653' }));
-      children.push(h('circle', { cx: '15', cy: '34', r: '1.5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '33', cy: '34', r: '1.5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M8 30 L12 30 M15 30 L19 30 M22 30 L26 30 M29 30 L33 30 M36 30 L40 30', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M20 11V8H28V11', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M6 23L11 21L16 13H30L36 22Q42 22 42 28V34H6Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M18 16H22V23H14ZM25 16H29L33 23H25Z', fill: '#264653', stroke: 'none' }));
+      children.push(h('circle', { cx: '14', cy: '35', r: '4.5', fill: '#FAEDCD' }));
+      children.push(h('circle', { cx: '34', cy: '35', r: '4.5', fill: '#FAEDCD' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

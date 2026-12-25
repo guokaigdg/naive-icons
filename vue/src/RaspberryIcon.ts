@@ -11,18 +11,13 @@ export const RaspberryIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 27 C 14 18 18 13 24 13 C 30 13 34 18 34 27 C 34 34 30 38 24 38 C 18 38 14 34 14 27 Z', fill: '#F4A6A4' }));
-      children.push(h('ellipse', { cx: '19.5', cy: '11.5', rx: '4.4', ry: '2.6', transform: 'rotate(30 19.5 11.5)', fill: '#588157', 'stroke-width': sw(2) }));
-      children.push(h('ellipse', { cx: '28.5', cy: '11.5', rx: '4.4', ry: '2.6', transform: 'rotate(-30 28.5 11.5)', fill: '#588157', 'stroke-width': sw(2) }));
-      children.push(h('path', { d: 'M24 13 L24 8', stroke: '#588157', 'stroke-width': sw(2.6) }));
-      children.push(h('circle', { cx: '19', cy: '22', r: '1.6', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '20.5', r: '1.6', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('circle', { cx: '29', cy: '22', r: '1.6', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('circle', { cx: '17.5', cy: '28.5', r: '1.6', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('circle', { cx: '23', cy: '27', r: '1.6', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('circle', { cx: '30.5', cy: '28.5', r: '1.6', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('circle', { cx: '20', cy: '34', r: '1.6', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('circle', { cx: '28', cy: '34', r: '1.6', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 6L30 11L39 10L34 18H14L8 11L19 13Z', fill: '#588157', stroke: 'none' }));
+      children.push(h('circle', { cx: '15', cy: '19', r: '5', fill: '#E76F51', 'stroke-width': sw(2.5) }));
+      children.push(h('circle', { cx: '24', cy: '18', r: '5', fill: '#E76F51', 'stroke-width': sw(2.5) }));
+      children.push(h('circle', { cx: '33', cy: '19', r: '5', fill: '#E76F51', 'stroke-width': sw(2.5) }));
+      children.push(h('circle', { cx: '20', cy: '27', r: '5', fill: '#E76F51', 'stroke-width': sw(2.5) }));
+      children.push(h('circle', { cx: '30', cy: '27', r: '5', fill: '#E76F51', 'stroke-width': sw(2.5) }));
+      children.push(h('circle', { cx: '24', cy: '35', r: '5', fill: '#E76F51', 'stroke-width': sw(2.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

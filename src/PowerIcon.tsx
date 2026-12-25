@@ -19,7 +19,8 @@ export const PowerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M16 17 A12 12 0 1 0 32 17" stroke="#E76F51" strokeWidth={sw(4.5)} fill="none"/><path d="M24 8 L24 22" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)} fill="none"/>
+<path d="M15 11C1 21 10 41 24 41C38 41 47 21 33 11" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
+<path d="M24 6V24" fill="none" stroke="#E76F51" strokeWidth={sw(5)}/>
 
     </svg>
   );

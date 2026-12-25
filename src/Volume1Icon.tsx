@@ -19,8 +19,8 @@ export const Volume1Icon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 18 L16 18 L26 10 L26 38 L16 30 L8 30 Z" fill="#264653"/>
-<path d="M32 17 C37 21 37 27 32 31" fill="none" stroke="#E9C46A" strokeWidth={sw(4)}/>
+<path d="M7 18H15L26 9V39L15 30H7Z" fill="#E9C46A"/>
+<path d="M32 18Q37 24 32 30" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

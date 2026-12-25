@@ -11,11 +11,12 @@ export const ScannerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '23', width: '36', height: '13', rx: '3', fill: '#264653' }));
-      children.push(h('rect', { x: '10', y: '11', width: '28', height: '9', rx: '2', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M14 7 L34 7', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M11 29 L37 29', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('circle', { cx: '35', cy: '33', r: '2', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M12 18L14 7H34L36 18Z', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '6', y: '16', width: '36', height: '17', rx: '5', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M11 26H37', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M15 26H33L36 41H12Z', fill: '#FFFFFF' }));
+      children.push(h('path', { d: 'M20 31H26M19 36H30', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '35', cy: '21', r: '2', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

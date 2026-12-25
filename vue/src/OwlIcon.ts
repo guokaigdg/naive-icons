@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const OwlIcon = defineComponent({
   name: 'OwlIcon',
@@ -8,21 +8,14 @@ export const OwlIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12.92 14.77 L15.69 6.46 L21.23 12.92 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M35.08 14.77 L32.31 6.46 L26.77 12.92 Z', fill: '#264653' }));
-      children.push(h('ellipse', { cx: '24', cy: '26.77', rx: '13.85', ry: '14.77', fill: '#264653' }));
-      children.push(h('circle', { cx: '18.46', cy: '22.15', r: '5.54', fill: '#FFFFFF' }));
-      children.push(h('circle', { cx: '29.54', cy: '22.15', r: '5.54', fill: '#FFFFFF' }));
-      children.push(h('circle', { cx: '18.46', cy: '23.08', r: '2.31', fill: '#2A2A2A' }));
-      children.push(h('circle', { cx: '29.54', cy: '23.08', r: '2.31', fill: '#2A2A2A' }));
-      children.push(h('path', { d: 'M21.69 27.69 L26.31 27.69 L24 31.38 Z', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M17.54 36 Q 20.31 37.85 23.08 36', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
-      children.push(h('path', { d: 'M24.92 36 Q 27.69 37.85 30.46 36', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(1.8) }));
-      children.push(h('ellipse', { cx: '18.46', cy: '41.54', rx: '3.6', ry: '2', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '29.54', cy: '41.54', rx: '3.6', ry: '2', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M9 10L24 15L39 10L38 29Q37 39 24 39Q10 39 10 29Z', fill: '#264653' }));
+      children.push(h('circle', { cx: '17', cy: '23', r: '7', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('circle', { cx: '31', cy: '23', r: '7', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('circle', { cx: '17', cy: '23', r: '3', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '31', cy: '23', r: '3', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 34L20 29H28Z', fill: '#E76F51', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

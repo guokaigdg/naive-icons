@@ -19,12 +19,12 @@ export const WheelchairIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="30" cy="30" r="8.5" fill="#264653"/>
-<circle cx="30" cy="30" r="2.6" fill="#FAEDCD" stroke="none"/>
-<path d="M30 23.5v3.5M25 30h3.5M30 35.5v3" stroke="#FAEDCD" strokeWidth={sw(2)}/>
-<path d="M16 10v13h12" stroke="#2A9D8F" strokeWidth={sw(4.2)}/>
-<path d="M16 23v12" stroke="#2A9D8F" strokeWidth={sw(3.4)}/>
-<circle cx="16" cy="38" r="3.4" fill="#264653"/>
+<path d="M7 7H13L16 24H33L38 36H42" fill="none" strokeWidth={sw(4)}/>
+<circle cx="17" cy="30" r="11" fill="#2A9D8F"/>
+<circle cx="17" cy="30" r="6.6" fill="#FAEDCD" stroke="none"/>
+<circle cx="17" cy="30" r="2.3" fill="#2A2A2A" stroke="none"/>
+<circle cx="34" cy="37" r="4" fill="#E76F51" strokeWidth={sw(2.6)}/>
+<path d="M15 17H28V23" fill="none" strokeWidth={sw(3.5)}/>
 
     </svg>
   );

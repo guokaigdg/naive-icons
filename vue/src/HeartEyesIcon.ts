@@ -11,10 +11,9 @@ export const HeartEyesIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M15 17 C13 15 10 17 12 20 L15 23 L18 20 C20 17 17 15 15 17 Z', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M33 17 C31 15 28 17 30 20 L33 23 L36 20 C38 17 35 15 33 17 Z', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M15 30 C19 36 29 36 33 30', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M16 26Q6 18 12 15Q14 13 17 16Q21 12 23 16Q25 20 16 26M31 26Q22 18 28 15Q30 13 32 16Q36 12 38 16Q40 20 31 26Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M18 30Q24 37 30 29', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

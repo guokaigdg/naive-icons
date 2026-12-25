@@ -11,8 +11,9 @@ export const StrikethroughIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M31 14 C28 9 18 10 18 16 C18 21 30 23 30 29 C30 35 19 36 16 31', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M12 24 L36 24', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M9 20C21 15 22 22 21 27V35M21 26C4 23 5 42 21 33', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M28 10V35M28 24C44 9 44 44 28 33', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M6 27L42 23', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

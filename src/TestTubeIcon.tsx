@@ -19,10 +19,13 @@ export const TestTubeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<g transform="rotate(-18 24 24)">
-<path d="M18 7 V32.5 C 18 37 30 37 30 32.5 V7 Z" fill="#FAEDCD"/>
-<path d="M19.8 20 V31.8 C 19.8 34.9 28.2 34.9 28.2 31.8 V20 Z" fill="#2A9D8F" stroke="none"/>
-<rect x="16.5" y="5" width="15" height="4.5" rx="2" fill="#264653"/>
+<g transform="translate(0 1)">
+<g transform="rotate(31 24 24)">
+<path d="M15 8H33L31 31Q31 41 24 41Q17 41 17 31Z" fill="#FAEDCD"/>
+<path d="M18 22Q24 25 30 21L29 31Q29 39 24 39Q19 39 19 31Z" fill="#2A9D8F" stroke="none"/>
+<path d="M12 8H36" fill="none" strokeWidth={sw(4)}/>
+<circle cx="23" cy="30" r="3" fill="#FAEDCD" stroke="none"/>
+</g>
 </g>
 
     </svg>

@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const ThumbsUpIcon = defineComponent({
   name: 'ThumbsUpIcon',
@@ -8,10 +8,12 @@ export const ThumbsUpIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '21', width: '7', height: '17', rx: '2', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M16 38 L 16 23 L 23 12 C 25 9.5 27.5 11 26.5 14 L 24.5 20 L 33 20 C 36.5 20 38 22.5 37 25.5 L 34 35 C 33.3 37 31.8 38 29.5 38 Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M12 22Q22 17 22 7C27 3 32 9 29 18H38Q45 19 41 26Q44 31 39 34Q39 40 33 40H23L12 37Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M35 26H41M34 33H39', fill: 'none', 'stroke-width': sw(2.6) }));
+      children.push(h('rect', { x: '6', y: '20', width: '9', height: '20', rx: '3', fill: '#2A9D8F' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

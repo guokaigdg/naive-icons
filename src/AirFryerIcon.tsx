@@ -19,10 +19,10 @@ export const AirFryerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="12" y="8" width="24" height="34" rx="6" fill="#264653"/>
-<rect x="17" y="14" width="14" height="9" rx="2" fill="#E9C46A" stroke="none"/>
-<rect x="16" y="28" width="16" height="10" rx="2" fill="#E76F51"/>
-<path d="M21 33 H27" stroke="#FAEDCD" strokeWidth={sw(2)}/>
+<path d="M10 35V19Q10 6 24 7Q38 6 38 19V35Q38 41 32 41H16Q10 41 10 35Z" fill="#264653"/>
+<rect x="13" y="25" width="22" height="12" rx="3" fill="#2A9D8F" stroke="none"/>
+<circle cx="24" cy="16" r="6" fill="#FAEDCD" stroke="none"/>
+<path d="M24 25V32" fill="none" stroke="#264653" strokeWidth={sw(5)}/>
 
     </svg>
   );

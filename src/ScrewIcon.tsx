@@ -19,13 +19,14 @@ export const ScrewIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="19.5" y="15" width="9" height="18" fill="#264653"/>
-<path d="M19.5 19 H16 M28.5 19 H32 M19.5 24 H16 M28.5 24 H32 M19.5 29 H16 M28.5 29 H32" stroke="#264653" strokeWidth={sw(2.4)} fill="none"/>
-<path d="M19.5 33 H28.5 L24 41 Z" fill="#264653"/>
-<rect x="13.5" y="5.5" width="21" height="8" rx="3" fill="#E76F51"/>
-<path d="M17.5 9.5 H30.5" stroke="#264653" strokeWidth={sw(2.4)} fill="none"/>
-<path d="M24 6.5 V12.5" stroke="#264653" strokeWidth={sw(2.4)} fill="none"/>
-<path d="M22.8 17 V31" stroke="#FAEDCD" strokeWidth={sw(1.6)} fill="none"/>
+<g transform="translate(0 2)">
+<g transform="rotate(29 24 24)">
+<rect x="11" y="7" width="26" height="9" rx="3" fill="#2A9D8F"/>
+<path d="M18 17V34L24 41L30 34V17Z" fill="#264653"/>
+<path d="M19 24L29 21M19 30L29 27M22 35L28 33" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M24 10V15" fill="none" strokeWidth={sw(3)}/>
+</g>
+</g>
 
     </svg>
   );

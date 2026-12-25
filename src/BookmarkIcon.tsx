@@ -19,8 +19,8 @@ export const BookmarkIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M12 6 L36 6 L36 42 L24 32 L12 42 Z" fill="#E76F51"/>
-<path d="M20 16 L28 16" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)}/>
+<path d="M11 9Q11 6 15 6H33Q37 6 37 9V41L24 33L11 41Z" fill="#2A9D8F"/>
+<path d="M14 16H23" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

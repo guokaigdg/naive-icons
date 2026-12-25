@@ -19,10 +19,10 @@ export const LabelMakerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="17" width="26" height="15" rx="4" fill="#264653"/>
-<rect x="11" y="22" width="16" height="5" rx="2" fill="#FAEDCD" stroke="none"/>
-<path d="M32 19 L42 17 L42 31 L32 29 Z" fill="#E9C46A"/>
-<path d="M35 23 L39 23 M35 26 L39 26" stroke="#264653" strokeWidth={sw(2)} fill="none"/>
+<path d="M6 13Q6 9 12 9H25Q32 10 31 16L29 25H24L26 39H12L11 26Q6 25 6 20Z" fill="#E9C46A"/>
+<path d="M28 14H41Q38 23 42 28H31Q27 26 28 14Z" fill="#FAEDCD" strokeWidth={sw(2.7)}/>
+<rect x="11" y="14" width="11" height="7" rx="2" fill="#264653" strokeWidth={sw(2.4)}/>
+<path d="M32 19H36M33 23H36M16 30H20" fill="none" strokeWidth={sw(2.4)}/>
 
     </svg>
   );

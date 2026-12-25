@@ -19,9 +19,8 @@ export const PlusIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="#E9C46A"/>
-<path d="M24 15 L 24 33" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)}/>
-<path d="M15 24 L 33 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)}/>
+<circle cx="24" cy="24" r="18" fill="#2A9D8F"/>
+<path d="M14 24H34M24 14V34" fill="none" stroke="#FAEDCD" strokeWidth={sw(5)}/>
 
     </svg>
   );

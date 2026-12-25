@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const HotAirBalloonIcon = defineComponent({
   name: 'HotAirBalloonIcon',
@@ -8,13 +8,11 @@ export const HotAirBalloonIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 5 C 13 5 9 13 10 20 C 11 27 17.5 30.5 20 34 H28 C 30.5 30.5 37 27 38 20 C 39 13 35 5 24 5 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M20.5 5.5 C 18.5 13 18.5 27 21.5 34 H26.5 C 29.5 27 29.5 13 27.5 5.5 Z', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M20.5 34 L20.5 38 M27.5 34 L27.5 38', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.2), fill: 'none' }));
-      children.push(h('rect', { x: '20', y: '38', width: '8', height: '4.5', rx: '1', fill: '#8B5E3C' }));
+      children.push(h('path', { d: 'M19 33C1 21 8 6 24 6C40 6 47 21 29 33Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M22 30C15 13 20 8 24 8C28 8 34 13 26 30Z', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('rect', { x: '18', y: '31', width: '12', height: '11', rx: '2', fill: '#8B5E3C' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

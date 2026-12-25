@@ -11,10 +11,10 @@ export const SeedlingIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 42 L24 25', stroke: '#588157', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M24 25 C 16 25 12 19 13 12 C 20 12 24 17 24 25 Z', fill: '#588157' }));
-      children.push(h('path', { d: 'M24 27 C 32 27 37 22 37 15 C 30 15 25 20 24 27 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M10 42 L38 42', stroke: '#8B5E3C', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('path', { d: 'M12 37Q16 29 24 35Q32 29 36 37Q25 47 12 37Z', fill: '#8B5E3C' }));
+      children.push(h('path', { d: 'M24 35V20', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M24 26Q9 27 7 14Q21 12 24 26Z', fill: '#588157' }));
+      children.push(h('path', { d: 'M24 20Q23 6 40 6Q40 20 24 20Z', fill: '#588157' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

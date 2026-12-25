@@ -11,8 +11,8 @@ export const StopCircleIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('rect', { x: '16.5', y: '16.5', width: '15', height: '15', rx: '2', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4.5) }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: 'none', 'stroke-width': sw(3.5) }));
+      children.push(h('rect', { x: '16', y: '16', width: '16', height: '16', rx: '3', fill: '#E76F51' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

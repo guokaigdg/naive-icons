@@ -19,11 +19,10 @@ export const DrumIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M9 13 V30 C 9 36 39 36 39 30 V13" fill="#E76F51"/>
-<ellipse cx="24" cy="13" rx="15" ry="5.5" fill="#FAEDCD"/>
-<path d="M12 19.5 L17 22.5 L12 25.5" stroke="#FAEDCD" strokeWidth={sw(2.2)} fill="none"/>
-<path d="M36 19.5 L31 22.5 L36 25.5" stroke="#FAEDCD" strokeWidth={sw(2.2)} fill="none"/>
-<path d="M10 31 C 14 34.5 34 34.5 38 31" stroke="#E9C46A" strokeWidth={sw(2.2)} fill="none"/>
+<path d="M8 16H40V34Q24 44 8 34Z" fill="#E76F51"/>
+<ellipse cx="24" cy="16" rx="16" ry="6" fill="#E9C46A"/>
+<path d="M8 22L16 35L24 23L32 35L40 22" fill="none" strokeWidth={sw(3)}/>
+<path d="M10 7L22 15M38 7L29 16" fill="none" stroke="#8B5E3C" strokeWidth={sw(3)}/>
 
     </svg>
   );

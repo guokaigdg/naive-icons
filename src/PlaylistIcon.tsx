@@ -19,9 +19,9 @@ export const PlaylistIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 13 L28 13 M8 21 L28 21 M8 29 L22 29" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<circle cx="34" cy="34" r="4" fill="#E76F51"/>
-<path d="M38 34 L38 22 L43 24" stroke="#E76F51" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M8 9H37M8 18H24M8 27H19" fill="none" stroke="#264653" strokeWidth={sw(3)}/>
+<path d="M33 8V32M33 9L41 15" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
+<ellipse cx="28" cy="35" rx="7" ry="5" fill="#E76F51"/>
 
     </svg>
   );

@@ -19,11 +19,10 @@ export const SunsetIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 12.5 L24 6.8" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.8)}/>
-<path d="M11.4 19.6 L7.4 15.6" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.8)}/>
-<path d="M36.6 19.6 L40.6 15.6" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.8)}/>
-<circle cx="24" cy="29" r="9.5" fill="#E9C46A"/>
-<path d="M6 36.5 Q 11 33 16 36.5 T 26 36.5 T 36 36.5 T 42 36.5 L 42 41 L 6 41 Z" fill="#2A9D8F"/>
+<path d="M10 28A14 14 0 0 1 38 28Z" fill="#E76F51"/>
+<path d="M6 28H42" fill="none" strokeWidth={sw(4)}/>
+<path d="M24 6V9M7 12L10 15M38 15L41 12" fill="none" stroke="#E9C46A" strokeWidth={sw(3)}/>
+<path d="M13 35H35M19 41H29" fill="none" stroke="#2A9D8F" strokeWidth={sw(3.5)}/>
 
     </svg>
   );

@@ -19,10 +19,11 @@ export const CodeReviewIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="9" width="34" height="30" rx="4" fill="#FAEDCD"/>
-<path d="M13 17 H27 M13 23 H22 M13 29 H25" strokeWidth={sw(2.2)} fill="none"/>
-<circle cx="34" cy="30" r="6" fill="#2A9D8F"/>
-<path d="M31 30 L33.5 32.5 L38 27.5" stroke="#FFFFFF" strokeWidth={sw(2.4)} fill="none"/>
+<rect x="8" y="8" width="31" height="26" rx="4" fill="#FAEDCD"/>
+<path d="M16 15L11 19L16 23M24 15L29 19L24 23" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
+<path d="M36 35L41 40" fill="none" strokeWidth={sw(5)}/>
+<circle cx="30" cy="29" r="9" fill="#E9C46A"/>
+<path d="M27 30L32 26" fill="none" stroke="#264653" strokeWidth={sw(3)}/>
 
     </svg>
   );

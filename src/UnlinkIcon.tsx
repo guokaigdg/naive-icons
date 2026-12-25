@@ -19,9 +19,10 @@ export const UnlinkIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<g transform="rotate(45 24 24)">
-<rect x="6" y="17" width="14" height="14" rx="7" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<rect x="28" y="17" width="14" height="14" rx="7" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/></g>
+<g transform="rotate(-36 24 24)">
+<path d="M17 16H12C1 16 1 32 12 32H17M31 16H36C47 16 47 32 36 32H31" fill="none" stroke="#264653" strokeWidth={sw(5)}/>
+<path d="M20 7L24 16M24 32L28 41" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
+</g>
 
     </svg>
   );

@@ -19,11 +19,10 @@ export const FlaskIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M18 6 L30 6 L30 14 L38 36 C 39 40 36 42 32 42 L16 42 C 12 42 9 40 10 36 L18 14 Z" fill="#FAEDCD"/>
-<path d="M13 30 L35 30 L38 36 C 39 40 36 42 32 42 L16 42 C 12 42 9 40 10 36 Z" fill="#2A9D8F" stroke="none"/>
-<circle cx="20" cy="36" r="2" fill="#FAEDCD" stroke="none"/>
-<circle cx="27" cy="38" r="1.5" fill="#FAEDCD" stroke="none"/>
-<path d="M20 10 L28 10" stroke="#8B5E3C" strokeWidth={sw(2)} fill="none"/>
+<path d="M18 9H30V19L41 36Q43 40 37 41H11Q5 40 7 36L18 19Z" fill="#2A9D8F"/>
+<path d="M20 11H28V20L32 26Q22 23 15 28L20 19Z" fill="#FAEDCD" stroke="none"/>
+<path d="M15 8H33" fill="none" strokeWidth={sw(4)}/>
+<path d="M14 35H20M16 30H20" fill="none" stroke="#FFFFFF" strokeWidth={sw(2.6)}/>
 
     </svg>
   );

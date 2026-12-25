@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const FriedEggIcon = defineComponent({
   name: 'FriedEggIcon',
@@ -8,10 +8,13 @@ export const FriedEggIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 26 C10 19 16 17 20 19 C22 13 30 12 33 17 C39 17 41 23 37 28 C40 33 36 39 30 38 C27 42 19 42 17 37 C11 37 9 32 10 26 Z', fill: '#FFFFFF' }));
-      children.push(h('circle', { cx: '25', cy: '28', r: '7', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M32 16L41 7', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(6) }));
+      children.push(h('circle', { cx: '20', cy: '27', r: '15', fill: '#264653' }));
+      children.push(h('path', { d: 'M10 29Q7 23 14 22Q17 14 23 17Q31 16 31 24Q35 30 27 33Q24 40 17 36Q10 37 10 29Z', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('circle', { cx: '21', cy: '26', r: '6', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

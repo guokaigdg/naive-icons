@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const FileZipIcon = defineComponent({
   name: 'FileZipIcon',
@@ -8,13 +8,14 @@ export const FileZipIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 6 L12 42 L36 42 L36 18 L24 6 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M24 6 L24 18 L36 18', fill: '#F4A6A4' }));
-      children.push(h('rect', { x: '21', y: '21', width: '6', height: '5', rx: '1', fill: '#264653', stroke: 'none' }));
-      children.push(h('rect', { x: '21', y: '28.5', width: '6', height: '5', rx: '1', fill: '#264653', stroke: 'none' }));
-      children.push(h('rect', { x: '21', y: '36', width: '6', height: '4', rx: '1', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M10 9Q10 6 14 6H28L39 17V39Q39 42 35 42H14Q10 42 10 38Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M28 6V17H39Z', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '15', y: '14', width: '14', height: '4', rx: '1', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M22 18V30M18 22H26M18 26H26', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '22', cy: '33', r: '4', fill: '#E76F51' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

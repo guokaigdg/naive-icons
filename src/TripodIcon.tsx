@@ -19,11 +19,10 @@ export const TripodIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="16" y="7" width="16" height="11" rx="3" fill="#264653"/>
-<circle cx="24" cy="12.5" r="3.2" fill="#FAEDCD" stroke="none"/>
-<path d="M24 18 L24 27" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M24 27 L12 41 M24 27 L36 41 M24 27 L24 42" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M18 38 L24 41 L30 38" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<path d="M24 19L11 40M24 20L37 40M24 21V41" fill="none" strokeWidth={sw(4)}/>
+<rect x="10" y="9" width="28" height="14" rx="5" fill="#E9C46A"/>
+<circle cx="24" cy="16" r="8" fill="#264653"/>
+<circle cx="24" cy="16" r="3" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

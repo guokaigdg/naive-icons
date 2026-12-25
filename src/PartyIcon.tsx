@@ -19,14 +19,13 @@ export const PartyIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 6 L33 18 L15 18 Z" fill="#E76F51"/>
-<circle cx="24" cy="28" r="12" fill="#E9C46A"/>
-<circle cx="20" cy="27" r="1.8" fill="#2A2A2A" stroke="none"/>
-<circle cx="28" cy="27" r="1.8" fill="#2A2A2A" stroke="none"/>
-<path d="M20 32 C22 35 26 35 28 32" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="9" cy="20" r="1.5" fill="#2A9D8F" stroke="none"/>
-<circle cx="39" cy="16" r="1.5" fill="#E76F51" stroke="none"/>
-<circle cx="38" cy="28" r="1.5" fill="#2A9D8F" stroke="none"/>
+<circle cx="21" cy="26" r="15.5" fill="#E9C46A"/>
+<path d="M10 26Q11 21 16 23M21 21Q22 16 27 18" fill="none" strokeWidth={sw(3)}/>
+<circle cx="26" cy="29" r="2.5" fill="none" strokeWidth={sw(3)}/>
+<circle cx="17" cy="31" r="3.5" fill="#F4A6A4" stroke="none"/>
+<path d="M28 28L37 24Q44 20 39 16" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
+<path d="M9 10L6 7M32 9L34 5" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
+<path d="M39 32L43 34" fill="none" stroke="#E9C46A" strokeWidth={sw(4)}/>
 
     </svg>
   );

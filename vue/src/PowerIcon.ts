@@ -11,8 +11,8 @@ export const PowerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M16 17 A12 12 0 1 0 32 17', stroke: '#E76F51', 'stroke-width': sw(4.5), fill: 'none' }));
-      children.push(h('path', { d: 'M24 8 L24 22', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5), fill: 'none' }));
+      children.push(h('path', { d: 'M15 11C1 21 10 41 24 41C38 41 47 21 33 11', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(5) }));
+      children.push(h('path', { d: 'M24 6V24', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

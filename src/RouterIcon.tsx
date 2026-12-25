@@ -19,11 +19,12 @@ export const RouterIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="26" width="32" height="14" rx="3" fill="#264653"/>
-<path d="M14 26 L10 12 M34 26 L38 12" stroke={props.color ?? '#2A2A2A'} fill="none"/>
-<circle cx="16" cy="33" r="2" fill="#E9C46A" stroke="none"/>
-<circle cx="24" cy="33" r="2" fill="#2A9D8F" stroke="none"/>
-<circle cx="32" cy="33" r="2" fill="#E76F51" stroke="none"/>
+<path d="M12 10V25M36 10V25" fill="none" strokeWidth={sw(4)}/>
+<rect x="6" y="22" width="34" height="16" rx="5" fill="#264653"/>
+<circle cx="13" cy="30" r="2" fill="#E9C46A" stroke="none"/>
+<circle cx="20" cy="30" r="2" fill="#E9C46A" stroke="none"/>
+<path d="M28 30H34" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M18 14Q24 8 30 14M22 18Q24 16 26 18" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
 
     </svg>
   );

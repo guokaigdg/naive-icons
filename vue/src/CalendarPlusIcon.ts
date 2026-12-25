@@ -11,11 +11,11 @@ export const CalendarPlusIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '11', width: '32', height: '29', rx: '4', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M8 19 L40 19', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }));
-      children.push(h('rect', { x: '8', y: '11', width: '32', height: '8', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M16 7 L16 15 M32 7 L32 15', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M24 25 L24 35 M19 30 L29 30', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('rect', { x: '7', y: '10', width: '34', height: '31', rx: '5', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '9', y: '12', width: '30', height: '7', rx: '2', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M16 6V14M32 6V14', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M8 20H40', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M24 25V36M18 30H30', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

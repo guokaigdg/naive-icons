@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const PenguinIcon = defineComponent({
   name: 'PenguinIcon',
@@ -8,19 +8,17 @@ export const PenguinIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('ellipse', { cx: '24', cy: '25.83', rx: '11.89', ry: '15.54', fill: '#264653' }));
-      children.push(h('ellipse', { cx: '24', cy: '29.49', rx: '6.86', ry: '9.14', fill: '#FFFFFF' }));
-      children.push(h('circle', { cx: '19.43', cy: '19.43', r: '2.29', fill: '#FFFFFF' }));
-      children.push(h('circle', { cx: '28.57', cy: '19.43', r: '2.29', fill: '#FFFFFF' }));
-      children.push(h('circle', { cx: '19.43', cy: '20.34', r: '1.19', fill: '#2A2A2A' }));
-      children.push(h('circle', { cx: '28.57', cy: '20.34', r: '1.19', fill: '#2A2A2A' }));
-      children.push(h('path', { d: 'M21.26 23.09 L26.74 23.09 L24 26.29 Z', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M12.11 25.83 C 8.46 29.49 9.37 34.97 13.03 36.8', fill: 'none', stroke: props.color ?? '#2A2A2A' }));
-      children.push(h('path', { d: 'M35.89 25.83 C 39.54 29.49 38.63 34.97 34.97 36.8', fill: 'none', stroke: props.color ?? '#2A2A2A' }));
-      children.push(h('ellipse', { cx: '18.51', cy: '41.37', rx: '4.4', ry: '2.1', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '29.49', cy: '41.37', rx: '4.4', ry: '2.1', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M14 41L21 39M27 39L34 41', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M12 24C6 0 42 0 36 24Q43 28 42 34L35 31C34 43 14 43 13 31L6 34Q5 28 12 24Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M24 14C15 7 10 25 24 24C38 25 33 7 24 14Z', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('ellipse', { cx: '24', cy: '31.5', rx: '6.5', ry: '5.6', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('circle', { cx: '19.5', cy: '17', r: '1.7', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '28.5', cy: '17', r: '1.7', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M20 20Q24 17 28 20L24 23.3Z', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M13 25Q24 28 35 25M29.5 27L34 33', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

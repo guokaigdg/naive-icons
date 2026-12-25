@@ -11,9 +11,8 @@ export const CloseIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M17 17 L 31 31', stroke: '#E76F51', 'stroke-width': sw(4.5) }));
-      children.push(h('path', { d: 'M31 17 L 17 31', stroke: '#E76F51', 'stroke-width': sw(4.5) }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M17 17L31 31M17 31L31 17', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

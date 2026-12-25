@@ -19,8 +19,11 @@ export const SpoonIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<ellipse cx="24" cy="15" rx="7" ry="9" fill="#FAEDCD"/>
-<path d="M24 24 V40" strokeWidth={sw(3)}/>
+<g transform="rotate(29 24 24)">
+<path d="M24 21V41" fill="none" strokeWidth={sw(6)}/>
+<ellipse cx="24" cy="16" rx="9" ry="9" fill="#E9C46A"/>
+<path d="M18 16L20 13" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+</g>
 
     </svg>
   );

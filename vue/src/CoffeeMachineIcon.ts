@@ -11,11 +11,12 @@ export const CoffeeMachineIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '10', y: '6', width: '20', height: '26', rx: '3', fill: '#264653' }));
-      children.push(h('rect', { x: '14', y: '11', width: '12', height: '6', rx: '2', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M18 32 H28', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M15 35 H31 V38 C31 41 28 42 23 42 C18 42 15 40 15 36 Z', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M31 36 C35 36 35 41 31 41', fill: 'none' }));
+      children.push(h('path', { d: 'M8 12Q8 7 14 7H35Q40 7 40 12V18H17V34H40V41H8Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M28 19V23', fill: 'none', 'stroke-width': sw(3.5) }));
+      children.push(h('circle', { cx: '34', cy: '12.5', r: '2.3', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M14 12.5H21', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M35 26C44 23 43 32 35 32', fill: 'none', 'stroke-width': sw(2.6) }));
+      children.push(h('path', { d: 'M21 25H36Q37 35 29 35Q21 35 21 25Z', fill: '#E76F51', 'stroke-width': sw(2.8) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

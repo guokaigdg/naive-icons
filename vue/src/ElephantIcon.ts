@@ -11,12 +11,11 @@ export const ElephantIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '21', r: '10', fill: '#264653' }));
-      children.push(h('path', { d: 'M15 18 C8 16 6 24 12 28 C14 26 15 22 15 18 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M33 18 C40 16 42 24 36 28 C34 26 33 22 33 18 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M24 30 C24 36 22 40 28 41 C31 41 32 39 32 37', stroke: '#264653', 'stroke-width': sw(5), fill: 'none' }));
-      children.push(h('circle', { cx: '20', cy: '21', r: '1.4', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('circle', { cx: '28', cy: '21', r: '1.4', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('path', { d: 'M16 30C11 32 5 26 5 17L10 16Q11 23 14 22C13 11 21 6 30 11Q42 11 42 25L41 39H33L32 33H25L24 39H16Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M27 14C34 7 40 15 37 23Q36 29 30 29Q26 28 25 22Q24 17 27 14Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M29 16Q35 13 34 21Q33 26 30 25Q27 24 29 16Z', fill: '#F4A6A4', stroke: 'none' }));
+      children.push(h('circle', { cx: '19.5', cy: '18.5', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M11 10L14 7M6 10L5 7', fill: 'none', stroke: '#264653', 'stroke-width': sw(2.6) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

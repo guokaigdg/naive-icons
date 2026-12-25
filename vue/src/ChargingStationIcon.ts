@@ -11,10 +11,9 @@ export const ChargingStationIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '12', y: '8', width: '18', height: '30', rx: '3', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '16', y: '13', width: '10', height: '6', rx: '1', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 22 L20 28 H24 L21 34', stroke: '#E9C46A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M30 18 C38 18 38 30 34 32 C31 33.5 30 36 30 38', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('rect', { x: '8', y: '8', width: '25', height: '32', rx: '3', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M32 25Q36 24 36 30Q42 38 41 26L40 16L36 13M6 40H36', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M21 13L13 26H20L17 34L28 21H22Z', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

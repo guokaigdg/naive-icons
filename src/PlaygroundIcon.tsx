@@ -19,9 +19,9 @@ export const PlaygroundIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M7 40 V10 H41 V40" fill="none"/>
-<path d="M19 10 V30 M29 10 V30" strokeWidth={sw(2.5)}/>
-<rect x="17" y="30" width="14" height="4" rx="1" fill="#E76F51" stroke="none"/>
+<path d="M6 40L13 8H36L42 40M13 8L18 40" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<path d="M19 10L22 29M31 10L34 29" fill="none" strokeWidth={sw(3)}/>
+<rect x="18" y="27" width="19" height="7" rx="3" fill="#E76F51" strokeWidth={sw(3)} transform="rotate(-8 27 30)"/>
 
     </svg>
   );

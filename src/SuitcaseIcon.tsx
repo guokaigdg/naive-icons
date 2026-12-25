@@ -19,10 +19,9 @@ export const SuitcaseIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="15" width="34" height="27" rx="3" fill="#E76F51"/>
-<path d="M17 15 V12 C17 10 19 9 21 9 H27 C29 9 31 10 31 12 V15"/>
-<path d="M14 15 V42 M34 15 V42" stroke="#FAEDCD" strokeWidth={sw(2.5)}/>
-<rect x="20" y="24" width="8" height="6" rx="1" fill="#264653" stroke="none"/>
+<path d="M18 17V7H30V17M16 37V41M32 37V41" fill="none" strokeWidth={sw(4)}/>
+<rect x="10" y="15" width="28" height="23" rx="5" fill="#E76F51"/>
+<path d="M17 21V32M24 21V32M31 21V32" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

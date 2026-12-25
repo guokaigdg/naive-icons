@@ -19,10 +19,9 @@ export const VolcanoIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M5 41 L14 19 L20 25 L27 11 L43 41 Z" fill="#8B5E3C"/>
-<path d="M27 11 L32 17 L23 17 Z" fill="#E76F51" stroke="none"/>
-<circle cx="24" cy="7" r="2" fill="#FAEDCD" stroke="none"/>
-<circle cx="29" cy="5" r="1.6" fill="#FAEDCD" stroke="none"/>
+<path d="M19 16H28L42 39H6Z" fill="#E76F51"/>
+<path d="M16 21L21 28L27 23L31 26L29 17H19Z" fill="#E9C46A"/>
+<path d="M24 6V10M11 8L15 11M37 8L33 11" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

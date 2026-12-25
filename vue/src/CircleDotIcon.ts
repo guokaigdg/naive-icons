@@ -10,8 +10,8 @@ export const CircleDotIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '24', cy: '24', r: '6', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#FAEDCD' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '7', fill: '#E76F51' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,9 +19,8 @@ export const LinkIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<g transform="rotate(45 24 24)">
-<rect x="9" y="17" width="16" height="14" rx="7" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<rect x="23" y="17" width="16" height="14" rx="7" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/></g>
+<path d="M19 15H15C3 15 3 33 15 33H19M29 15H33C45 15 45 33 33 33H29" fill="none" stroke="#264653" strokeWidth={sw(4.5)}/>
+<path d="M16 24H32" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
 
     </svg>
   );

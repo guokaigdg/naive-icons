@@ -19,11 +19,9 @@ export const EggplantIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M22 14 C 17 17 13 21 12.5 27 C 12 34 17 39 24 39 C 31 39 36 34 35.5 27 C 35 21 31 17 26 14 Z" fill="#264653"/>
-<path d="M27 14 C 28.5 10 31 7.5 34 7" stroke="#588157" strokeWidth={sw(3)}/>
-<path d="M22 13 C 25 11.5 28.5 11.5 31.5 13.5 C 29 15.5 27 19 26 22 C 24.5 18.5 23.5 15.5 22 13 Z" fill="#588157"/>
-<path d="M17 26 C 19 22 23 20 27 20" stroke="#2A9D8F" strokeWidth={sw(2)} fill="none"/>
-<circle cx="20" cy="31" r="1.3" fill="#FAEDCD" stroke="none"/>
+<path d="M29 11C36 7 41 13 38 22C34 33 22 45 11 39C5 36 5 25 14 23Q25 21 29 11Z" fill="#264653"/>
+<path d="M23 13Q27 8 33 10L37 5L40 7L37 12Q42 14 41 22L34 18L30 23L29 16Z" fill="#588157" strokeWidth={sw(2.6)}/>
+<path d="M12 32Q12 28 18 27" fill="none" stroke="#FAEDCD" strokeWidth={sw(2.8)}/>
 
     </svg>
   );

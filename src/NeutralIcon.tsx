@@ -19,10 +19,10 @@ export const NeutralIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="16" fill="#E9C46A"/>
-<circle cx="18" cy="20" r="1.8" fill="#2A2A2A" stroke="none"/>
-<circle cx="30" cy="20" r="1.8" fill="#2A2A2A" stroke="none"/>
-<path d="M18 31 L30 31" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<circle cx="24" cy="24" r="18" fill="#E9C46A"/>
+<ellipse cx="16" cy="20" rx="2" ry="3" fill="#2A2A2A" stroke="none"/>
+<ellipse cx="32" cy="20" rx="2" ry="3" fill="#2A2A2A" stroke="none"/>
+<path d="M17 30H31" fill="none" strokeWidth={sw(4)}/>
 
     </svg>
   );

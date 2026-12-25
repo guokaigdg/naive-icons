@@ -11,11 +11,9 @@ export const BudgetIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '9', width: '34', height: '30', rx: '3', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M7 17 L41 17', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('ellipse', { cx: '24', cy: '26', rx: '9', ry: '3', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '24', cy: '31', rx: '9', ry: '3', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '24', cy: '36', rx: '9', ry: '3', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('rect', { x: '8', y: '9', width: '32', height: '32', rx: '5', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '10', y: '11', width: '28', height: '8', rx: '2', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('path', { d: 'M16 27H21M16 34H20M27 28H34M30 35V24', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

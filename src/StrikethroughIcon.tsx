@@ -19,8 +19,9 @@ export const StrikethroughIcon = forwardRef<SVGSVGElement, IconProps>((props, re
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M31 14 C28 9 18 10 18 16 C18 21 30 23 30 29 C30 35 19 36 16 31" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<path d="M12 24 L36 24" stroke="#E76F51" strokeWidth={sw(3)} fill="none"/>
+<path d="M9 20C21 15 22 22 21 27V35M21 26C4 23 5 42 21 33" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<path d="M28 10V35M28 24C44 9 44 44 28 33" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<path d="M6 27L42 23" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

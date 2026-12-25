@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const BracesIcon = defineComponent({
   name: 'BracesIcon',
@@ -8,10 +8,11 @@ export const BracesIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M18 9 C13 9 14 18 12 24 C14 30 13 39 18 39' }));
-      children.push(h('path', { d: 'M30 9 C35 9 34 18 36 24 C34 30 35 39 30 39' }));
+      children.push(h('path', { d: 'M19 7Q13 7 14 15Q15 19 7 24Q15 25 14 33Q13 41 19 41', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M29 7Q35 7 34 15Q33 19 41 24Q33 25 34 33Q35 41 29 41', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

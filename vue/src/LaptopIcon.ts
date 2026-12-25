@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const LaptopIcon = defineComponent({
   name: 'LaptopIcon',
@@ -8,11 +8,13 @@ export const LaptopIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '10', width: '32', height: '22', rx: '4', fill: '#264653' }));
-      children.push(h('rect', { x: '11', y: '13', width: '26', height: '16', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M6 34 L42 34 L39 40 L9 40 Z', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '9', y: '10', width: '30', height: '24', rx: '3', fill: '#264653' }));
+      children.push(h('rect', { x: '13', y: '14', width: '22', height: '16', rx: '1', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('path', { d: 'M9 33H39L42 39H6Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M20 23L24 27L30 20', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

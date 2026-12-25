@@ -19,8 +19,11 @@ export const SelectAllIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 8 L16 8 M8 8 L8 16 M40 8 L32 8 M40 8 L40 16 M8 40 L16 40 M8 40 L8 32 M40 40 L32 40 M40 40 L40 32" stroke="#E76F51" strokeWidth={sw(2.5)} fill="none"/>
-<rect x="16" y="16" width="16" height="16" rx="2" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M6 15V6H15M33 6H42V15M6 33V42H15M33 42H42V33" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<rect x="13" y="13" width="9" height="9" rx="2" fill="#2A9D8F" stroke="none"/>
+<rect x="26" y="13" width="9" height="9" rx="2" fill="#2A9D8F" stroke="none"/>
+<rect x="13" y="26" width="9" height="9" rx="2" fill="#2A9D8F" stroke="none"/>
+<rect x="26" y="26" width="9" height="9" rx="2" fill="#2A9D8F" stroke="none"/>
 
     </svg>
   );

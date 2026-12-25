@@ -19,11 +19,11 @@ export const CalendarPlusIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="11" width="32" height="29" rx="4" fill="#FAEDCD"/>
-<path d="M8 19 L40 19" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)}/>
-<rect x="8" y="11" width="32" height="8" fill="#E76F51"/>
-<path d="M16 7 L16 15 M32 7 L32 15" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)}/>
-<path d="M24 25 L24 35 M19 30 L29 30" stroke="#2A9D8F" strokeWidth={sw(4)} fill="none"/>
+<rect x="7" y="10" width="34" height="31" rx="5" fill="#FAEDCD"/>
+<rect x="9" y="12" width="30" height="7" rx="2" fill="#E76F51" stroke="none"/>
+<path d="M16 6V14M32 6V14" fill="none" strokeWidth={sw(4)}/>
+<path d="M8 20H40" fill="none" strokeWidth={sw(3)}/>
+<path d="M24 25V36M18 30H30" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

@@ -11,10 +11,11 @@ export const TimesheetIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '8', width: '21', height: '32', rx: '3', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M12 16 L23 16 M12 22 L23 22 M12 28 L22 28 M12 34 L19 34', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('circle', { cx: '32', cy: '31', r: '7', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M32 26 L32 31 L36 34', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('rect', { x: '9', y: '7', width: '29', height: '34', rx: '4', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M16 13H30', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(5) }));
+      children.push(h('path', { d: 'M15 21H23M15 28H19M15 35H19', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '32', cy: '26', r: '10', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M32 21V27L36 29', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

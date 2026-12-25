@@ -11,11 +11,9 @@ export const IceSkatesIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M13 9 H23 V22 C 30 22 34 26 34 31 V35 H13 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M16 13 H20 M16 17 H20', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M7 40 H35', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M7 40 C 6 38 7 36.5 9 36.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M15 35 V40 M30 35 V40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M12 8H28V20L38 24Q41 26 40 32H9Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M14 33V38M32 33V38M8 39H34Q40 39 41 35', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M20 15H27M21 21H28', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

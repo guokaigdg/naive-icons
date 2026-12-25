@@ -11,10 +11,14 @@ export const ChurchIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 6 L24 14 M20 10 L28 10', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M10 26 L24 12 L38 26 Z', fill: '#E76F51' }));
-      children.push(h('rect', { x: '12', y: '26', width: '24', height: '15', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M24 32 C21 32 20 34 20 37 L20 41 L28 41 L28 37 C28 34 27 32 24 32 Z', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M6 22H42V41H6Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M6 22L12 10L18 22M30 22L36 10L42 22Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M16 41V22L24 14L32 22V41Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M24 5V15M20 9H28', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M20 40V34Q24 28 28 34V40Z', fill: '#264653', stroke: 'none' }));
+      children.push(h('circle', { cx: '12', cy: '29', r: '2.2', fill: '#264653', stroke: 'none' }));
+      children.push(h('circle', { cx: '36', cy: '29', r: '2.2', fill: '#264653', stroke: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '23', r: '3', fill: '#2A9D8F', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

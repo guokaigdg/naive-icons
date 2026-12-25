@@ -12,9 +12,9 @@ export const UnlinkIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(
-        h('g', { transform: 'rotate(45 24 24)' }, [
-          h('rect', { x: '6', y: '17', width: '14', height: '14', rx: '7', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }),
-          h('rect', { x: '28', y: '17', width: '14', height: '14', rx: '7', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }),
+        h('g', { transform: 'rotate(-36 24 24)' }, [
+          h('path', { d: 'M17 16H12C1 16 1 32 12 32H17M31 16H36C47 16 47 32 36 32H31', fill: 'none', stroke: '#264653', 'stroke-width': sw(5) }),
+          h('path', { d: 'M20 7L24 16M24 32L28 41', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }),
         ]),
       );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);

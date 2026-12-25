@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const BoneIcon = defineComponent({
   name: 'BoneIcon',
@@ -8,9 +8,15 @@ export const BoneIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M13 18 C10 14 5 15 5 20 C5 23 7 24 9 24 C7 25 6 27 8 29 C10 31 13 30 14 27 H34 C35 30 38 31 40 29 C42 27 41 25 39 24 C41 24 43 23 43 20 C43 15 38 14 35 18 C32 16 16 16 13 18 Z', fill: '#FAEDCD' }));
+      children.push(
+        h('g', { transform: 'rotate(44 24 24)' }, [
+          h('path', { d: 'M17 15C9 11 17 1 24 7C31 1 39 11 31 15Q26 24 31 33C39 37 31 47 24 41C17 47 9 37 17 33Q22 24 17 14Z', fill: '#FAEDCD' }),
+          h('path', { d: 'M20 34Q23 31 23 26', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(3) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -11,7 +11,8 @@ export const TextAlignIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 12 L40 12 M12 20 L36 20 M8 28 L40 28 M12 36 L36 36', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M7 11H41M7 37H41', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M14 24H34', fill: 'none', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,13 +19,9 @@ export const LocateIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="13" fill="#FAEDCD"/>
-<circle cx="24" cy="24" r="7" fill="#2A9D8F" stroke="none"/>
-<circle cx="24" cy="24" r="2.5" fill="#FFFFFF" stroke="none"/>
-<path d="M24 6 L24 11" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M24 37 L24 42" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M6 24 L11 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M37 24 L42 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
+<circle cx="24" cy="24" r="15" fill="#264653"/>
+<circle cx="24" cy="24" r="7" fill="#E9C46A" stroke="none"/>
+<path d="M24 5V10M24 38V43M5 24H10M38 24H43" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

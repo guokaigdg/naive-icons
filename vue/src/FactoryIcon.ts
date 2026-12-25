@@ -10,13 +10,10 @@ export const FactoryIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 40 L6 24 L16 18 L16 24 L26 18 L26 24 L36 18 L36 40 Z', fill: '#264653' }));
-      children.push(h('rect', { x: '32', y: '8', width: '8', height: '12', fill: '#E76F51' }));
-      children.push(h('rect', { x: '10', y: '28', width: '6', height: '5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '19', y: '28', width: '6', height: '5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '28', y: '28', width: '6', height: '5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '10', y: '35', width: '6', height: '5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '28', y: '35', width: '6', height: '5', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M9 32L10 6H17L18 32Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M22 30L23 11H29L30 30Z', fill: '#8B5E3C' }));
+      children.push(h('path', { d: 'M6 41V27L23 19V27L41 19V41Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M11 31H15V36H11ZM19 31H23V36H19ZM28 30H36V39H28Z', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

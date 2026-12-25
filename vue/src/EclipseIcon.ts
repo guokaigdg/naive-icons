@@ -10,8 +10,9 @@ export const EclipseIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '14', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '29', cy: '20', r: '12', fill: '#264653' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#E9C46A' }));
+      children.push(h('circle', { cx: '29', cy: '19', r: '12', fill: '#264653' }));
+      children.push(h('circle', { cx: '34', cy: '10', r: '3', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

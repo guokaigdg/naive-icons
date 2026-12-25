@@ -19,8 +19,8 @@ export const BanIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="#FAEDCD"/>
-<path d="M12 36 L36 12" stroke="#E76F51" strokeWidth={sw(5)}/>
+<circle cx="24" cy="24" r="16" fill="none" stroke="#E76F51" strokeWidth={sw(6)}/>
+<path d="M12 36L36 12" fill="none" stroke="#E76F51" strokeWidth={sw(6)}/>
 
     </svg>
   );

@@ -11,10 +11,10 @@ export const GamepadIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 18 C8 18 6 24 7 30 L9 39 C10 42 14 42 15 39 L17 33 L31 33 L33 39 C34 42 38 42 39 39 L41 30 C42 24 40 18 36 18 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M14 24 L14 30 M11 27 L17 27', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('circle', { cx: '32', cy: '24', r: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '37', cy: '28', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M17 12Q11 10 9 20L6 32C6 39 13 40 19 31H29C35 40 42 39 42 32L39 20Q37 10 31 12Q24 15 17 12Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M12 22H20M16 18V26', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '34', cy: '20', r: '3', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('circle', { cx: '29', cy: '25', r: '3', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

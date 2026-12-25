@@ -19,12 +19,12 @@ export const BloodPressureIcon = forwardRef<SVGSVGElement, IconProps>((props, re
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="5" y="27" width="26" height="14" rx="7" fill="#264653"/>
-<path d="M9 31 H20" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
-<circle cx="33" cy="17" r="9" fill="#FAEDCD"/>
-<path d="M33 10.5 V12.5 M33 21.5 V23.5 M26.5 17 H28.5 M37.5 17 H39.5" stroke="#264653" strokeWidth={sw(1.6)} fill="none"/>
-<path d="M33 17 L37.5 13.5" stroke="#E76F51" strokeWidth={sw(2.2)} fill="none"/>
-<path d="M23 27 C 26 24 28.5 23 30.5 23" stroke="#264653" strokeWidth={sw(2.6)} fill="none"/>
+<path d="M16 25Q13 41 24 41H32Q41 41 39 25" fill="none" strokeWidth={sw(3)}/>
+<rect x="6" y="6" width="24" height="26" rx="5" fill="#FAEDCD"/>
+<rect x="10" y="10" width="16" height="12" rx="2" fill="#264653" stroke="none"/>
+<path d="M13 16H15L17 13L20 19L23 16" fill="none" stroke="#E76F51" strokeWidth={sw(2.5)}/>
+<circle cx="18" cy="27" r="2.3" fill="#2A9D8F" stroke="none"/>
+<path d="M33 14C33 6 43 6 43 14Q43 21 40 26H36Q33 20 33 14Z" fill="#2A9D8F"/>
 
     </svg>
   );

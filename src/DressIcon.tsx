@@ -19,9 +19,9 @@ export const DressIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M17 6.5 H31 L32.5 22 L38.5 40 H9.5 L15.5 22 Z" fill="#F4A6A4"/>
-<path d="M17 6.5 L24 11 L31 6.5" strokeWidth={sw(2.6)} fill="none"/>
-<path d="M15.5 22 H32.5" stroke="#E9C46A" strokeWidth={sw(3.5)} fill="none"/>
+<path d="M12 9L18 6Q24 16 30 6L36 9L30 21Q38 30 41 38Q24 45 7 38Q10 30 18 21Z" fill="#F4A6A4"/>
+<path d="M17 21H31" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<path d="M20 28L17 36M28 28L31 36" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

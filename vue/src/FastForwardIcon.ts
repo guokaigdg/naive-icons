@@ -10,8 +10,8 @@ export const FastForwardIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 12 L10 36 L22 24 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M26 12 L26 36 L38 24 Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M7 11L25 24L7 37Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M24 11L42 24L24 37Z', fill: '#E9C46A' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

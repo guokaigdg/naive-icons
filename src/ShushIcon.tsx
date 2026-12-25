@@ -19,11 +19,13 @@ export const ShushIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="16" fill="#E9C46A"/>
-<circle cx="18" cy="20" r="1.8" fill="#2A2A2A" stroke="none"/>
-<circle cx="30" cy="20" r="1.8" fill="#2A2A2A" stroke="none"/>
-<circle cx="24" cy="30" r="3" fill="#2A2A2A"/>
-<rect x="21" y="31" width="6" height="9" rx="3" fill="#F4A6A4"/>
+<circle cx="24" cy="23" r="17" fill="#E9C46A"/>
+<circle cx="17" cy="19" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="31" cy="19" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="24" cy="28" r="4" fill="#2A2A2A" stroke="none"/>
+<ellipse cx="14" cy="26" rx="3" ry="2.2" fill="#F4A6A4" stroke="none"/>
+<ellipse cx="34" cy="26" rx="3" ry="2.2" fill="#F4A6A4" stroke="none"/>
+<path d="M21 33V23C21 19 27 19 27 23V30L32 31Q36 32 35 36L33 42H21L16 36Q15 31 21 33Z" fill="#FAEDCD" strokeWidth={sw(2.6)}/>
 
     </svg>
   );

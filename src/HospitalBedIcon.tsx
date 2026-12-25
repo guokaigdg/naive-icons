@@ -19,12 +19,10 @@ export const HospitalBedIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="13" width="6" height="25" rx="2.5" fill="#264653"/>
-<path d="M11 19 L11 25 M8.5 22 L13.5 22" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
-<rect x="12" y="26" width="28" height="8" rx="3.5" fill="#FAEDCD"/>
-<rect x="15" y="21" width="7" height="6" rx="2" fill="#F4A6A4"/>
-<rect x="24" y="25" width="15" height="7" rx="2.5" fill="#2A9D8F"/>
-<path d="M15 34 L15 40 M37 34 L37 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
+<path d="M7 40V15M41 40V26M7 34H41" fill="none" strokeWidth={sw(4)}/>
+<rect x="8" y="19" width="13" height="10" rx="3" fill="#FAEDCD"/>
+<rect x="21" y="20" width="20" height="12" rx="4" fill="#2A9D8F"/>
+<path d="M30 7V15M26 11H34" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

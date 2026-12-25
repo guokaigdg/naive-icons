@@ -19,11 +19,9 @@ export const JumpRopeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M10 16 C13 34 35 34 38 16" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
-<rect x="7" y="5" width="6" height="11" rx="3" fill="#E76F51"/>
-<rect x="35" y="5" width="6" height="11" rx="3" fill="#E76F51"/>
-<path d="M8 9 L12 9 M8 13 L12 13" stroke="#FAEDCD" strokeWidth={sw(1.5)} fill="none"/>
-<path d="M36 9 L40 9 M36 13 L40 13" stroke="#FAEDCD" strokeWidth={sw(1.5)} fill="none"/>
+<path d="M9 18V25C9 46 39 46 39 25V18" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
+<rect x="6" y="10" width="9" height="13" rx="3" fill="#E9C46A"/>
+<rect x="33" y="9" width="9" height="14" rx="3" fill="#E76F51"/>
 
     </svg>
   );

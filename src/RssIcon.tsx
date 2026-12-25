@@ -19,7 +19,9 @@ export const RssIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="12" cy="37" r="3.5" fill="#E76F51" stroke="none"/><path d="M12 26 A11 11 0 0 1 23 37" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/><path d="M12 14 A23 23 0 0 1 35 37" stroke="#E76F51" strokeWidth={sw(4)} fill="none"/>
+<circle cx="10" cy="38" r="4" fill="#E76F51"/>
+<path d="M9 23Q25 23 25 39" fill="none" stroke="#E76F51" strokeWidth={sw(5)}/>
+<path d="M9 9Q38 10 39 39" fill="none" stroke="#264653" strokeWidth={sw(5)}/>
 
     </svg>
   );

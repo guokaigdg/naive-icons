@@ -19,9 +19,9 @@ export const RouteIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M10 36 C 10 24 24 28 24 22 C 24 16 38 20 38 12" stroke="#2A9D8F" strokeWidth={sw(4)} fill="none"/>
-<circle cx="10" cy="36" r="3.5" fill="#E76F51"/>
-<circle cx="38" cy="12" r="3.5" fill="#E9C46A"/>
+<path d="M12 36H32C42 36 42 24 32 24H16C6 24 6 12 16 12H35" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<circle cx="11" cy="36" r="6" fill="#2A9D8F"/>
+<circle cx="35" cy="12" r="6" fill="#E76F51"/>
 
     </svg>
   );

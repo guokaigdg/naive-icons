@@ -11,11 +11,14 @@ export const GymIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '9', y: '16', width: '30', height: '24', rx: '2', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M18 24 L18 32 M30 24 L30 32 M18 28 L30 28', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('rect', { x: '14', y: '25', width: '4', height: '6', fill: '#264653', stroke: 'none' }));
-      children.push(h('rect', { x: '30', y: '25', width: '4', height: '6', fill: '#264653', stroke: 'none' }));
-      children.push(h('path', { d: 'M7 40 L41 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(-32 24 24)' }, [
+          h('rect', { x: '5', y: '19', width: '38', height: '10', rx: '4', fill: '#264653' }),
+          h('rect', { x: '9', y: '12', width: '8', height: '24', rx: '4', fill: '#E9C46A' }),
+          h('rect', { x: '31', y: '12', width: '8', height: '24', rx: '4', fill: '#E9C46A' }),
+          h('path', { d: 'M12 17V22M35 17V22', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

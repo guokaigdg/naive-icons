@@ -10,12 +10,16 @@ export const DiceIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '10', y: '10', width: '28', height: '28', rx: '5', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '17', cy: '17', r: '2.5', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '31', cy: '17', r: '2.5', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '24', r: '2.5', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '17', cy: '31', r: '2.5', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '31', cy: '31', r: '2.5', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(-8 24 24)' }, [
+          h('rect', { x: '7', y: '7', width: '34', height: '34', rx: '8', fill: '#FAEDCD' }),
+          h('circle', { cx: '16', cy: '16', r: '4', fill: '#E76F51', stroke: 'none' }),
+          h('circle', { cx: '32', cy: '32', r: '4', fill: '#E76F51', stroke: 'none' }),
+          h('circle', { cx: '16', cy: '32', r: '4', fill: '#264653', stroke: 'none' }),
+          h('circle', { cx: '32', cy: '16', r: '4', fill: '#264653', stroke: 'none' }),
+          h('circle', { cx: '24', cy: '24', r: '3', fill: '#2A2A2A', stroke: 'none' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

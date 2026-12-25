@@ -11,17 +11,11 @@ export const CatIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10.19 9.39 L11.24 18.06 L22.68 18.06 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M37.81 9.39 L25.32 18.06 L36.76 18.06 Z', fill: '#264653' }));
-      children.push(h('circle', { cx: '24', cy: '26.64', r: '13.20', fill: '#264653' }));
-      children.push(h('circle', { cx: '17.84', cy: '24.44', r: '2.64', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('circle', { cx: '30.16', cy: '24.44', r: '2.64', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('circle', { cx: '17.84', cy: '24.44', r: '1.14', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '30.16', cy: '24.44', r: '1.14', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M22.06 29.72 L25.94 29.72 L24.00 32.36 Z', fill: '#F4A6A4', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '24', cy: '35.88', rx: '7.92', ry: '3.08', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('path', { d: 'M20.48 33.24 Q 24 35.44 27.52 33.24', fill: 'none' }));
-      children.push(h('path', { d: 'M15.20 30.16 L9.04 28.84 M15.20 32.80 L9.48 33.68 M32.80 30.16 L38.96 28.84 M32.80 32.80 L38.52 33.68', 'stroke-width': sw(1.58), fill: 'none' }));
+      children.push(h('path', { d: 'M10 24L9 10L19 16Q24 14 29 16L39 9L38 25C43 29 36 39 24 39C12 39 5 29 10 24Z', fill: '#E9C46A' }));
+      children.push(h('circle', { cx: '18', cy: '25', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '30', cy: '25', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('ellipse', { cx: '24', cy: '30', rx: '3', ry: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M6 28L13 29M6 34L13 32M42 28L35 29M42 34L35 32', fill: 'none', 'stroke-width': sw(2) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

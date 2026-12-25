@@ -11,9 +11,8 @@ export const PlusCircleIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('path', { d: 'M24 15 L24 33', stroke: '#588157', 'stroke-width': sw(4.5) }));
-      children.push(h('path', { d: 'M15 24 L33 24', stroke: '#588157', 'stroke-width': sw(4.5) }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M14 24H34M24 14V34', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

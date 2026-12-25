@@ -19,12 +19,10 @@ export const ScoreboardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="9" width="36" height="21" rx="3" fill="#264653"/>
-<path d="M24 9 L24 30" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="14" cy="19" r="3" fill="#E9C46A" stroke="none"/>
-<circle cx="19" cy="19" r="3" fill="#E9C46A" stroke="none"/>
-<circle cx="30" cy="19" r="3" fill="#E9C46A" stroke="none"/>
-<path d="M14 30 L12 40 M34 30 L36 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
+<path d="M16 13V7M32 13V7" fill="none" strokeWidth={sw(4)}/>
+<rect x="7" y="13" width="34" height="25" rx="4" fill="#2A9D8F"/>
+<rect x="24" y="13" width="17" height="25" rx="4" fill="#264653"/>
+<path d="M12 19H19V31H12ZM30 31H36V19H30M30 25H35" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

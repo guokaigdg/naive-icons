@@ -11,8 +11,9 @@ export const ChopsticksIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 38 L28 10', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M16 40 L34 12', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M33 6L38 9L13 42L11 41Z', fill: '#8B5E3C', 'stroke-width': sw(2.8) }));
+      children.push(h('path', { d: 'M20 6L25 8L9 41L7 40Z', fill: '#E9C46A', 'stroke-width': sw(2.8) }));
+      children.push(h('path', { d: 'M18 15L21 16M29 14L32 16', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

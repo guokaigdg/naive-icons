@@ -19,11 +19,10 @@ export const ConfusedIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="16" fill="#E9C46A"/>
-<circle cx="18" cy="22" r="1.7" fill="#2A2A2A" stroke="none"/>
-<circle cx="30" cy="22" r="1.7" fill="#2A2A2A" stroke="none"/>
-<path d="M13 16 L21 19 M35 16 L27 19" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M18 33 C22 30 26 36 30 33" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
+<circle cx="24" cy="24" r="18" fill="#E9C46A"/>
+<path d="M12 19L19 15M28 16L34 17M17 32L23 29L30 31" fill="none" strokeWidth={sw(3)}/>
+<circle cx="18" cy="21" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="31" cy="21" r="2" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

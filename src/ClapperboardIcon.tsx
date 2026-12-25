@@ -19,11 +19,10 @@ export const ClapperboardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M7 20 H41 V38 H7 Z" fill="#264653"/>
-<path d="M7 9 H41 V20 H7 Z" fill="#FAEDCD"/>
-<path d="M12 9 L18 20"/>
-<path d="M21 9 L27 20"/>
-<path d="M30 9 L36 20"/>
+<rect x="8" y="15" width="31" height="25" rx="4" fill="#264653"/>
+<path d="M7 11L37 6L40 15L9 19Z" fill="#E9C46A"/>
+<path d="M16 10L22 16M26 8L32 15" fill="none" strokeWidth={sw(3)}/>
+<path d="M15 26H34M15 33H26" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

@@ -11,9 +11,9 @@ export const ReceiptIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 6 L36 6 L36 38 L32 41 L28 38 L24 41 L20 38 L16 41 L12 38 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M17 14 L31 14 M17 20 L31 20 M17 26 L26 26', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M18 32 L30 32', stroke: '#E76F51', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M11 7H37V41L31 37L27 41L22 37L16 41L11 37Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M17 15H30M17 22H30', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M17 29H25', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

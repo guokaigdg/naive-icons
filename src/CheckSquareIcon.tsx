@@ -19,8 +19,8 @@ export const CheckSquareIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="7" width="34" height="34" rx="6" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<path d="M15 24.5 L21.5 31 L33.5 18" stroke="#588157" strokeWidth={sw(5)} fill="none"/>
+<rect x="8" y="8" width="32" height="32" rx="7" fill="#FAEDCD"/>
+<path d="M14 24L21 31L35 17" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
 
     </svg>
   );

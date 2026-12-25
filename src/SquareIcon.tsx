@@ -19,7 +19,8 @@ export const SquareIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="7" width="34" height="34" rx="6" fill="#2A9D8F"/>
+<rect x="8" y="8" width="32" height="32" rx="8" fill="#2A9D8F"/>
+<path d="M14 24V18Q14 14 18 14H24" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

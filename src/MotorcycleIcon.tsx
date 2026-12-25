@@ -19,13 +19,13 @@ export const MotorcycleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="12" cy="34" r="7" fill="#264653"/>
-<circle cx="36" cy="34" r="7" fill="#264653"/>
-<circle cx="12" cy="34" r="2.2" fill="#FAEDCD" stroke="none"/>
-<circle cx="36" cy="34" r="2.2" fill="#FAEDCD" stroke="none"/>
-<path d="M12 34 L18 24 L30 24 L36 34 L28 34 L24 28 Z" fill="#E76F51"/>
-<path d="M30 22 L38 18" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M16 22 L24 22" stroke="#264653" strokeWidth={sw(4)} fill="none"/>
+<circle cx="13" cy="33" r="7" fill="#264653"/>
+<circle cx="35" cy="33" r="7" fill="#264653"/>
+<path d="M13 33L20 19L27 30H22M35 33L32 11H27" fill="none" strokeWidth={sw(4)}/>
+<path d="M16 22L29 17L33 25L21 29Z" fill="#E76F51"/>
+<path d="M10 19H18" fill="none" strokeWidth={sw(4)}/>
+<circle cx="13" cy="33" r="2" fill="#FAEDCD" stroke="none"/>
+<circle cx="35" cy="33" r="2" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

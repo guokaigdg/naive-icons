@@ -19,9 +19,8 @@ export const PauseIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="19.2" fill="#2A9D8F"/>
-<path d="M19.2 16.32 L19.2 31.68" stroke="#E9C46A" strokeWidth={sw(5)}/>
-<path d="M28.8 16.32 L28.8 31.68" stroke="#E9C46A" strokeWidth={sw(5)}/>
+<circle cx="24" cy="24" r="18" fill="#264653"/>
+<path d="M19 16V32M29 16V32" fill="none" stroke="#FAEDCD" strokeWidth={sw(5)}/>
 
     </svg>
   );

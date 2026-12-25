@@ -19,9 +19,12 @@ export const BadmintonIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M14 8 H34 L31 28 H17 Z" fill="#FAEDCD"/>
-<path d="M17 28 H31 C31 33 28 36 24 36 C20 36 17 33 17 28 Z" fill="#E76F51"/>
-<path d="M24 13 V25" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
+<g transform="rotate(38 23 24)">
+<path d="M17 32L8 15Q7 12 12 10L18 9Q23 3 30 9Q41 10 40 15L31 32Z" fill="#FAEDCD"/>
+<path d="M18 10L22 29M30 10L26 29" fill="none" strokeWidth={sw(2.5)}/>
+<path d="M15 23Q24 21 33 23" fill="none" stroke="#2A9D8F" strokeWidth={sw(3.5)}/>
+<path d="M16 30Q24 28 32 30C35 46 13 46 16 30Z" fill="#E76F51"/>
+</g>
 
     </svg>
   );

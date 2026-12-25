@@ -19,10 +19,13 @@ export const StadiumIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<ellipse cx="24" cy="29" rx="18" ry="11" fill="#FAEDCD"/>
-<ellipse cx="24" cy="29" rx="10" ry="5" fill="#588157" stroke="none"/>
-<path d="M8 18 L8 26 M40 18 L40 26" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<path d="M6 18 L42 18" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M10 7V20M32 6V17" fill="none" strokeWidth={sw(2.5)}/>
+<path d="M10 5L20 8L10 12ZM32 4L42 7L32 11Z" fill="#E76F51" stroke="none"/>
+<path d="M6 23C6 9 42 9 42 23L38 35C35 43 13 43 10 35Z" fill="#264653"/>
+<ellipse cx="24" cy="23" rx="18" ry="9" fill="#E76F51" strokeWidth={sw(3)}/>
+<ellipse cx="24" cy="24" rx="13.5" ry="5.2" fill="#588157" stroke="none"/>
+<path d="M24 19V29" fill="none" stroke="#FFFFFF" strokeWidth={sw(1.7)}/>
+<path d="M16 34V36M24 35V38M32 34V36" fill="none" stroke="#FAEDCD" strokeWidth={sw(2.7)}/>
 
     </svg>
   );

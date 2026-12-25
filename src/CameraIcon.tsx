@@ -19,11 +19,10 @@ export const CameraIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="16" width="36" height="24" rx="3" fill="#264653"/>
-<path d="M18 16 L20 10 L28 10 L30 16" fill="#264653"/>
-<circle cx="24" cy="28" r="8" fill="#FAEDCD"/>
-<circle cx="24" cy="28" r="4" fill="#E76F51"/>
-<rect x="34" y="19" width="4" height="3" fill="#E9C46A" stroke="none"/>
+<path d="M6 19Q6 14 11 14H16L20 9H29L33 14H38Q42 14 42 19V35Q42 39 38 39H10Q6 39 6 35Z" fill="#264653"/>
+<circle cx="24" cy="26" r="10" fill="#FAEDCD"/>
+<circle cx="24" cy="26" r="5" fill="#2A9D8F"/>
+<circle cx="36" cy="19" r="2" fill="#E9C46A" stroke="none"/>
 
     </svg>
   );

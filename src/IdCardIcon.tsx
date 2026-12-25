@@ -19,11 +19,11 @@ export const IdCardIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="11" width="32" height="26" rx="4" fill="#FAEDCD"/>
-<circle cx="17" cy="20" r="4" fill="#264653"/>
-<path d="M11 29 C13 26 16 25 17 25 C19 25 22 26 23 29" fill="#264653" stroke="#264653" strokeWidth={sw(1)}/>
-<path d="M28 18 L36 18 M28 23 L36 23 M28 28 L33 28" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
-<path d="M8 37 L40 37" stroke="#2A9D8F" strokeWidth={sw(3)} fill="none"/>
+<rect x="6" y="14" width="34" height="25" rx="5" fill="#264653"/>
+<circle cx="16" cy="10" r="5" fill="#E9C46A"/>
+<circle cx="16" cy="23" r="4" fill="#FAEDCD" stroke="none"/>
+<path d="M10 33Q16 22 22 33Z" fill="#FAEDCD" stroke="none"/>
+<path d="M26 23H35M26 30H32" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
 
     </svg>
   );

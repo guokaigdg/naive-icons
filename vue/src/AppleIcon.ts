@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const AppleIcon = defineComponent({
   name: 'AppleIcon',
@@ -8,13 +8,13 @@ export const AppleIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 14 C 14 12 6 22 10 32 C 12 38 18 42 24 38 C 30 42 36 38 38 32 C 42 22 34 12 24 14 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 14 C 24 8 28 4 32 6', stroke: props.color ?? '#2A2A2A', fill: 'none' }));
-      children.push(h('path', { d: 'M28 8 C 32 6 36 10 34 12', fill: '#588157', stroke: 'none' }));
-      children.push(h('circle', { cx: '20', cy: '26', r: '1.5', fill: '#2A2A2A' }));
-      children.push(h('circle', { cx: '28', cy: '26', r: '1.5', fill: '#2A2A2A' }));
+      children.push(h('path', { d: 'M24 15C5 10 4 26 15 39Q19 43 24 39Q30 43 35 37C45 21 39 12 24 15Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M24 17L20 8', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M24 13Q25 4 37 7Q35 9 24 13Z', fill: '#588157', stroke: 'none' }));
+      children.push(h('path', { d: 'M14 28Q11 19 19 20', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

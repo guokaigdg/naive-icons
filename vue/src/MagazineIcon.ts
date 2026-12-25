@@ -11,10 +11,12 @@ export const MagazineIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '6', width: '32', height: '36', rx: '2', fill: '#FFFFFF' }));
-      children.push(h('rect', { x: '8', y: '6', width: '32', height: '9', rx: '2', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('rect', { x: '13', y: '20', width: '22', height: '13', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M15 38 L33 38', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M12 7H39V36L34 41H8Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M8 7H35V37H8Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M14 14H29', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3.6) }));
+      children.push(h('rect', { x: '13', y: '20', width: '17', height: '12', rx: '2', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M13 30L19 24L24 28L30 23V32H13Z', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('circle', { cx: '25', cy: '23', r: '2', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

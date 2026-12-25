@@ -11,10 +11,10 @@ export const LabelMakerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '17', width: '26', height: '15', rx: '4', fill: '#264653' }));
-      children.push(h('rect', { x: '11', y: '22', width: '16', height: '5', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M32 19 L42 17 L42 31 L32 29 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M35 23 L39 23 M35 26 L39 26', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M6 13Q6 9 12 9H25Q32 10 31 16L29 25H24L26 39H12L11 26Q6 25 6 20Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M28 14H41Q38 23 42 28H31Q27 26 28 14Z', fill: '#FAEDCD', 'stroke-width': sw(2.7) }));
+      children.push(h('rect', { x: '11', y: '14', width: '11', height: '7', rx: '2', fill: '#264653', 'stroke-width': sw(2.4) }));
+      children.push(h('path', { d: 'M32 19H36M33 23H36M16 30H20', fill: 'none', 'stroke-width': sw(2.4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

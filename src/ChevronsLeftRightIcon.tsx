@@ -19,8 +19,8 @@ export const ChevronsLeftRightIcon = forwardRef<SVGSVGElement, IconProps>((props
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M19 12 L8 24 L19 36" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<path d="M29 12 L40 24 L29 36" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
+<path d="M18 13L7 24L18 35" fill="none" stroke="#E76F51" strokeWidth={sw(5)}/>
+<path d="M30 13L41 24L30 35" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
 
     </svg>
   );

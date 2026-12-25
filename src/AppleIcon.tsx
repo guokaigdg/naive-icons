@@ -19,11 +19,10 @@ export const AppleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 14 C 14 12 6 22 10 32 C 12 38 18 42 24 38 C 30 42 36 38 38 32 C 42 22 34 12 24 14 Z" fill="#E76F51"/>
-<path d="M24 14 C 24 8 28 4 32 6" stroke={props.color ?? '#2A2A2A'} fill="none"/>
-<path d="M28 8 C 32 6 36 10 34 12" fill="#588157" stroke="none"/>
-<circle cx="20" cy="26" r="1.5" fill="#2A2A2A"/>
-<circle cx="28" cy="26" r="1.5" fill="#2A2A2A"/>
+<path d="M24 15C5 10 4 26 15 39Q19 43 24 39Q30 43 35 37C45 21 39 12 24 15Z" fill="#E76F51"/>
+<path d="M24 17L20 8" fill="none" strokeWidth={sw(3)}/>
+<path d="M24 13Q25 4 37 7Q35 9 24 13Z" fill="#588157" stroke="none"/>
+<path d="M14 28Q11 19 19 20" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

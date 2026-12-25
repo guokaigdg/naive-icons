@@ -19,8 +19,10 @@ export const SoccerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="19" fill="#264653"/>
-<path d="M 24.48 18.19 L 29.38 21.75 L 35.21 18.88 L 36.14 12.45 L 31.24 8.89 L 25.41 11.76 Z M 29.67 22.66 L 27.80 28.42 L 32.33 33.08 L 38.74 31.97 L 40.61 26.21 L 36.08 21.56 Z M 27.03 28.98 L 20.97 28.98 L 17.94 34.73 L 20.97 40.48 L 27.03 40.48 L 30.06 34.73 Z M 20.20 28.42 L 18.33 22.66 L 11.92 21.56 L 7.39 26.21 L 9.26 31.97 L 15.67 33.08 Z M 18.62 21.75 L 23.52 18.19 L 22.59 11.76 L 16.76 8.89 L 11.86 12.45 L 12.79 18.88 Z" fill="#FFFFFF" stroke="none"/>
+<circle cx="24" cy="24" r="18" fill="#FAEDCD"/>
+<path d="M24 15L33 21L29 31H19L15 21Z" fill="#264653" stroke="none"/>
+<path d="M24 7V16M9 18L16 21M32 21L39 18M19 29L15 37M29 29L34 37" fill="none" strokeWidth={sw(2.5)}/>
+<path d="M17 9L24 6L31 9L24 12M8 16L12 19L6 26M40 16L36 19L42 26M10 34L18 34L21 41M38 34L30 34L27 41Z" fill="#264653" stroke="none"/>
 
     </svg>
   );

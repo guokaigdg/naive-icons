@@ -19,10 +19,12 @@ export const AuditIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="5" width="24" height="30" rx="3" fill="#FFFFFF"/>
-<path d="M13 13 L27 13 M13 20 L27 20 M13 27 L22 27" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="30" cy="30" r="7" fill="#E9C46A"/>
-<path d="M35 35 L41 41" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
+<rect x="9" y="8" width="27" height="33" rx="4" fill="#FAEDCD"/>
+<rect x="15" y="6" width="15" height="8" rx="3" fill="#2A9D8F"/>
+<path d="M15 21H26M15 28H21" fill="none" strokeWidth={sw(3)}/>
+<circle cx="31" cy="29" r="9" fill="#2A9D8F"/>
+<path d="M26 29L30 32L35 26" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M37 36L41 40" fill="none" strokeWidth={sw(5)}/>
 
     </svg>
   );

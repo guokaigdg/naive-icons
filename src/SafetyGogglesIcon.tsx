@@ -19,12 +19,9 @@ export const SafetyGogglesIcon = forwardRef<SVGSVGElement, IconProps>((props, re
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="18" width="15" height="13" rx="4.5" fill="#FAEDCD"/>
-<rect x="26" y="18" width="15" height="13" rx="4.5" fill="#FAEDCD"/>
-<path d="M22 23 H26" strokeWidth={sw(3)} fill="none"/>
-<path d="M7 20 H4.7 M41 20 H43.3" strokeWidth={sw(3)} fill="none"/>
-<path d="M11 22.5 H15" stroke="#2A9D8F" strokeWidth={sw(2)} fill="none"/>
-<path d="M30 22.5 H34" stroke="#2A9D8F" strokeWidth={sw(2)} fill="none"/>
+<path d="M8 24Q9 10 24 10Q40 10 41 24" fill="none" strokeWidth={sw(5)}/>
+<path d="M6 18H42V28Q37 42 28 32L24 26L20 32Q11 42 6 28Z" fill="#2A9D8F"/>
+<path d="M13 27L17 23M31 27L35 23" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const ReplyIcon = defineComponent({
   name: 'ReplyIcon',
@@ -8,11 +8,13 @@ export const ReplyIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M42 34 C 42 22 34 14 22 14 L12 14', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M6 14 L15 9 L15 19 Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(
+        h('g', { transform: 'translate(48 0) scale(-1 1)' }, [
+          h('path', { d: 'M8 37Q9 21 26 18V9L42 23L26 35V27Q16 27 8 37Z', fill: '#2A9D8F' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

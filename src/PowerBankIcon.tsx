@@ -19,11 +19,13 @@ export const PowerBankIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="12" y="8" width="24" height="34" rx="3" fill="#264653"/>
-<rect x="17" y="13" width="14" height="8" rx="2" fill="#2A9D8F" stroke="none"/>
-<rect x="18" y="28" width="5" height="6" fill="#FAEDCD" stroke="none"/>
-<rect x="25" y="28" width="5" height="6" fill="#FAEDCD" stroke="none"/>
-<path d="M20 38 L28 38" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
+<g transform="rotate(-15 24 24)">
+<rect x="13" y="7" width="22" height="35" rx="5" fill="#264653"/>
+<path d="M26 15L18 25H23L21 32L31 21H25Z" fill="#E9C46A" stroke="none"/>
+<circle cx="19" cy="37" r="2" fill="#FAEDCD" stroke="none"/>
+<circle cx="24" cy="37" r="2" fill="#FAEDCD" stroke="none"/>
+<circle cx="29" cy="37" r="2" fill="#FAEDCD" stroke="none"/>
+</g>
 
     </svg>
   );

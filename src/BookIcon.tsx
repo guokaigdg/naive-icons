@@ -19,11 +19,9 @@ export const BookIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 10 L8 38 C 14 36 20 36 24 38 L24 10 C 20 8 14 8 8 10 Z" fill="#264653"/>
-<path d="M24 10 L24 38 C 28 36 34 36 40 38 L40 10 C 34 8 28 8 24 10 Z" fill="#2A9D8F"/>
-<path d="M24 10 L24 38" stroke={props.color ?? '#2A2A2A'}/>
-<circle cx="16" cy="20" r="1.9" fill="#FFFFFF" stroke="none"/>
-<circle cx="32" cy="20" r="1.9" fill="#FFFFFF" stroke="none"/>
+<rect x="8" y="6" width="32" height="36" rx="4" fill="#FAEDCD"/>
+<rect x="10" y="12" width="9" height="28" rx="2" fill="#2A9D8F" stroke="none"/>
+<path d="M19 6V42M25 16H34" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

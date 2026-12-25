@@ -11,9 +11,8 @@ export const XCircleIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('path', { d: 'M17 17 L31 31', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
-      children.push(h('path', { d: 'M31 17 L17 31', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M16 16L32 32M16 32L32 16', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

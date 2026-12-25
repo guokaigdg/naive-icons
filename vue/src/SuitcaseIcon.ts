@@ -11,10 +11,9 @@ export const SuitcaseIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '7', y: '15', width: '34', height: '27', rx: '3', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M17 15 V12 C17 10 19 9 21 9 H27 C29 9 31 10 31 12 V15' }));
-      children.push(h('path', { d: 'M14 15 V42 M34 15 V42', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
-      children.push(h('rect', { x: '20', y: '24', width: '8', height: '6', rx: '1', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M18 17V7H30V17M16 37V41M32 37V41', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('rect', { x: '10', y: '15', width: '28', height: '23', rx: '5', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M17 21V32M24 21V32M31 21V32', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

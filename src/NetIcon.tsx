@@ -19,10 +19,12 @@ export const NetIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 9 V40 M40 9 V40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
-<rect x="8" y="18" width="32" height="15" fill="#FFFFFF"/>
-<path d="M8 23.5 H40 M8 28.5 H40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(1.6)} fill="none"/>
-<path d="M16 18 V33 M24 18 V33 M32 18 V33" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(1.6)} fill="none"/>
+<g transform="translate(0 1)">
+<path d="M7 13V40M41 13V40" fill="none" strokeWidth={sw(5)}/>
+<rect x="7" y="16" width="34" height="18" rx="2" fill="#2A9D8F"/>
+<path d="M15 17V32M24 17V32M33 17V32M9 25H39" fill="none" stroke="#FAEDCD" strokeWidth={sw(2.5)}/>
+<circle cx="30" cy="10" r="6" fill="#E9C46A"/>
+</g>
 
     </svg>
   );

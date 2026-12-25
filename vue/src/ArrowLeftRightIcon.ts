@@ -11,9 +11,9 @@ export const ArrowLeftRightIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M11 24 L37 24', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M6 24 L14 19 L14 29 Z', fill: '#2A9D8F', stroke: 'none' }));
-      children.push(h('path', { d: 'M42 24 L34 19 L34 29 Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M7 24H41', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M15 16L7 24L15 32', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M33 16L41 24L33 32', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

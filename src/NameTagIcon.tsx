@@ -19,9 +19,11 @@ export const NameTagIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="13" width="32" height="18" rx="3" fill="#F4A6A4"/>
-<path d="M14 20 L34 20 M19 26 L29 26" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M18 13 L20 7 M30 13 L28 7" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<rect x="6" y="12" width="34" height="24" rx="5" fill="#E9C46A"/>
+<rect x="8" y="14" width="30" height="6" rx="1" fill="#264653" stroke="none"/>
+<circle cx="15" cy="27" r="3" fill="#2A2A2A" stroke="none"/>
+<path d="M22 27H33" fill="none" strokeWidth={sw(3)}/>
+<path d="M24 7V15" fill="none" strokeWidth={sw(4)}/>
 
     </svg>
   );

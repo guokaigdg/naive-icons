@@ -11,9 +11,13 @@ export const PinIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '13', r: '6', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M14 20 L34 20 L30 27 L31 33 L17 33 L18 27 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 33 L24 42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(36 24 24)' }, [
+          h('path', { d: 'M24 29V43', fill: 'none', 'stroke-width': sw(3.3) }),
+          h('path', { d: 'M15 8Q24 6 33 8V13L30 15V22Q37 25 37 30H11Q11 25 18 22V15L15 13Z', fill: '#E76F51' }),
+          h('path', { d: 'M21 12H27', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.8) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

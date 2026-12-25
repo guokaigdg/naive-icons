@@ -19,8 +19,10 @@ export const SkipBackIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M40 10 L40 38 L16 24 Z" fill="#264653"/>
-<path d="M9 12 V36" stroke="#E76F51" strokeWidth={sw(3.5)}/>
+<g transform="translate(48 0) scale(-1 1)">
+<path d="M10 10L30 24L10 38Z" fill="#2A9D8F"/>
+<path d="M37 9V39" fill="none" strokeWidth={sw(5)}/>
+</g>
 
     </svg>
   );

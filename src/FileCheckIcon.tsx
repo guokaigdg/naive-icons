@@ -19,9 +19,9 @@ export const FileCheckIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M12 6 L12 42 L36 42 L36 18 L24 6 Z" fill="#FAEDCD"/>
-<path d="M24 6 L24 18 L36 18" fill="#F4A6A4"/>
-<path d="M17 29 L22 34 L31 24" stroke="#588157" strokeWidth={sw(4)} fill="none"/>
+<path d="M10 9Q10 6 14 6H28L39 17V39Q39 42 35 42H14Q10 42 10 38Z" fill="#FAEDCD"/>
+<path d="M28 6V17H39Z" fill="#E9C46A"/>
+<path d="M17 29L22 34L32 23" fill="none" stroke="#588157" strokeWidth={sw(4)}/>
 
     </svg>
   );

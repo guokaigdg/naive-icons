@@ -11,11 +11,9 @@ export const MoveIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 9 L24 39 M9 24 L39 24', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M24 5 L19 13 L29 13 Z', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 43 L19 35 L29 35 Z', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M5 24 L13 19 L13 29 Z', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M43 24 L35 19 L35 29 Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 6V42M6 24H42', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M17 13L24 6L31 13M17 35L24 42L31 35', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M13 17L6 24L13 31M35 17L42 24L35 31', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

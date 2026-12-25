@@ -19,9 +19,11 @@ export const DnaIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M6 15 C16 15 16 33 26 33 C36 33 36 15 42 15" stroke="#2A9D8F" strokeWidth={sw(3.5)} fill="none"/>
-<path d="M6 33 C16 33 16 15 26 15 C36 15 36 33 42 33" stroke="#E76F51" strokeWidth={sw(3.5)} fill="none"/>
-<path d="M12 18 V30 M18 21 V27 M30 21 V27 M36 18 V30" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
+<g transform="rotate(41 24 24)">
+<path d="M16 8H32M16 23H32M18 28H30M19 39H29" fill="none" strokeWidth={sw(2.6)}/>
+<path d="M14 8C14 15 34 15 34 24C34 32 14 33 14 40" fill="none" stroke="#2A9D8F" strokeWidth={sw(4.2)}/>
+<path d="M34 8C34 15 14 15 14 24C14 32 34 33 34 40" fill="none" stroke="#E76F51" strokeWidth={sw(4.2)}/>
+</g>
 
     </svg>
   );

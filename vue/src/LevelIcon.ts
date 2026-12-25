@@ -10,9 +10,11 @@ export const LevelIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '20', width: '36', height: '8', rx: '2', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '20', y: '22', width: '10', height: '4', rx: '2', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('circle', { cx: '25', cy: '24', r: '1.5', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('path', { d: 'M6 14H42V34H6Z', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '10', y: '20', width: '18', height: '8', rx: '4', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '32', y: '18', width: '6', height: '12', rx: '3', fill: '#FAEDCD' }));
+      children.push(h('circle', { cx: '19', cy: '24', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '35', cy: '24', r: '1.7', fill: '#2A2A2A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

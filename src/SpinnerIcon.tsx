@@ -19,8 +19,10 @@ export const SpinnerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="14" fill="none" stroke="#FAEDCD" strokeWidth={sw(3.5)}/>
-<path d="M24 10 A 14 14 0 1 1 10 24" fill="none" stroke="#2A9D8F" strokeWidth={sw(3.5)}/>
+<path d="M24 7Q39 8 41 23" fill="none" stroke="#264653" strokeWidth={sw(5.5)}/>
+<path d="M40 30Q35 41 23 41" fill="none" stroke="#2A9D8F" strokeWidth={sw(5.5)}/>
+<path d="M16 39Q7 34 7 24" fill="none" stroke="#E9C46A" strokeWidth={sw(5.5)}/>
+<circle cx="10" cy="15" r="3" fill="#E76F51" stroke="none"/>
 
     </svg>
   );

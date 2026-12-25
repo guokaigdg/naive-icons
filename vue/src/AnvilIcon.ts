@@ -11,8 +11,9 @@ export const AnvilIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 16 L40 16 L36 24 L30 24 L32 32 L16 32 L18 24 L12 24 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M7 38 L41 38', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M6 14H18V11H41V20Q31 20 31 28Q31 32 39 33V38H13V33Q21 32 21 27V24Q10 24 6 14Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M20 17H36', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M13 33H39V39H13Z', fill: '#FAEDCD' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

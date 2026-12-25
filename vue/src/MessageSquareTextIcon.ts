@@ -11,8 +11,8 @@ export const MessageSquareTextIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M7 10 L41 10 L41 32 L26 32 L20 40 L20 32 L7 32 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M14 17 H34 M14 23 H34 M14 29 H27', stroke: '#264653', 'stroke-width': sw(2.6), fill: 'none' }));
+      children.push(h('path', { d: 'M7 13Q7 9 13 9H35Q41 9 41 15V31Q41 35 35 35H24L15 41V35H12Q7 35 7 29Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M15 18H33M15 26H28', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

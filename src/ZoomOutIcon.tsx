@@ -19,9 +19,9 @@ export const ZoomOutIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="20" cy="20" r="12.5" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
-<path d="M29.5 29.5 L40 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)}/>
-<path d="M15 20 L25 20" stroke="#E76F51" strokeWidth={sw(4)}/>
+<path d="M30 30L41 41" fill="none" stroke="#264653" strokeWidth={sw(6)}/>
+<circle cx="20" cy="20" r="14" fill="#FAEDCD"/>
+<path d="M14 20H26" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

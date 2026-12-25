@@ -11,15 +11,14 @@ export const PleadingIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#F4A6A4' }));
-      children.push(h('ellipse', { cx: '17', cy: '22', rx: '4.6', ry: '5.2', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '31', cy: '22', rx: '4.6', ry: '5.2', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('circle', { cx: '17', cy: '22.5', r: '2.2', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '31', cy: '22.5', r: '2.2', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '18.2', cy: '21.2', r: '0.9', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('circle', { cx: '32.2', cy: '21.2', r: '0.9', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('path', { d: 'M12 15 C14 12.5 18 12.5 20 14 M28 14 C30 12.5 34 12.5 36 15', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M21 33 C23 31.5 25 31.5 27 33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#E9C46A' }));
+      children.push(h('circle', { cx: '16', cy: '20', r: '5', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '32', cy: '20', r: '5', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '15', cy: '18', r: '2', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('circle', { cx: '31', cy: '18', r: '2', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('path', { d: 'M20 33Q24 28 28 33', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '15', cy: '28', r: '3', fill: '#F4A6A4', stroke: 'none' }));
+      children.push(h('circle', { cx: '33', cy: '28', r: '3', fill: '#F4A6A4', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -11,12 +11,13 @@ export const FighterJetIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 5 L27.2 12 L27.2 27 L24 32 L20.8 27 L20.8 12 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M20.8 15.5 L6.5 26.5 L6.5 30.5 L20.8 27 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M27.2 15.5 L41.5 26.5 L41.5 30.5 L27.2 27 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M20.8 28 L16 36 L20.8 34 Z', fill: '#E76F51', 'stroke-width': sw(2.2) }));
-      children.push(h('path', { d: 'M27.2 28 L32 36 L27.2 34 Z', fill: '#E76F51', 'stroke-width': sw(2.2) }));
-      children.push(h('circle', { cx: '24', cy: '13', r: '2.2', fill: '#FAEDCD', 'stroke-width': sw(2.4) }));
+      children.push(
+        h('g', { transform: 'rotate(37 24 24)' }, [
+          h('path', { d: 'M24 1Q28 5 28 16L41 29V32L28 27L27 36L32 40V42L24 39L16 42V40L21 36L20 27L7 32V29L20 16Q20 5 24 1Z', fill: '#264653' }),
+          h('path', { d: 'M24 11V18', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }),
+          h('path', { d: 'M24 35V42', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(3) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

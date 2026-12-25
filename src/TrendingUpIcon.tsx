@@ -19,8 +19,8 @@ export const TrendingUpIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 34 L17 24 L24 29 L32 19" stroke="#2A9D8F" strokeWidth={sw(4.5)} fill="none"/>
-<path d="M 36.88 14.12 L 33.30 22.90 L 28.10 17.70 Z" fill="#E76F51"/>
+<path d="M7 34L19 22L26 29L40 14" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
+<path d="M30 13H41V24" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

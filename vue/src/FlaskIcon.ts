@@ -11,11 +11,10 @@ export const FlaskIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M18 6 L30 6 L30 14 L38 36 C 39 40 36 42 32 42 L16 42 C 12 42 9 40 10 36 L18 14 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M13 30 L35 30 L38 36 C 39 40 36 42 32 42 L16 42 C 12 42 9 40 10 36 Z', fill: '#2A9D8F', stroke: 'none' }));
-      children.push(h('circle', { cx: '20', cy: '36', r: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '27', cy: '38', r: '1.5', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M20 10 L28 10', stroke: '#8B5E3C', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M18 9H30V19L41 36Q43 40 37 41H11Q5 40 7 36L18 19Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M20 11H28V20L32 26Q22 23 15 28L20 19Z', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M15 8H33', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M14 35H20M16 30H20', fill: 'none', stroke: '#FFFFFF', 'stroke-width': sw(2.6) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

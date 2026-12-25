@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const WindmillIcon = defineComponent({
   name: 'WindmillIcon',
@@ -8,16 +8,12 @@ export const WindmillIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M19 41 L21.5 18 H26.5 L29 41 Z', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '21.5', y: '32.5', width: '6', height: '8.5', fill: '#8B5E3C', 'stroke-width': sw(2.8) }));
-      children.push(h('rect', { x: '22', y: '4.5', width: '4', height: '12.5', rx: '2', fill: '#E76F51', transform: 'rotate(45 24 17)' }));
-      children.push(h('rect', { x: '22', y: '4.5', width: '4', height: '12.5', rx: '2', fill: '#E76F51', transform: 'rotate(135 24 17)' }));
-      children.push(h('rect', { x: '22', y: '4.5', width: '4', height: '12.5', rx: '2', fill: '#E76F51', transform: 'rotate(225 24 17)' }));
-      children.push(h('rect', { x: '22', y: '4.5', width: '4', height: '12.5', rx: '2', fill: '#E76F51', transform: 'rotate(315 24 17)' }));
-      children.push(h('circle', { cx: '24', cy: '17', r: '2.6', fill: '#2A2A2A' }));
+      children.push(h('path', { d: 'M13 41L18 17H30L35 41Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M20 41V34Q24 28 28 34V41Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M6 9L11 5L20 13L15 17ZM42 9L37 5L28 13L33 17ZM6 28L11 32L20 24L15 20ZM42 28L37 32L28 24L33 20Z', fill: '#2A9D8F' }));
+      children.push(h('circle', { cx: '24', cy: '18', r: '4', fill: '#E9C46A' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

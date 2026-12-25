@@ -10,8 +10,8 @@ export const NavigationIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 7 L37 38 L24 31 L11 38 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M24 15 L31 33 L24 28 L17 33 Z', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M7 30L40 8L28 42L22 32Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M20 30L33 18L26 29Z', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

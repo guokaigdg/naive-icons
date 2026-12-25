@@ -19,11 +19,12 @@ export const NailIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="13" y="5.5" width="22" height="5.5" rx="2.5" fill="#264653"/>
-<rect x="20.5" y="11" width="7" height="21" fill="#264653"/>
-<path d="M20.5 32 H27.5 L24 41 Z" fill="#264653"/>
-<path d="M16.5 8.2 H26" stroke="#FAEDCD" strokeWidth={sw(1.8)} fill="none"/>
-<path d="M22.8 14 V30" stroke="#FAEDCD" strokeWidth={sw(1.6)} fill="none"/>
+<g transform="translate(0 2)">
+<g transform="rotate(37 24 24)">
+<path d="M20 14H28V32L24 42L20 32Z" fill="#264653"/>
+<rect x="12" y="7" width="24" height="9" rx="3" fill="#2A9D8F"/>
+</g>
+</g>
 
     </svg>
   );

@@ -11,11 +11,11 @@ export const FloppyDiskIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '8', width: '32', height: '32', rx: '3', fill: '#264653' }));
-      children.push(h('rect', { x: '17', y: '8', width: '14', height: '11', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '25.5', y: '9.5', width: '3.5', height: '8', fill: '#264653', stroke: 'none' }));
-      children.push(h('rect', { x: '13', y: '24', width: '22', height: '11', rx: '1.5', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M17 28 H31 M17 31.5 H27', stroke: '#264653', 'stroke-width': sw(1.6), fill: 'none' }));
+      children.push(h('path', { d: 'M8 7H32L40 15V41H8Z', fill: '#264653' }));
+      children.push(h('rect', { x: '14', y: '10', width: '20', height: '10', rx: '1', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('rect', { x: '25', y: '12', width: '4', height: '6', rx: '1', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('rect', { x: '13', y: '24', width: '20', height: '15', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M18 30H29', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

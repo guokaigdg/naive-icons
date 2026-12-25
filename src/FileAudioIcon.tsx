@@ -19,10 +19,9 @@ export const FileAudioIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M12 7 L28 7 L38 17 L38 41 L12 41 Z" fill="#FAEDCD"/>
-<path d="M28 7 L28 17 L38 17" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="22" cy="31" r="3" fill="#2A9D8F" stroke="none"/>
-<path d="M25 31 L25 22 L32 24 L32 27" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M10 9Q10 6 14 6H28L39 17V39Q39 42 35 42H14Q10 42 10 38Z" fill="#FAEDCD"/>
+<path d="M28 6V17H39Z" fill="#E9C46A"/>
+<path d="M17 27V31M24 23V35M31 26V32" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

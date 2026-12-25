@@ -19,8 +19,11 @@ export const ImageOffIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="9" width="34" height="30" rx="5" fill="#FAEDCD"/>
-<path d="M16 17 L32 31 M32 17 L16 31" stroke="#E76F51" strokeWidth={sw(4.5)} fill="none"/>
+<rect x="6" y="9" width="36" height="30" rx="5" fill="#FAEDCD"/>
+<path d="M7 33L17 20L26 30L32 25L41 36L38 39H10Z" fill="#588157"/>
+<circle cx="31" cy="18" r="4" fill="#E76F51" stroke="none"/>
+<path d="M8 39L40 9" fill="none" stroke="#FAEDCD" strokeWidth={sw(6)}/>
+<path d="M8 39L40 9" fill="none" strokeWidth={sw(3.5)}/>
 
     </svg>
   );

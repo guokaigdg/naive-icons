@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const ClapperboardIcon = defineComponent({
   name: 'ClapperboardIcon',
@@ -8,13 +8,13 @@ export const ClapperboardIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M7 20 H41 V38 H7 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M7 9 H41 V20 H7 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M12 9 L18 20' }));
-      children.push(h('path', { d: 'M21 9 L27 20' }));
-      children.push(h('path', { d: 'M30 9 L36 20' }));
+      children.push(h('rect', { x: '8', y: '15', width: '31', height: '25', rx: '4', fill: '#264653' }));
+      children.push(h('path', { d: 'M7 11L37 6L40 15L9 19Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M16 10L22 16M26 8L32 15', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M15 26H34M15 33H26', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

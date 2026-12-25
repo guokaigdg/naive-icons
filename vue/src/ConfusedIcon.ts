@@ -11,11 +11,10 @@ export const ConfusedIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '18', cy: '22', r: '1.7', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '30', cy: '22', r: '1.7', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M13 16 L21 19 M35 16 L27 19', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M18 33 C22 30 26 36 30 33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M12 19L19 15M28 16L34 17M17 32L23 29L30 31', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '18', cy: '21', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '31', cy: '21', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

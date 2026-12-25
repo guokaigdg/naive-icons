@@ -19,8 +19,10 @@ export const RewindIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M22 12 L22 36 L10 24 Z" fill="#264653"/>
-<path d="M38 12 L38 36 L26 24 Z" fill="#264653"/>
+<g transform="translate(48 0) scale(-1 1)">
+<path d="M7 11L25 24L7 37Z" fill="#2A9D8F"/>
+<path d="M24 11L42 24L24 37Z" fill="#E9C46A"/>
+</g>
 
     </svg>
   );

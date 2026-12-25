@@ -11,9 +11,8 @@ export const MenuIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('line', { x1: '10', y1: '15', x2: '38', y2: '15', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('line', { x1: '10', y1: '24', x2: '38', y2: '24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('line', { x1: '14', y1: '33', x2: '34', y2: '33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M8 11H40M8 37H40', fill: 'none', stroke: '#264653', 'stroke-width': sw(5) }));
+      children.push(h('path', { d: 'M8 24H32', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

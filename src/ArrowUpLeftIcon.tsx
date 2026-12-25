@@ -19,8 +19,9 @@ export const ArrowUpLeftIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M37.44 37.44 L21.17 21.17" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4)} fill="none"/>
-<path d="M11.27 11.27 L27.54 14.81 L14.81 27.54 Z" fill="#E76F51"/>
+<g transform="rotate(225 24 24)">
+<path d="M7 19H25V11L42 24L25 37V29H7Z" fill="#E9C46A"/>
+</g>
 
     </svg>
   );

@@ -19,10 +19,9 @@ export const TreeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="18.24" r="13.44" fill="#588157"/>
-<rect x="20.16" y="29.76" width="7.68" height="11.52" fill="#8B5E3C"/>
-<circle cx="20.16" cy="16.32" r="1.44" fill="#2A2A2A"/>
-<circle cx="27.84" cy="16.32" r="1.44" fill="#2A2A2A"/>
+<path d="M17 34C2 35 4 21 11 19C7 9 22 4 27 9Q39 8 37 20C48 25 38 37 30 34Z" fill="#588157"/>
+<path d="M19 41Q23 31 14 23L23 28L25 18L27 28L34 23Q27 33 29 41Z" fill="#8B5E3C"/>
+<ellipse cx="17" cy="15" rx="3" ry="2" fill="#FAEDCD" stroke="none" transform="rotate(-23 17 15)"/>
 
     </svg>
   );

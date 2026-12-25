@@ -11,9 +11,9 @@ export const AlertTriangleIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 7 L43 40 L5 40 Z', fill: '#E9C46A', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('path', { d: 'M24 18 L24 30', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4) }));
-      children.push(h('circle', { cx: '24', cy: '35', r: '2.2', fill: '#2A2A2A' }));
+      children.push(h('path', { d: 'M20 9Q24 3 28 10L42 34Q45 41 38 41H10Q3 41 6 34Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M24 19V26', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '24', cy: '33', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

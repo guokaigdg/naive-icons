@@ -11,8 +11,8 @@ export const BookmarkPlusIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 6 L36 6 L36 42 L24 32 L12 42 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M24 14 L24 26 M18 20 L30 20', stroke: '#FAEDCD', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('path', { d: 'M11 9Q11 6 15 6H33Q37 6 37 9V41L24 33L11 41Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M24 25V15M19 20H29', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

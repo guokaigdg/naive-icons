@@ -19,8 +19,9 @@ export const PictureInPictureIcon = forwardRef<SVGSVGElement, IconProps>((props,
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="9" width="36" height="28" rx="2" fill="#264653"/>
-<rect x="22" y="22" width="16" height="15" rx="1" fill="#E9C46A"/>
+<rect x="7" y="9" width="34" height="30" rx="4" fill="#FAEDCD"/>
+<rect x="21" y="20" width="20" height="18" rx="4" fill="#2A9D8F"/>
+<path d="M12 15L17 19M17 14V19H12" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

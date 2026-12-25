@@ -11,8 +11,8 @@ export const DropletIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 6 C 24 6 12 20 12 28 C 12 35 17 40 24 40 C 31 40 36 35 36 28 C 36 20 24 6 24 6 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M19 26 C 19 31 21 34 24 35', stroke: '#FFFFFF', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M24 6C19 15 8 25 12 34C16 44 32 44 36 34C40 26 29 14 24 6Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M17 31Q17 24 20 22', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

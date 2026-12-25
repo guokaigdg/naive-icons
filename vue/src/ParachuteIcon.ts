@@ -11,10 +11,9 @@ export const ParachuteIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 24 C6 12 42 12 42 24 C34 20 30 24 24 24 C18 24 14 20 6 24 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M10 24 L20 36 M38 24 L28 36 M24 24 L24 36', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '37', r: '2.5', fill: '#264653', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 40 L24 42', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M6 23C6 1 42 1 42 23Q34 17 30 23Q24 17 18 23Q12 17 6 23Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M7 23L20 35M41 23L28 35M18 23L23 35M30 23L25 35', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('rect', { x: '18', y: '31', width: '12', height: '10', rx: '4', fill: '#E9C46A' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,11 +19,11 @@ export const FloppyDiskIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="8" width="32" height="32" rx="3" fill="#264653"/>
-<rect x="17" y="8" width="14" height="11" fill="#E9C46A"/>
-<rect x="25.5" y="9.5" width="3.5" height="8" fill="#264653" stroke="none"/>
-<rect x="13" y="24" width="22" height="11" rx="1.5" fill="#FAEDCD"/>
-<path d="M17 28 H31 M17 31.5 H27" stroke="#264653" strokeWidth={sw(1.6)} fill="none"/>
+<path d="M8 7H32L40 15V41H8Z" fill="#264653"/>
+<rect x="14" y="10" width="20" height="10" rx="1" fill="#2A9D8F" stroke="none"/>
+<rect x="25" y="12" width="4" height="6" rx="1" fill="#2A2A2A" stroke="none"/>
+<rect x="13" y="24" width="20" height="15" rx="2" fill="#FAEDCD" stroke="none"/>
+<path d="M18 30H29" fill="none" stroke="#8B5E3C" strokeWidth={sw(3)}/>
 
     </svg>
   );

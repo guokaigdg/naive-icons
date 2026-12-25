@@ -19,12 +19,11 @@ export const ServerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="9" width="32" height="12" rx="3" fill="#264653"/>
-<rect x="8" y="24" width="32" height="12" rx="3" fill="#2A9D8F"/>
-<circle cx="14" cy="15" r="1.8" fill="#E9C46A" stroke="none"/>
-<circle cx="14" cy="30" r="1.8" fill="#E9C46A" stroke="none"/>
-<path d="M21 15 L36 15" stroke="#FFFFFF" strokeWidth={sw(2)} fill="none"/>
-<path d="M21 30 L30 30" stroke="#FFFFFF" strokeWidth={sw(2)} fill="none"/>
+<rect x="7" y="8" width="33" height="14" rx="4" fill="#264653"/>
+<rect x="7" y="26" width="33" height="14" rx="4" fill="#2A9D8F"/>
+<circle cx="14" cy="15" r="3" fill="#FAEDCD" stroke="none"/>
+<circle cx="14" cy="33" r="3" fill="#FAEDCD" stroke="none"/>
+<path d="M22 15H33M22 33H33" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

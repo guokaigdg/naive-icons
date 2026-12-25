@@ -19,10 +19,9 @@ export const UserXIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="19" cy="15" r="8" fill="#E76F51"/>
-<path d="M5 42 C 5 33 11 29 19 29 C 24 29 28 31 31 34 L31 42 Z" fill="#2A9D8F"/>
-<circle cx="35" cy="34" r="8" fill="#264653"/>
-<path d="M32 31 L38 37 M38 31 L32 37" stroke="#FFFFFF" strokeWidth={sw(2.8)} fill="none"/>
+<circle cx="18" cy="14" r="8" fill="#E76F51"/>
+<path d="M6 39Q6 25 18 25Q30 25 30 39Z" fill="#2A9D8F"/>
+<path d="M30 18L41 29M30 29L41 18" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

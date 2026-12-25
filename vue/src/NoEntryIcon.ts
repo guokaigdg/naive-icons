@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const NoEntryIcon = defineComponent({
   name: 'NoEntryIcon',
@@ -8,10 +8,12 @@ export const NoEntryIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#E76F51' }));
-      children.push(h('rect', { x: '12', y: '21', width: '24', height: '6', rx: '3', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 34V41M17 41H31', fill: 'none', 'stroke-width': sw(5) }));
+      children.push(h('circle', { cx: '24', cy: '20', r: '15', fill: '#E76F51' }));
+      children.push(h('rect', { x: '13', y: '18', width: '22', height: '5', rx: '1', fill: '#FFFFFF', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

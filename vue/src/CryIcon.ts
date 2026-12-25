@@ -11,12 +11,11 @@ export const CryIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#F4A6A4' }));
-      children.push(h('circle', { cx: '18', cy: '21', r: '1.7', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '30', cy: '21', r: '1.7', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M17 32 C20 36 28 36 31 32', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M13 26 C11 30 12 34 14 34 C16 34 17 30 15 26 Z', fill: '#2A9D8F', stroke: 'none' }));
-      children.push(h('path', { d: 'M35 26 C37 30 36 34 34 34 C32 34 31 30 33 26 Z', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M13 21L18 21L18 30C18 35 11 34 12 30Z', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('path', { d: 'M30 21H35L36 30C37 34 30 35 30 30Z', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('path', { d: 'M12 21Q16 21 19 17M29 17Q32 21 36 21', fill: 'none', 'stroke-width': sw(3.2) }));
+      children.push(h('path', { d: 'M19 31C19 23 29 23 29 31Q29 34 24 33Q19 34 19 31Z', fill: '#2A2A2A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

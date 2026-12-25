@@ -11,14 +11,10 @@ export const KebabIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(
-        h('g', { transform: 'rotate(-35 24 24)' }, [
-          h('path', { d: 'M6 24 L42 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }),
-          h('rect', { x: '12', y: '19', width: '10', height: '10', rx: '2.5', fill: '#8B5E3C' }),
-          h('rect', { x: '26', y: '19.5', width: '9', height: '9', rx: '2.5', fill: '#588157' }),
-          h('circle', { cx: '39', cy: '24', r: '4.5', fill: '#E76F51' }),
-        ]),
-      );
+      children.push(h('path', { d: 'M9 39L39 9', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(4) }));
+      children.push(h('rect', { x: '10', y: '23', width: '14', height: '13', rx: '3', fill: '#E76F51' }));
+      children.push(h('rect', { x: '19', y: '21', width: '15', height: '9', rx: '4', fill: '#588157' }));
+      children.push(h('rect', { x: '21', y: '10', width: '14', height: '13', rx: '4', fill: '#E9C46A' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

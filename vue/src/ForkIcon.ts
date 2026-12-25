@@ -11,10 +11,13 @@ export const ForkIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M15 8 V19 C15 24 19 27 24 27 C29 27 33 24 33 19 V8' }));
-      children.push(h('path', { d: 'M21 8 V21', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M27 8 V21', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M24 27 V40' }));
+      children.push(
+        h('g', { transform: 'rotate(-35 24 24)' }, [
+          h('path', { d: 'M14 9V17Q14 24 24 24Q34 24 34 17V9M24 9V28', fill: 'none', 'stroke-width': sw(4) }),
+          h('rect', { x: '20', y: '26', width: '8', height: '16', rx: '4', fill: '#8B5E3C' }),
+          h('circle', { cx: '24', cy: '32', r: '2', fill: '#E9C46A', stroke: 'none' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

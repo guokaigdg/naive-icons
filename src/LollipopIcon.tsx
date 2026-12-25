@@ -19,9 +19,10 @@ export const LollipopIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="17" r="10" fill="#F4A6A4"/>
-<path d="M24 17 C28 13 32 17 29 21 C26 25 20 21 20 17 C20 12 26 10 29 13" stroke="#FFFFFF" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M24 27 L24 42" stroke="#8B5E3C" strokeWidth={sw(3.5)} fill="none"/>
+<path d="M22 25L28 42" fill="none" stroke="#8B5E3C" strokeWidth={sw(4)}/>
+<circle cx="20" cy="18" r="12" fill="#E76F51"/>
+<path d="M13 17Q13 13 18 11" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M24 31Q13 24 13 34Q16 40 24 33Q38 37 34 27Q31 24 24 31Z" fill="#2A9D8F"/>
 
     </svg>
   );

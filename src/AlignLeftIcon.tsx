@@ -19,7 +19,8 @@ export const AlignLeftIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 12 L40 12 M8 21 L28 21 M8 30 L36 30 M8 39 L24 39" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)} fill="none"/>
+<path d="M7 9H41M7 29H41" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<path d="M7 19H30M7 39H30" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

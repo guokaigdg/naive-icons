@@ -11,10 +11,10 @@ export const BankIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 18 L24 8 L40 18 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M10 20 L38 20 L38 38 L10 38 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M15 24 L15 34 M21 24 L21 34 M27 24 L27 34 M33 24 L33 34', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M7 40 L41 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
+      children.push(h('path', { d: 'M10 18H38V37H10Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M6 18L24 6L42 18Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M7 39H41M17 23V34M25 23V34M33 23V34', fill: 'none', stroke: '#264653', 'stroke-width': sw(5) }));
+      children.push(h('circle', { cx: '24', cy: '13', r: '3', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

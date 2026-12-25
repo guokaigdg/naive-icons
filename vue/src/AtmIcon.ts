@@ -11,12 +11,12 @@ export const AtmIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '10', y: '5', width: '28', height: '38', rx: '4', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '15', y: '10', width: '18', height: '12', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M18 15 L30 15 M18 19 L26 19', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M17 28 L31 28', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('circle', { cx: '20', cy: '36', r: '2.2', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('circle', { cx: '27', cy: '36', r: '2.2', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('rect', { x: '7', y: '8', width: '34', height: '29', rx: '5', fill: '#264653' }));
+      children.push(h('rect', { x: '11', y: '12', width: '23', height: '6', rx: '1', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('circle', { cx: '35', cy: '15', r: '3', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M14 26H34', fill: 'none', 'stroke-width': sw(5) }));
+      children.push(h('path', { d: 'M16 26H32V42H16Z', fill: '#588157' }));
+      children.push(h('circle', { cx: '24', cy: '34', r: '4', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

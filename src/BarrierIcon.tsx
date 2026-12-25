@@ -19,9 +19,9 @@ export const BarrierIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="18" width="36" height="8" rx="2" fill="#E76F51"/>
-<path d="M12 18 L18 26 M22 18 L28 26 M32 18 L38 26" stroke="#FFFFFF" strokeWidth={sw(3)} fill="none"/>
-<path d="M10 26 V40 M38 26 V40" strokeWidth={sw(3)}/>
+<path d="M13 39V26M35 39V26" fill="none" strokeWidth={sw(5)}/>
+<rect x="6" y="13" width="35" height="16" rx="2" fill="#E9C46A"/>
+<path d="M10 18L16 24M21 18L27 24M32 18L38 24" fill="none" stroke="#264653" strokeWidth={sw(5)}/>
 
     </svg>
   );

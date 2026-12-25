@@ -12,11 +12,10 @@ export const CrayonIcon = defineComponent({
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
       children.push(
-        h('g', { transform: 'rotate(-45 24 24)' }, [
-          h('rect', { x: '7', y: '18.5', width: '24', height: '11', rx: '1', fill: '#E76F51' }),
-          h('rect', { x: '12', y: '18.5', width: '9', height: '11', fill: '#FAEDCD', stroke: 'none' }),
-          h('path', { d: 'M12 18.5 L12 29.5 M21 18.5 L21 29.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }),
-          h('path', { d: 'M31 18.5 L40 24 L31 29.5 Z', fill: '#F4A6A4' }),
+        h('g', { transform: 'rotate(38 24 24)' }, [
+          h('path', { d: 'M16 13L21 4Q24 2 27 4L32 13V41Q24 45 16 41Z', fill: '#E76F51' }),
+          h('path', { d: 'M16 14Q24 17 32 14V35Q24 38 16 35Z', fill: '#FAEDCD', 'stroke-width': sw(3) }),
+          h('ellipse', { cx: '24', cy: '25', rx: '4', ry: '7', fill: '#2A9D8F', stroke: 'none' }),
         ]),
       );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);

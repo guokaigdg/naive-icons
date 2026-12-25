@@ -11,12 +11,9 @@ export const CrosshairIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '12', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
-      children.push(h('circle', { cx: '24', cy: '24', r: '2.5', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 6 L24 12', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M24 36 L24 42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M6 24 L12 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M36 24 L42 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '13', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M24 6V14M24 34V42M6 24H14M34 24H42', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '4', fill: '#E76F51', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,10 +19,9 @@ export const FileSpreadsheetIcon = forwardRef<SVGSVGElement, IconProps>((props, 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M12 7 L28 7 L38 17 L38 41 L12 41 Z" fill="#FAEDCD"/>
-<path d="M28 7 L28 17 L38 17" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<rect x="16" y="22" width="16" height="12" rx="1" fill="#588157" stroke="none"/>
-<path d="M16 28 L32 28 M21 22 L21 34 M27 22 L27 34" stroke="#FAEDCD" strokeWidth={sw(1.8)} fill="none"/>
+<path d="M10 9Q10 6 14 6H28L39 17V39Q39 42 35 42H14Q10 42 10 38Z" fill="#FAEDCD"/>
+<path d="M28 6V17H39Z" fill="#E9C46A"/>
+<path d="M16 23H32V35H16ZM24 23V35M16 29H32" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
 
     </svg>
   );

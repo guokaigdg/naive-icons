@@ -11,13 +11,9 @@ export const ForestIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 34 L14 20 L20 34 Z', fill: '#588157' }));
-      children.push(h('path', { d: 'M18 34 L25 13 L32 34 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M30 34 L36 21 L42 34 Z', fill: '#588157' }));
-      children.push(h('rect', { x: '12', y: '34', width: '4', height: '5', fill: '#8B5E3C', stroke: 'none' }));
-      children.push(h('rect', { x: '23', y: '34', width: '4', height: '5', fill: '#8B5E3C', stroke: 'none' }));
-      children.push(h('rect', { x: '34', y: '34', width: '4', height: '5', fill: '#8B5E3C', stroke: 'none' }));
-      children.push(h('path', { d: 'M6 40 H42', stroke: '#8B5E3C', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M14 41V35M32 41V35', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M14 8L6 22H11L5 35H23L17 22H21Z', fill: '#588157' }));
+      children.push(h('path', { d: 'M31 12L20 35H42Z', fill: '#2A9D8F' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

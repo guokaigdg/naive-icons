@@ -19,10 +19,10 @@ export const FileClockIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M12 6 L12 42 L36 42 L36 18 L24 6 Z" fill="#FAEDCD"/>
-<path d="M24 6 L24 18 L36 18" fill="#F4A6A4"/>
-<circle cx="29" cy="31" r="8" fill="#FFFFFF"/>
-<path d="M29 26.5 L29 31 L33 34" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M10 9Q10 6 14 6H28L39 17V39Q39 42 35 42H14Q10 42 10 38Z" fill="#FAEDCD"/>
+<path d="M28 6V17H39Z" fill="#E9C46A"/>
+<circle cx="24" cy="29" r="8" fill="#2A9D8F"/>
+<path d="M24 25V29L28 29" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

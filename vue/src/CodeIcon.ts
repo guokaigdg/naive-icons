@@ -11,9 +11,8 @@ export const CodeIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M17 13 L 7 24 L 17 35', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M31 13 L 41 24 L 31 35', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M27 9 L 21 39', stroke: '#E76F51', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M15 15L6 24L15 33M33 15L42 24L33 33', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M28 9L20 39', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

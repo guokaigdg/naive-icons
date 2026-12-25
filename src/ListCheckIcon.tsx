@@ -19,12 +19,8 @@ export const ListCheckIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 12 L11 15 L16 9" strokeWidth={sw(2.5)}/>
-<path d="M22 12 H39"/>
-<path d="M8 24 L11 27 L16 21" strokeWidth={sw(2.5)}/>
-<path d="M22 24 H39"/>
-<path d="M8 36 L11 39 L16 33" strokeWidth={sw(2.5)}/>
-<path d="M22 36 H39"/>
+<path d="M21 11H40M21 24H40M21 37H40" fill="none" strokeWidth={sw(4)}/>
+<path d="M6 11L9 14L15 7M6 24L9 27L15 20M6 37L9 40L15 33" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

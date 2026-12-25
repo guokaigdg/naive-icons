@@ -19,11 +19,10 @@ export const VacuumCleanerIcon = forwardRef<SVGSVGElement, IconProps>((props, re
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="24" width="18" height="14" rx="4" fill="#E76F51"/>
-<circle cx="14" cy="38" r="3" fill="#264653"/>
-<circle cx="20" cy="38" r="3" fill="#264653"/>
-<path d="M26 27 C36 27 38 18 33 14" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<rect x="30" y="8" width="10" height="6" rx="2" fill="#264653"/>
+<path d="M22 36L31 14Q41 14 41 9Q41 6 37 6H33Q30 6 28 11L25 19" fill="none" strokeWidth={sw(4)}/>
+<path d="M14 28L20 14L33 19L27 31Q24 35 14 28Z" fill="#E76F51"/>
+<path d="M23 21L20 27" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M9 35L27 35Q33 35 34 42H6Z" fill="#264653"/>
 
     </svg>
   );

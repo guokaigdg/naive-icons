@@ -11,8 +11,12 @@ export const RulerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '20', width: '36', height: '9', rx: '2', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M11 20 L11 24 M16 20 L16 23 M21 20 L21 24 M26 20 L26 23 M31 20 L31 24 M36 20 L36 23', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(32 24 24)' }, [
+          h('rect', { x: '14', y: '8', width: '20', height: '32', rx: '2', fill: '#E9C46A' }),
+          h('path', { d: 'M15 14H24M15 20H20M15 27H24M15 34H20', fill: 'none', 'stroke-width': sw(3) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

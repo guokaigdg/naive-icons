@@ -19,10 +19,11 @@ export const PanelBottomIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="9" width="36" height="30" rx="4" fill="#FAEDCD"/>
-<path d="M6 30 L42 30 L42 35 C42 37.2 40.2 39 38 39 L10 39 C7.8 39 6 37.2 6 35 Z" fill="#E76F51"/>
-<rect x="11" y="14" width="14" height="5" rx="2" fill="#264653" stroke="none"/>
-<rect x="11" y="22" width="9" height="5" rx="2" fill="#2A9D8F" stroke="none"/>
+<rect x="6" y="7" width="36" height="34" rx="5" fill="#FAEDCD"/>
+<path d="M6 27H42V36Q42 41 37 41H11Q6 41 6 36Z" fill="#2A9D8F"/>
+<circle cx="15" cy="34" r="2.5" fill="#FAEDCD" stroke="none"/>
+<circle cx="24" cy="34" r="2.5" fill="#FAEDCD" stroke="none"/>
+<circle cx="33" cy="34" r="2.5" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

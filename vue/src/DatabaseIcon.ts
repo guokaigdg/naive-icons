@@ -11,9 +11,9 @@ export const DatabaseIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M11 13 L11 34 C 11 38 17 41 24 41 C 31 41 37 38 37 34 L37 13 Z', fill: '#2A9D8F' }));
-      children.push(h('ellipse', { cx: '24', cy: '13', rx: '13', ry: '5.5', fill: '#264653' }));
-      children.push(h('path', { d: 'M11 24 C 11 28 17 31 24 31 C 31 31 37 28 37 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M8 14H40V34Q24 46 8 34Z', fill: '#2A9D8F' }));
+      children.push(h('ellipse', { cx: '24', cy: '14', rx: '16', ry: '7', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M8 23Q24 35 40 23', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

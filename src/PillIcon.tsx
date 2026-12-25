@@ -19,10 +19,10 @@ export const PillIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<g transform="rotate(-35 24 24)">
-<rect x="8" y="19" width="32" height="10" rx="5" fill="#FAEDCD"/>
-<path d="M24 19 L35 19 A 5 5 0 0 1 35 29 L24 29 Z" fill="#E76F51" stroke="none"/>
-<path d="M24 19 L24 29" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
+<g transform="rotate(41 24 24)">
+<path d="M15 15C15 4 33 4 33 15V33C33 44 15 44 15 33Z" fill="#FAEDCD"/>
+<path d="M15 24H33V33C33 44 15 44 15 33Z" fill="#E76F51"/>
+<path d="M21 28V33" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 </g>
 
     </svg>

@@ -20,10 +20,7 @@ export const BasketballIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
       {props.title ? <title>{props.title}</title> : null}
 
 <circle cx="24" cy="24" r="18" fill="#E76F51"/>
-<path d="M24 6 L24 42" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)}/>
-<path d="M6 24 L42 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)}/>
-<path d="M11 12 C 17 18 17 30 11 36" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)}/>
-<path d="M37 12 C 31 18 31 30 37 36" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)}/>
+<path d="M7 24H41M24 7V41M12 12Q27 24 12 36M36 12Q21 24 36 36" fill="none" strokeWidth={sw(3)} transform="rotate(-21 24 24)"/>
 
     </svg>
   );

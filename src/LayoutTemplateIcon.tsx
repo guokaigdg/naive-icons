@@ -19,9 +19,10 @@ export const LayoutTemplateIcon = forwardRef<SVGSVGElement, IconProps>((props, r
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="7" width="36" height="11" rx="3" fill="#2A9D8F"/>
-<rect x="6" y="22" width="16" height="19" rx="3" fill="#E9C46A"/>
-<rect x="26" y="22" width="16" height="19" rx="3" fill="#264653"/>
+<rect x="6" y="8" width="36" height="32" rx="5" fill="#FAEDCD"/>
+<rect x="8" y="10" width="32" height="8" rx="2" fill="#2A9D8F" stroke="none"/>
+<rect x="11" y="20" width="10" height="16" rx="3" fill="#E9C46A"/>
+<path d="M25 24H35M25 32H32" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

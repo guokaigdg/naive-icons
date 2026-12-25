@@ -19,9 +19,8 @@ export const MenuIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<line x1="10" y1="15" x2="38" y2="15" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<line x1="10" y1="24" x2="38" y2="24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<line x1="14" y1="33" x2="34" y2="33" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
+<path d="M8 11H40M8 37H40" fill="none" stroke="#264653" strokeWidth={sw(5)}/>
+<path d="M8 24H32" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
 
     </svg>
   );

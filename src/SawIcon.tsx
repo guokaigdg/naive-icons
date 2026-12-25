@@ -19,9 +19,10 @@ export const SawIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 26 L32 18 L34 18 L34 32 L8 30 Z" fill="#FAEDCD"/>
-<rect x="34" y="16" width="8" height="18" rx="3" fill="#8B5E3C" stroke="none"/>
-<path d="M10 30 L14 26 L18 30 L22 26 L26 29 L30 26" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
+<path d="M6 26L29 10L36 21L32 26L28 25L25 30L21 29L18 34L14 33L11 38Z" fill="#FAEDCD"/>
+<path d="M26 12L33 7Q35 6 37 9L42 17Q43 19 41 21L35 25Z" fill="#8B5E3C"/>
+<path d="M33 13L37 19" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M12 26L23 19" fill="none" stroke="#8B5E3C" strokeWidth={sw(2.5)}/>
 
     </svg>
   );

@@ -19,9 +19,8 @@ export const ExternalLinkIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M26.5 25 L26.5 32 Q26.5 38 20.5 38 L12 38 Q6 38 6 32 L6 20 Q6 14 12 14 L20.5 14" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(5)}/>
-<path d="M19 25 L30.9 13.1" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
-<path d="M33 18.8 L33 11 L25.2 11" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
+<path d="M20 11H9Q6 11 6 15V37Q6 41 10 41H33Q37 41 37 37V26" fill="none" strokeWidth={sw(4)}/>
+<path d="M19 29L40 8M27 8H40V21" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
 
     </svg>
   );

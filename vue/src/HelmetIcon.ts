@@ -11,9 +11,9 @@ export const HelmetIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M9 28 C9 15 16 8 24 8 C32 8 39 15 39 28 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M7 27 C7 25 9 24 11 24 H37 C39 24 41 25 41 28 C41 30 39 31 37 31 H11 C9 31 7 30 7 27 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M18 15 C21 12 27 12 30 15', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M7 26Q7 8 24 8Q41 8 41 26H28L22 38H13Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M19 18H40V25H25L21 31H16Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M28 33L38 37V26', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

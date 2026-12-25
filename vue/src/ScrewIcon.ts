@@ -11,13 +11,16 @@ export const ScrewIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '19.5', y: '15', width: '9', height: '18', fill: '#264653' }));
-      children.push(h('path', { d: 'M19.5 19 H16 M28.5 19 H32 M19.5 24 H16 M28.5 24 H32 M19.5 29 H16 M28.5 29 H32', stroke: '#264653', 'stroke-width': sw(2.4), fill: 'none' }));
-      children.push(h('path', { d: 'M19.5 33 H28.5 L24 41 Z', fill: '#264653' }));
-      children.push(h('rect', { x: '13.5', y: '5.5', width: '21', height: '8', rx: '3', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M17.5 9.5 H30.5', stroke: '#264653', 'stroke-width': sw(2.4), fill: 'none' }));
-      children.push(h('path', { d: 'M24 6.5 V12.5', stroke: '#264653', 'stroke-width': sw(2.4), fill: 'none' }));
-      children.push(h('path', { d: 'M22.8 17 V31', stroke: '#FAEDCD', 'stroke-width': sw(1.6), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'translate(0 2)' }, [
+          h('g', { transform: 'rotate(29 24 24)' }, [
+          h('rect', { x: '11', y: '7', width: '26', height: '9', rx: '3', fill: '#2A9D8F' }),
+          h('path', { d: 'M18 17V34L24 41L30 34V17Z', fill: '#264653' }),
+          h('path', { d: 'M19 24L29 21M19 30L29 27M22 35L28 33', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }),
+          h('path', { d: 'M24 10V15', fill: 'none', 'stroke-width': sw(3) }),
+        ]),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

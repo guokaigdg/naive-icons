@@ -19,12 +19,12 @@ export const SyringeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="17" y="12" width="14" height="18" rx="2" fill="#FAEDCD"/>
-<rect x="20" y="6" width="8" height="6" fill="#2A9D8F"/>
-<rect x="19" y="20" width="10" height="8" fill="#E76F51" stroke="none"/>
-<path d="M24 30 L24 42" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M19 34 L29 34" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<path d="M20 27 L28 27" stroke="#FAEDCD" strokeWidth={sw(1.5)} fill="none"/>
+<g transform="rotate(42 24 24)">
+<path d="M24 6V15M18 6H30M24 33V44" fill="none" strokeWidth={sw(3)}/>
+<rect x="17" y="13" width="14" height="21" rx="3" fill="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M19 23H29V31Q29 32 27 32H21Q19 32 19 31Z" fill="#2A9D8F" stroke="none"/>
+<path d="M13 13H35M18 19H22M18 25H22" fill="none" strokeWidth={sw(3.2)}/>
+</g>
 
     </svg>
   );

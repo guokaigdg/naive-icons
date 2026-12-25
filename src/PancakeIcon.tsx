@@ -19,13 +19,10 @@ export const PancakeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<ellipse cx="24" cy="33.5" rx="17" ry="5.5" fill="#8B5E3C" strokeWidth={sw(2.5)}/>
-<ellipse cx="24" cy="27" rx="16.5" ry="5.2" fill="#E9C46A" strokeWidth={sw(2.5)}/>
-<ellipse cx="24" cy="20.5" rx="16" ry="5" fill="#FAEDCD" strokeWidth={sw(2.5)}/>
-<rect x="19.5" y="12" width="9" height="6.5" rx="1.5" transform="rotate(-6 24 15)" fill="#E9C46A"/>
-<path d="M13 20 C 13 17.5 35 17.5 35 20" stroke="#E76F51" strokeWidth={sw(2.4)} fill="none"/>
-<circle cx="20" cy="31" r="1.2" fill="#FAEDCD" stroke="none"/>
-<circle cx="28" cy="32.5" r="1.2" fill="#FAEDCD" stroke="none"/>
+<path d="M10 29C1 33 7 41 24 41C41 41 47 33 38 29C46 25 41 19 37 19C44 13 33 9 24 9C15 9 4 13 11 19Q3 24 10 29Z" fill="#E9C46A"/>
+<path d="M11 19Q24 24 37 19M10 29Q24 35 38 29" fill="none" strokeWidth={sw(3)}/>
+<path d="M12 15Q21 8 36 14Q38 18 30 18Q22 23 12 15Z" fill="#8B5E3C" stroke="none"/>
+<rect x="17" y="6" width="13" height="10" rx="3" fill="#FAEDCD" strokeWidth={sw(3)} transform="rotate(12 24 11)"/>
 
     </svg>
   );

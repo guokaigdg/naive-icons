@@ -19,9 +19,11 @@ export const PliersIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 22 L19 9 M24 22 L29 9" stroke="#264653" strokeWidth={sw(4.5)} fill="none"/>
-<path d="M24 22 L16 40 M24 22 L32 40" stroke="#E76F51" strokeWidth={sw(5)} fill="none"/>
-<circle cx="24" cy="22" r="3.5" fill="#E9C46A"/>
+<g transform="rotate(-33 24 24)">
+<path d="M21 8Q13 14 22 20Q33 29 33 40M27 8Q35 14 26 20Q15 29 15 38" fill="none" strokeWidth={sw(5)}/>
+<path d="M17 30L15 38M31 30L33 40" fill="none" stroke="#2A9D8F" strokeWidth={sw(7)}/>
+<circle cx="24" cy="21" r="5" fill="#E9C46A" strokeWidth={sw(3)}/>
+</g>
 
     </svg>
   );

@@ -10,8 +10,8 @@ export const PieChartIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M24 24 L24 8 A 16 16 0 0 1 39.31 16 Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M21.5 11V26.5H37A15.5 15.5 0 1 1 21.5 11Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M28 6A14 14 0 0 1 42 20H28Z', fill: '#E76F51' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

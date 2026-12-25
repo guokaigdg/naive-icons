@@ -19,15 +19,12 @@ export const GiraffeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<ellipse cx="18" cy="32" rx="11" ry="7" fill="#E9C46A"/>
-<path d="M24 31 L26 13 L31 13 L28 33 Z" fill="#E9C46A"/>
-<ellipse cx="30" cy="11" rx="6" ry="4" fill="#E9C46A"/>
-<path d="M27 7 L27 10 M33 7 L33 10" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<path d="M14 39 L13 42 M20 39 L20 42 M25 39 L25 42" stroke="#8B5E3C" strokeWidth={sw(3)} fill="none"/>
-<circle cx="29" cy="10" r="1.2" fill="#2A2A2A" stroke="none"/>
-<circle cx="17" cy="30" r="2" fill="#8B5E3C" stroke="none"/>
-<circle cx="22" cy="34" r="2" fill="#8B5E3C" stroke="none"/>
-<circle cx="28" cy="20" r="1.8" fill="#8B5E3C" stroke="none"/>
+<path d="M15 13L13 7M25 13L26 6" fill="none" stroke="#8B5E3C" strokeWidth={sw(4)}/>
+<path d="M13 41L15 21Q8 21 7 13L16 15Q24 9 30 17L39 23Q43 31 34 32L25 29L26 41Z" fill="#E9C46A"/>
+<path d="M15 27Q26 29 15 34Z" fill="#8B5E3C" stroke="none"/>
+<path d="M24 33Q17 37 24 39Z" fill="#8B5E3C" stroke="none"/>
+<circle cx="25" cy="19" r="2.3" fill="#2A2A2A" stroke="none"/>
+<ellipse cx="34" cy="26" rx="4" ry="3" fill="#8B5E3C" stroke="none"/>
 
     </svg>
   );

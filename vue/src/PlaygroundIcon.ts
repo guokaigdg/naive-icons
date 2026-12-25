@@ -11,9 +11,9 @@ export const PlaygroundIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M7 40 V10 H41 V40', fill: 'none' }));
-      children.push(h('path', { d: 'M19 10 V30 M29 10 V30', 'stroke-width': sw(2.5) }));
-      children.push(h('rect', { x: '17', y: '30', width: '14', height: '4', rx: '1', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M6 40L13 8H36L42 40M13 8L18 40', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M19 10L22 29M31 10L34 29', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('rect', { x: '18', y: '27', width: '19', height: '7', rx: '3', fill: '#E76F51', 'stroke-width': sw(3), transform: 'rotate(-8 27 30)' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

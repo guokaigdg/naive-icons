@@ -10,13 +10,18 @@ export const TvRemoteIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M15 13 C15 9 17 7 24 7 C31 7 33 9 33 13 L33 36 C33 40 31 42 24 42 C17 42 15 40 15 36 Z', fill: '#264653' }));
-      children.push(h('circle', { cx: '24', cy: '12', r: '2.2', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('rect', { x: '19', y: '17', width: '10', height: '8', rx: '2', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('circle', { cx: '20.5', cy: '31', r: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '28', cy: '31', r: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '20.5', cy: '37', r: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '28', cy: '37', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(24 24 24)' }, [
+          h('rect', { x: '15', y: '7', width: '18', height: '34', rx: '5', fill: '#264653' }),
+          h('circle', { cx: '20', cy: '13', r: '3', fill: '#E76F51', stroke: 'none' }),
+          h('circle', { cx: '28', cy: '13', r: '2', fill: '#FAEDCD', stroke: 'none' }),
+          h('circle', { cx: '20', cy: '29', r: '2', fill: '#FAEDCD', stroke: 'none' }),
+          h('circle', { cx: '28', cy: '29', r: '2', fill: '#FAEDCD', stroke: 'none' }),
+          h('circle', { cx: '20', cy: '35', r: '2', fill: '#FAEDCD', stroke: 'none' }),
+          h('circle', { cx: '28', cy: '35', r: '2', fill: '#FAEDCD', stroke: 'none' }),
+          h('circle', { cx: '24', cy: '21', r: '6', fill: '#2A9D8F', stroke: 'none' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

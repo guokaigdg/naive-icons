@@ -19,10 +19,9 @@ export const CrownIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 16 L8 34 L40 34 L40 16 L32 24 L24 12 L16 24 Z" fill="#E9C46A"/>
-<circle cx="16" cy="28" r="2" fill="#E76F51" stroke="none"/>
-<circle cx="24" cy="28" r="2" fill="#2A9D8F" stroke="none"/>
-<circle cx="32" cy="28" r="2" fill="#264653" stroke="none"/>
+<path d="M7 14L17 21L24 8L31 21L41 14L36 37H12Z" fill="#E9C46A"/>
+<path d="M11 30H37" fill="none" strokeWidth={sw(3)}/>
+<circle cx="24" cy="24" r="4" fill="#E76F51" stroke="none"/>
 
     </svg>
   );

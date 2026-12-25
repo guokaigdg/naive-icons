@@ -19,9 +19,11 @@ export const VoicemailIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M14 26 L34 26" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4)} fill="none"/>
-<circle cx="14" cy="26" r="7" fill="#2A9D8F"/>
-<circle cx="34" cy="26" r="7" fill="#E76F51"/>
+<path d="M14 33H34" fill="none" strokeWidth={sw(4)}/>
+<circle cx="14" cy="25" r="8.5" fill="#2A9D8F"/>
+<circle cx="34" cy="25" r="8.5" fill="#E76F51"/>
+<circle cx="14" cy="25" r="3.8" fill="#FFFFFF" stroke="none"/>
+<circle cx="34" cy="25" r="3.8" fill="#FFFFFF" stroke="none"/>
 
     </svg>
   );

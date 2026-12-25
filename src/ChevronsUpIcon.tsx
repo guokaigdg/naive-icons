@@ -19,8 +19,10 @@ export const ChevronsUpIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M12 22 L24 11 L36 22" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<path d="M12 37 L24 26 L36 37" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
+<g transform="rotate(270 24 24)">
+<path d="M9 13L20 24L9 35" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
+<path d="M25 13L36 24L25 35" fill="none" strokeWidth={sw(5)}/>
+</g>
 
     </svg>
   );

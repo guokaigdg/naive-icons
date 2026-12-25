@@ -11,10 +11,9 @@ export const FileIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 6 L12 42 L36 42 L36 18 L24 6 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M24 6 L24 18 L36 18', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M16 26 L32 26', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }));
-      children.push(h('path', { d: 'M16 32 L28 32', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }));
+      children.push(h('path', { d: 'M10 9Q10 6 14 6H28L39 17V39Q39 42 35 42H14Q10 42 10 38Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M28 6V17H39Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M17 21H28M17 28H33M17 35H25', fill: 'none', stroke: '#264653', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,12 +19,12 @@ export const RollEyesIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="16" fill="#E9C46A"/>
-<circle cx="17" cy="21" r="4" fill="#FFFFFF" stroke="none"/>
-<circle cx="31" cy="21" r="4" fill="#FFFFFF" stroke="none"/>
-<circle cx="17" cy="18" r="1.8" fill="#2A2A2A" stroke="none"/>
-<circle cx="31" cy="18" r="1.8" fill="#2A2A2A" stroke="none"/>
-<path d="M18 30 H30" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<circle cx="24" cy="24" r="18" fill="#E9C46A"/>
+<circle cx="17" cy="19" r="6" fill="#FFFFFF" stroke="none"/>
+<circle cx="31" cy="19" r="6" fill="#FFFFFF" stroke="none"/>
+<circle cx="16" cy="16" r="3" fill="#2A2A2A" stroke="none"/>
+<circle cx="30" cy="16" r="3" fill="#2A2A2A" stroke="none"/>
+<path d="M20 31H29" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

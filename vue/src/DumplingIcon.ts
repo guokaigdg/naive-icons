@@ -11,8 +11,12 @@ export const DumplingIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 32 C8 24 14 18 24 18 C34 18 40 24 40 32 C40 37 33 40 24 40 C15 40 8 37 8 32 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M12 27 L17 22 L22 25 L27 21 L33 27', stroke: '#E9C46A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(-24 24 24)' }, [
+          h('path', { d: 'M6 29Q6 18 12 18Q13 12 20 13Q24 8 29 13Q36 12 37 19Q43 22 42 29Q25 42 6 29Z', fill: '#FAEDCD' }),
+          h('path', { d: 'M8 29Q23 13 40 29M13 18L17 23M23 14L24 20M34 17L31 22', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(2.7) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

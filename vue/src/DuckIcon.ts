@@ -11,11 +11,10 @@ export const DuckIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 30 C6 22 12 18.5 21 18.5 C30 18.5 39 21.5 39 29 C39 35 32 38.5 22 38.5 C13 38.5 6 36.5 6 30 Z', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '32', cy: '12.5', r: '6.2', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M37 11.5 L43.5 14 L37.5 16.5 Z', fill: '#E76F51', 'stroke-width': sw(2.5) }));
-      children.push(h('circle', { cx: '33.5', cy: '11', r: '1.1', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M15 27 C18 23.5 25 23 28 27 C25 29.5 19 30 15 27 Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M6 21L17 24Q14 9 25 8C36 6 39 19 33 24C41 30 35 40 22 40Q6 40 6 21Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M33 15L43 17Q42 23 33 22Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('circle', { cx: '28', cy: '15', r: '2.2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M15 29Q20 35 26 30', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

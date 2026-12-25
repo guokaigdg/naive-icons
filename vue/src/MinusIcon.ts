@@ -11,8 +11,8 @@ export const MinusIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M15 24 L 33 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4.5) }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '18', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M14 24H34', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

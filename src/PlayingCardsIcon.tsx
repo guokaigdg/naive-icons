@@ -19,9 +19,9 @@ export const PlayingCardsIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="13" width="21" height="27" rx="4" fill="#264653"/>
-<rect x="18" y="10" width="21" height="28" rx="4" fill="#FAEDCD"/>
-<path d="M31 24 C31 24 30 23 28.5 23 C27 23 26.5 25 27.5 26.5 C28.5 28 31 30 31 30 L34.5 26.5 C36 25 35 23 33.5 23 C32 23 31 24 31 24 Z" fill="#E76F51" stroke="none"/>
+<rect x="9" y="10" width="23" height="26" rx="4" fill="#2A9D8F" transform="rotate(-12 24 24)"/>
+<rect x="16" y="12" width="23" height="29" rx="4" fill="#FAEDCD" transform="rotate(9 24 24)"/>
+<path d="M28 18L34 26L28 34L22 26Z" fill="#E76F51" stroke="none" transform="rotate(9 24 24)"/>
 
     </svg>
   );

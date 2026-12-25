@@ -11,9 +11,9 @@ export const StickyNoteIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M7 7 L41 7 L41 34 L34 41 L7 41 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M41 34 L34 34 L34 41 Z', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M13 15 L33 15 M13 23 L29 23 M13 31 L24 31', stroke: '#8B5E3C', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M7 8H41V29Q40 40 23 41H7Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M24 41Q28 35 27 28H41Q39 38 24 41Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M14 17H30M14 24H21', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

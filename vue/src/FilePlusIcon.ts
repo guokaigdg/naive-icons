@@ -11,9 +11,9 @@ export const FilePlusIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 6 L12 42 L36 42 L36 18 L24 6 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M24 6 L24 18 L36 18', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M24 25 L24 34 M20 29.5 L28 29.5', stroke: '#2A9D8F', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('path', { d: 'M10 9Q10 6 14 6H28L39 17V39Q39 42 35 42H14Q10 42 10 38Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M28 6V17H39Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M16 29H32M24 21V37', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

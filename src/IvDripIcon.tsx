@@ -19,11 +19,10 @@ export const IvDripIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 6 H40 M24 6 V12" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M15 12 H33 V34 C33 37 30 39 27 39 H21 C18 39 15 37 15 34 Z" fill="#FAEDCD"/>
-<path d="M16.5 24 H31.5 V34 C31.5 36.5 29.5 38 27 38 H21 C18.5 38 16.5 36.5 16.5 34 Z" fill="#2A9D8F" stroke="none"/>
-<path d="M24 39 V43" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="24" cy="41" r="2.5" fill="#E9C46A" stroke="none"/>
+<path d="M24 11V6M19 6H29M24 32V37Q24 42 31 42H37" fill="none" strokeWidth={sw(3)}/>
+<rect x="13" y="10" width="22" height="23" rx="5" fill="#FAEDCD"/>
+<path d="M15 21Q24 25 33 20V28Q33 31 29 31H19Q15 31 15 28Z" fill="#2A9D8F" stroke="none"/>
+<path d="M24 14V20M21 17H27" fill="none" stroke="#E76F51" strokeWidth={sw(3)}/>
 
     </svg>
   );

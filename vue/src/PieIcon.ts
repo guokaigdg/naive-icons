@@ -11,9 +11,9 @@ export const PieIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 9 L39 32 C31 38 17 38 9 32 Z', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M9 32 C17 38 31 38 39 32 L37 37 C29 41 19 41 11 37 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M21 19 C22 24 23 28 25 32', stroke: '#E76F51', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('ellipse', { cx: '24', cy: '29', rx: '16', ry: '8', fill: '#8B5E3C' }));
+      children.push(h('ellipse', { cx: '24', cy: '22', rx: '16', ry: '9', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M13 20L19 17L25 22L30 18L34 23', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

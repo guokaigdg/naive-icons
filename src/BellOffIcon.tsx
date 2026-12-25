@@ -19,10 +19,12 @@ export const BellOffIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M11 32 C 11 14 37 14 37 32 Z" fill="#FAEDCD" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<path d="M9 32 L39 32" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)}/>
-<path d="M20 36 C 20 40 28 40 28 36" fill="#2A2A2A"/>
-<path d="M10 39 L38 11" stroke="#E76F51" strokeWidth={sw(4.5)}/>
+<path d="M24 7V10" fill="none" strokeWidth={sw(4)}/>
+<circle cx="24" cy="36" r="6" fill="#E76F51"/>
+<path d="M11 35Q7 35 10 30L13 25V21C13 6 35 6 35 21V25L38 30Q41 35 37 35Z" fill="#E9C46A"/>
+<path d="M19 22Q19 17 22 16" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M8 39L40 9" fill="none" stroke="#FAEDCD" strokeWidth={sw(6)}/>
+<path d="M8 39L40 9" fill="none" strokeWidth={sw(3.5)}/>
 
     </svg>
   );

@@ -19,17 +19,13 @@ export const BookshelfIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="5" width="32" height="38" rx="2" fill="#8B5E3C"/>
-<rect x="11.5" y="8.5" width="25" height="31" fill="#FAEDCD" stroke="none"/>
-<path d="M11.5 21 H36.5 M11.5 32.5 H36.5" stroke="#8B5E3C" strokeWidth={sw(2.4)} fill="none"/>
-<rect x="14" y="10" width="4.5" height="10" fill="#E76F51" strokeWidth={sw(2.2)}/>
-<rect x="20" y="11.5" width="4.5" height="8.5" fill="#2A9D8F" strokeWidth={sw(2.2)}/>
-<rect x="26" y="9.5" width="4.5" height="10.5" fill="#E9C46A" strokeWidth={sw(2.2)}/>
-<rect x="14" y="23" width="4.5" height="8.5" fill="#2A9D8F" strokeWidth={sw(2.2)}/>
-<rect x="20" y="24.5" width="4.5" height="7" fill="#F4A6A4" strokeWidth={sw(2.2)}/>
-<rect x="28" y="23" width="4.5" height="8.5" fill="#E76F51" strokeWidth={sw(2.2)}/>
-<rect x="15" y="34.5" width="4.5" height="4.5" fill="#E9C46A" strokeWidth={sw(2.2)}/>
-<rect x="21" y="34.5" width="4.5" height="4.5" fill="#2A9D8F" strokeWidth={sw(2.2)}/>
+<rect x="7" y="7" width="33" height="35" rx="2" fill="#8B5E3C"/>
+<path d="M8 25H40" fill="none" strokeWidth={sw(3)}/>
+<rect x="11" y="14" width="11" height="9" rx="1" fill="#FAEDCD" stroke="none"/>
+<rect x="25" y="10" width="9" height="13" rx="1" fill="#E9C46A" stroke="none"/>
+<rect x="11" y="26" width="5" height="12" rx="1" fill="#2A9D8F" stroke="none"/>
+<rect x="19" y="27" width="11" height="11" rx="1" fill="#F4A6A4" stroke="none"/>
+<rect x="31" y="27" width="6" height="11" rx="1" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

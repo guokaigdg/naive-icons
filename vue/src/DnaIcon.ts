@@ -11,9 +11,13 @@ export const DnaIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 15 C16 15 16 33 26 33 C36 33 36 15 42 15', stroke: '#2A9D8F', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M6 33 C16 33 16 15 26 15 C36 15 36 33 42 33', stroke: '#E76F51', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M12 18 V30 M18 21 V27 M30 21 V27 M36 18 V30', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(41 24 24)' }, [
+          h('path', { d: 'M16 8H32M16 23H32M18 28H30M19 39H29', fill: 'none', 'stroke-width': sw(2.6) }),
+          h('path', { d: 'M14 8C14 15 34 15 34 24C34 32 14 33 14 40', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4.2) }),
+          h('path', { d: 'M34 8C34 15 14 15 14 24C14 32 34 33 34 40', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4.2) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

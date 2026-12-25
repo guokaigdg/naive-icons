@@ -11,10 +11,9 @@ export const FlagCheckIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 7.5 L14 41', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M14 10 C 20.5 6.4 27 13.5 33.5 10 L33.5 22.5 C 27 26 20.5 18.9 14 22.5 Z', fill: '#588157' }));
-      children.push(h('path', { d: 'M19 15.4 L22.2 18.6 L28.6 12.2', stroke: '#FFFFFF', 'stroke-width': sw(3.2), fill: 'none' }));
-      children.push(h('circle', { cx: '14', cy: '7.5', r: '2.2', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M9 7V42', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M9 10Q17 11 24 8Q32 5 40 9V27Q33 24 25 28Q17 28 9 28Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M18 17L23 21L32 13', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

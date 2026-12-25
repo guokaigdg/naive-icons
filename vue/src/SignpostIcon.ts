@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const SignpostIcon = defineComponent({
   name: 'SignpostIcon',
@@ -8,11 +8,12 @@ export const SignpostIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '22', y: '14', width: '4', height: '28', fill: '#8B5E3C' }));
-      children.push(h('path', { d: 'M10 14 L32 14 L36 18 L32 22 L10 22 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M38 26 L16 26 L12 30 L16 34 L38 34 Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M24 6V42', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M6 10H33L41 16L33 22H6Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M42 27H14L7 33L14 39H42Z', fill: '#2A9D8F' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

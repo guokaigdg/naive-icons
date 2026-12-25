@@ -11,10 +11,10 @@ export const MailMinusIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '13', width: '36', height: '24', rx: '3', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M8 15 L24 28 L40 15', stroke: props.color ?? '#2A2A2A', fill: 'none' }));
-      children.push(h('circle', { cx: '37', cy: '11', r: '5.5', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M34 11 L40 11', stroke: '#FFFFFF', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('rect', { x: '7', y: '13', width: '32', height: '26', rx: '5', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M9 16L23 27L38 16', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '34', cy: '15', r: '8', fill: '#E76F51', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M29 15H39', fill: 'none', stroke: '#FFFFFF', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

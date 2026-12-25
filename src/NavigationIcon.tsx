@@ -19,8 +19,8 @@ export const NavigationIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 7 L37 38 L24 31 L11 38 Z" fill="#264653"/>
-<path d="M24 15 L31 33 L24 28 L17 33 Z" fill="#FAEDCD" stroke="none"/>
+<path d="M7 30L40 8L28 42L22 32Z" fill="#2A9D8F"/>
+<path d="M20 30L33 18L26 29Z" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

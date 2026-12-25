@@ -19,13 +19,14 @@ export const LobsterIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M17 18 C12 17 7 15 6 11 C5 8 8 6 11 9 C14 12 16 15 17 18 Z" fill="#E76F51"/>
-<path d="M31 18 C36 17 41 15 42 11 C43 8 40 6 37 9 C34 12 32 15 31 18 Z" fill="#E76F51"/>
-<path d="M18 20 C16 24 16 30 18 35 L20 40 L28 40 L30 35 C32 30 32 24 30 20 C28 17 20 17 18 20 Z" fill="#E76F51"/>
-<path d="M18 26 L30 26 M18 33 L30 33" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
-<path d="M22 40 L18 43 L24 42 L30 43 L26 40" fill="#E76F51" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)}/>
-<path d="M20 8 L18 14 M24 7 L24 13 M28 8 L30 14" stroke="#264653" strokeWidth={sw(2)} fill="none"/>
-<circle cx="24" cy="21" r="1.5" fill="#2A2A2A" stroke="none"/>
+<path d="M20 23Q12 26 11 17M28 23Q37 25 37 16M22 18L20 7M26 18L28 7" fill="none" strokeWidth={sw(3)}/>
+<path d="M11 6L13 13L18 9C23 21 1 26 7 11L11 6Z" fill="#E76F51" strokeWidth={sw(3)}/>
+<path d="M36 6Q46 11 40 18C34 23 28 18 30 8L35 13Z" fill="#E76F51" strokeWidth={sw(3)}/>
+<path d="M24 32Q35 34 34 42Q28 43 24 40Q20 43 14 42Q13 34 24 32Z" fill="#E76F51" stroke="none"/>
+<path d="M17 23C17 13 31 13 31 23Q31 34 24 37Q17 34 17 23Z" fill="#E76F51" strokeWidth={sw(3)}/>
+<circle cx="21" cy="22" r="1.8" fill="#2A2A2A" stroke="none"/>
+<circle cx="27" cy="22" r="1.8" fill="#2A2A2A" stroke="none"/>
+<path d="M18 28Q24 31 30 28" fill="none" strokeWidth={sw(2.5)}/>
 
     </svg>
   );

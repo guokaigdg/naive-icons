@@ -11,10 +11,10 @@ export const TapeMeasureIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '18', cy: '28', r: '10', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '18', cy: '28', r: '4', fill: '#264653', stroke: 'none' }));
-      children.push(h('rect', { x: '26', y: '22', width: '16', height: '6', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M30 22 L30 25 M34 22 L34 25 M38 22 L38 25', stroke: '#264653', 'stroke-width': sw(1.5), fill: 'none' }));
+      children.push(h('path', { d: 'M6 18V30C6 37 18 38 27 36H42V25H30V18Z', fill: '#2A9D8F' }));
+      children.push(h('ellipse', { cx: '18', cy: '18', rx: '12', ry: '8', fill: '#E9C46A' }));
+      children.push(h('ellipse', { cx: '18', cy: '18', rx: '5', ry: '3', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M13 28V31M20 29V32M27 28V31M34 27V30', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

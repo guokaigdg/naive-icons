@@ -11,10 +11,10 @@ export const LungsIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '21', y: '7', width: '6', height: '9', rx: '3', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M24 15 L19 22 M24 15 L29 22', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M19 20 C13 20 9 27 9 33 C9 39 14 42 19 40 C22 39 22 34 22 29 V22 Z', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M29 20 C35 20 39 27 39 33 C39 39 34 42 29 40 C26 39 26 34 26 29 V22 Z', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M24 6V16', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M20 18Q20 10 14 15C8 20 5 31 6 37C7 43 15 37 20 35Q22 33 20 18Z', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M28 18Q28 10 34 15C40 20 43 31 42 37C41 43 33 37 28 35Q26 33 28 18Z', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M24 16L13 27M24 16L35 27', fill: 'none', stroke: '#264653', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

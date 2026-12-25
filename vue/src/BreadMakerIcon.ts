@@ -11,12 +11,11 @@ export const BreadMakerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M16 10 C 16 5.5 32 5.5 32 10 Z', fill: '#E9C46A', 'stroke-width': sw(2) }));
-      children.push(h('rect', { x: '8', y: '18', width: '32', height: '22', rx: '4', fill: '#264653' }));
-      children.push(h('rect', { x: '10', y: '10', width: '28', height: '9', rx: '4', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '12', y: '24', width: '14', height: '10', rx: '2', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '20.5', cy: '29', r: '2', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M28 26.5 H35 M28 30.5 H35', stroke: '#FAEDCD', 'stroke-width': sw(1.8), fill: 'none' }));
+      children.push(h('rect', { x: '8', y: '9', width: '32', height: '31', rx: '8', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '13', y: '14', width: '22', height: '13', rx: '4', fill: '#264653' }));
+      children.push(h('path', { d: 'M17 23Q14 14 24 18Q34 14 31 23Z', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M19 33H27', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '32', cy: '33', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

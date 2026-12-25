@@ -11,9 +11,8 @@ export const TennisIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#588157' }));
-      children.push(h('path', { d: 'M8 18 C16 23 32 23 40 18', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M8 30 C16 25 32 25 40 30', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '17.5', fill: '#588157' }));
+      children.push(h('path', { d: 'M9 22C24 24 24 14 22 9M26 39C24 24 34 24 39 26', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

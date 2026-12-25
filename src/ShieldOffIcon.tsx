@@ -19,8 +19,9 @@ export const ShieldOffIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 6 L38 12 V24 C38 34 32 39 24 42 C16 39 10 34 10 24 V12 Z" fill="#8B5E3C"/>
-<path d="M14 34 L34 14" stroke="#FAEDCD" strokeWidth={sw(5)} fill="none"/>
+<path d="M8 12Q16 11 24 6Q32 11 40 12V23Q40 35 24 42Q8 35 8 23Z" fill="#2A9D8F"/>
+<path d="M8 39L40 9" fill="none" stroke="#FAEDCD" strokeWidth={sw(6)}/>
+<path d="M8 39L40 9" fill="none" strokeWidth={sw(3.5)}/>
 
     </svg>
   );

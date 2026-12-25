@@ -19,16 +19,12 @@ export const CalendarDaysIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="11" width="32" height="29" rx="4" fill="#FAEDCD"/>
-<path d="M8 19 L40 19" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)}/>
-<rect x="8" y="11" width="32" height="8" fill="#E76F51"/>
-<path d="M16 7 L16 15 M32 7 L32 15" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)}/>
-<circle cx="17" cy="27" r="2.4" fill="#264653" stroke="none"/>
-<circle cx="24" cy="27" r="2.4" fill="#264653" stroke="none"/>
-<circle cx="31" cy="27" r="2.4" fill="#264653" stroke="none"/>
-<circle cx="17" cy="34" r="2.4" fill="#264653" stroke="none"/>
-<circle cx="24" cy="34" r="2.4" fill="#264653" stroke="none"/>
-<circle cx="31" cy="34" r="2.4" fill="#264653" stroke="none"/>
+<rect x="7" y="10" width="34" height="31" rx="5" fill="#FAEDCD"/>
+<rect x="9" y="12" width="30" height="7" rx="2" fill="#E76F51" stroke="none"/>
+<path d="M16 6V14M32 6V14" fill="none" strokeWidth={sw(4)}/>
+<path d="M8 20H40" fill="none" strokeWidth={sw(3)}/>
+<path d="M15 24H19V28H15ZM22 24H26V28H22ZM30 24H34V28H30ZM15 32H19V36H15ZM22 32H26V36H22Z" fill="#264653" stroke="none"/>
+<circle cx="32" cy="34" r="3" fill="#E76F51" stroke="none"/>
 
     </svg>
   );

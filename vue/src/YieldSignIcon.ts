@@ -10,8 +10,8 @@ export const YieldSignIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 6 L42 38 L6 38 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 14 L34 34 L14 34 Z', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('path', { d: 'M9 9H39Q45 9 41 15L27 39Q24 44 21 39L7 15Q3 9 9 9Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M15 15H33L24 31Z', fill: '#FFFFFF', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

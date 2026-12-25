@@ -11,16 +11,13 @@ export const FrogIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '14', cy: '14', r: '6.5', fill: '#588157' }));
-      children.push(h('circle', { cx: '34', cy: '14', r: '6.5', fill: '#588157' }));
-      children.push(h('circle', { cx: '14', cy: '14', r: '3.5', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('circle', { cx: '34', cy: '14', r: '3.5', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('circle', { cx: '14', cy: '15', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '34', cy: '15', r: '1.8', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('ellipse', { cx: '24', cy: '29', rx: '16', ry: '12', fill: '#588157' }));
-      children.push(h('path', { d: 'M13 29 Q 24 39 35 29', stroke: props.color ?? '#2A2A2A', fill: 'none', 'stroke-width': sw(2.5) }));
-      children.push(h('circle', { cx: '11', cy: '33', r: '2', fill: '#F4A6A4', stroke: 'none' }));
-      children.push(h('circle', { cx: '37', cy: '33', r: '2', fill: '#F4A6A4', stroke: 'none' }));
+      children.push(h('path', { d: 'M7 26Q7 21 10 18C6 7 21 5 23 14H25C27 5 42 7 38 18Q42 22 41 28C40 43 6 43 7 26Z', fill: '#588157' }));
+      children.push(h('path', { d: 'M10 28Q24 23 38 28C36 39 12 39 10 28Z', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '16', cy: '16', r: '4.7', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('circle', { cx: '32', cy: '16', r: '4.7', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('circle', { cx: '16', cy: '16', r: '2.5', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '32', cy: '16', r: '2.5', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M16 28Q24 34 32 28', fill: 'none', 'stroke-width': sw(2.7) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

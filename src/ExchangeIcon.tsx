@@ -19,13 +19,8 @@ export const ExchangeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="8" width="20" height="12" rx="2" fill="#588157"/>
-<circle cx="16" cy="14" r="3.5" fill="#E9C46A" stroke="none"/>
-<rect x="22" y="28" width="20" height="12" rx="2" fill="#E76F51"/>
-<circle cx="32" cy="34" r="3.5" fill="#E9C46A" stroke="none"/>
-<path d="M19 22 L29 26" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<path d="M19 22 L23 21 M19 22 L20 26" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M29 26 L25 27 M29 26 L28 22" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M6 20Q6 11 15 11H29V5L41 15L29 25V19H16Q11 19 6 23Z" fill="#2A9D8F"/>
+<path d="M42 28Q42 37 33 37H19V43L7 33L19 23V29H32Q37 29 42 25Z" fill="#E76F51"/>
 
     </svg>
   );

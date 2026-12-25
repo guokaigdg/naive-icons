@@ -19,7 +19,10 @@ export const ScissorsIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 22 L11 8" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)} fill="none"/><path d="M24 22 L37 8" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)} fill="none"/><path d="M24 22 L17 31" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4)} fill="none"/><path d="M24 22 L31 31" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4)} fill="none"/><circle cx="14" cy="36" r="6.5" fill="#E76F51"/><circle cx="34" cy="36" r="6.5" fill="#E76F51"/><circle cx="24" cy="22" r="2.2" fill="#FAEDCD" stroke="none"/>
+<circle cx="13" cy="36" r="6" fill="#E9C46A"/>
+<circle cx="35" cy="36" r="6" fill="#E76F51"/>
+<path d="M11 9L31 31M37 9L17 31" fill="none" strokeWidth={sw(4)}/>
+<circle cx="24" cy="23" r="2" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

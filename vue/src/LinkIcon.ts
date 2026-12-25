@@ -11,12 +11,8 @@ export const LinkIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(
-        h('g', { transform: 'rotate(45 24 24)' }, [
-          h('rect', { x: '9', y: '17', width: '16', height: '14', rx: '7', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }),
-          h('rect', { x: '23', y: '17', width: '16', height: '14', rx: '7', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }),
-        ]),
-      );
+      children.push(h('path', { d: 'M19 15H15C3 15 3 33 15 33H19M29 15H33C45 15 45 33 33 33H29', fill: 'none', stroke: '#264653', 'stroke-width': sw(4.5) }));
+      children.push(h('path', { d: 'M16 24H32', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

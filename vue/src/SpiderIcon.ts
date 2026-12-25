@@ -11,12 +11,10 @@ export const SpiderIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '29', r: '8', fill: '#264653' }));
-      children.push(h('circle', { cx: '24', cy: '18', r: '4.5', fill: '#264653' }));
-      children.push(h('path', { d: 'M17 24 L9 18 M17 28 L8 27 M18 33 L10 38 M21 35 L17 41', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M31 24 L39 18 M31 28 L40 27 M30 33 L38 38 M27 35 L31 41', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('circle', { cx: '22', cy: '17', r: '1.3', fill: '#FFFFFF', stroke: 'none' }));
-      children.push(h('circle', { cx: '26', cy: '17', r: '1.3', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('path', { d: 'M19 19L12 13L6 16M29 19L36 13L42 16M17 22L10 20L6 26M31 22L38 20L42 26M17 27L9 29L7 35M31 27L39 29L41 35M21 29L15 36V40M27 29L33 36V40', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '24', cy: '25', r: '10', fill: '#264653' }));
+      children.push(h('circle', { cx: '20', cy: '22', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '28', cy: '22', r: '2', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

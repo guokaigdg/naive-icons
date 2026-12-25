@@ -19,8 +19,9 @@ export const ChopsticksIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M10 38 L28 10" strokeWidth={sw(3)}/>
-<path d="M16 40 L34 12" strokeWidth={sw(3)}/>
+<path d="M33 6L38 9L13 42L11 41Z" fill="#8B5E3C" strokeWidth={sw(2.8)}/>
+<path d="M20 6L25 8L9 41L7 40Z" fill="#E9C46A" strokeWidth={sw(2.8)}/>
+<path d="M18 15L21 16M29 14L32 16" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
 
     </svg>
   );

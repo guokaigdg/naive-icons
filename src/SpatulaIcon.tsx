@@ -19,10 +19,10 @@ export const SpatulaIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<g transform="rotate(-24 24 26)">
-<rect x="5.5" y="22" width="16" height="6.5" rx="3.25" fill="#8B5E3C"/>
-<path d="M19 15 L35 15 C 37.5 15 39 17 39 19.5 L39 31 C 39 33 37.5 34 35.5 34 L19 34 Z" fill="#FFFFFF"/>
-<path d="M22.5 20 L22.5 29 M27.5 20 L27.5 29 M32.5 20 L32.5 29" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)}/>
+<g transform="rotate(34 24 24)">
+<rect x="13" y="10" width="22" height="16" rx="4" fill="#E9C46A"/>
+<path d="M24 27V41" fill="none" stroke="#264653" strokeWidth={sw(5)}/>
+<path d="M19 15V21M24 15V21M29 15V21" fill="none" strokeWidth={sw(3)}/>
 </g>
 
     </svg>

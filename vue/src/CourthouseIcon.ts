@@ -11,12 +11,10 @@ export const CourthouseIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M5 19 L24 8 L43 19 Z', fill: '#E76F51' }));
-      children.push(h('rect', { x: '7', y: '19', width: '34', height: '19', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M12 24 L12 36 M36 24 L36 36', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M19 38 L19 30 C19 26 29 26 29 30 L29 38', fill: '#264653', stroke: 'none' }));
-      children.push(h('path', { d: 'M7 38 L41 38', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M11 41 L37 41', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M8 40H40M10 35H38M13 18V35M24 18V35M35 18V35', fill: 'none', 'stroke-width': sw(5) }));
+      children.push(h('path', { d: 'M6 19L24 9L42 19Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M24 7H31', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '24', cy: '15', r: '3', fill: '#E76F51', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

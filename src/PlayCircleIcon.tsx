@@ -19,8 +19,8 @@ export const PlayCircleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<path d="M19 14 L34 24 L19 34 Z" fill="none" stroke="#2A9D8F" strokeWidth={sw(4.5)} strokeLinejoin="round"/>
+<circle cx="24" cy="24" r="17" fill="none" strokeWidth={sw(3.5)}/>
+<path d="M17 14L34 24L17 34Z" fill="#2A9D8F"/>
 
     </svg>
   );

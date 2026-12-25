@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const CloudLightningIcon = defineComponent({
   name: 'CloudLightningIcon',
@@ -8,10 +8,12 @@ export const CloudLightningIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M15 26 C 10 26 8 19 13 17 C 13 11 22 9 26 14 C 30 9 40 12 38 19 C 42 19 42 26 37 26 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M26 26 L18 36 L24 35 L21 42 L32 30 L25 31 L28 26 Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M14 29C3 29 3 15 13 15C15 4 31 3 34 15C44 14 46 29 35 29Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M23 21H33L27 29H34L18 42L21 33H14Z', fill: '#E9C46A', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M19 14Q20 11 24 11', fill: 'none', stroke: '#FFFFFF', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

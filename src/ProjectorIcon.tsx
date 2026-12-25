@@ -19,10 +19,11 @@ export const ProjectorIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="18" width="24" height="16" rx="3" fill="#264653"/>
-<circle cx="20" cy="26" r="5" fill="#FAEDCD"/>
-<path d="M32 22 L42 14 L42 38 L32 30 Z" fill="#E9C46A" stroke="none"/>
-<path d="M14 34 L14 39 M26 34 L26 39" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
+<rect x="6" y="15" width="34" height="20" rx="5" fill="#FAEDCD"/>
+<path d="M11 35V38M34 35V38" fill="none" strokeWidth={sw(4)}/>
+<circle cx="30" cy="25" r="11" fill="#2A9D8F"/>
+<circle cx="30" cy="25" r="5" fill="#264653" stroke="none"/>
+<path d="M11 22H15M11 28H15" fill="none" stroke="#8B5E3C" strokeWidth={sw(3)}/>
 
     </svg>
   );

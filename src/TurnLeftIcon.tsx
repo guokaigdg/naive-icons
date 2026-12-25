@@ -19,8 +19,7 @@ export const TurnLeftIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 40 L24 24 L12 24" stroke="#264653" strokeWidth={sw(4)} fill="none"/>
-<path d="M12 24 L18 18 M12 24 L18 30" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
+<path d="M6 19L20 7V14H27Q40 14 40 27V40H30V28Q30 23 25 23H20V31Z" fill="#2A9D8F"/>
 
     </svg>
   );

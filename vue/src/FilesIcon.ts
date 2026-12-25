@@ -11,11 +11,9 @@ export const FilesIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '8', width: '24', height: '30', rx: '3', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M16 14 L16 42 L38 42 L38 22 L30 14 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M30 14 L30 22 L38 22', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M21 28 L33 28', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M21 34 L33 34', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('rect', { x: '7', y: '14', width: '28', height: '28', rx: '4', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '14', y: '6', width: '27', height: '29', rx: '4', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M21 23H33M21 16H30', fill: 'none', stroke: '#264653', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

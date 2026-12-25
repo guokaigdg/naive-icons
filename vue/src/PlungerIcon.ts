@@ -11,10 +11,10 @@ export const PlungerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M22 24 L22 10 C22 8 23 7 24 7 C25 7 26 8 26 10 L26 24 Z', fill: '#8B5E3C' }));
-      children.push(h('path', { d: 'M12 34 C12 28 16 24 24 24 C32 24 36 28 36 34 C37 36 38 38 38 39 C38 41 36 42 34 42 L14 42 C12 42 10 41 10 39 C10 38 11 36 12 34 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M11 37 C17 39 31 39 37 37', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M21 22 L27 22', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M24 7V29', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(6) }));
+      children.push(h('path', { d: 'M9 38Q11 24 24 24Q37 24 39 38Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M7 39H41', fill: 'none', stroke: '#264653', 'stroke-width': sw(5) }));
+      children.push(h('path', { d: 'M17 33L21 30', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,15 +19,14 @@ export const ZooIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="13" cy="15" r="4.5" fill="#E76F51"/>
-<circle cx="35" cy="15" r="4.5" fill="#E76F51"/>
-<circle cx="24" cy="24" r="16" fill="#E76F51"/>
-<circle cx="24" cy="25" r="10.5" fill="#E9C46A" stroke="none"/>
-<circle cx="20" cy="22" r="1.5" fill="#264653" stroke="none"/>
-<circle cx="28" cy="22" r="1.5" fill="#264653" stroke="none"/>
-<ellipse cx="24" cy="30" rx="6" ry="4.5" fill="#FAEDCD" stroke="none"/>
-<rect x="21.5" y="26" width="5" height="4" rx="2" fill="#264653" stroke="none"/>
-<path d="M24 30 V32 M24 32 C22 34 20 33 20 31 M24 32 C26 34 28 33 28 31" stroke="#264653" strokeWidth={sw(1.8)} fill="none"/>
+<path d="M6 41V23C6 0 42 0 42 23V41H35V24C35 10 13 10 13 24V41Z" fill="#E9C46A"/>
+<circle cx="16" cy="25" r="4.5" fill="#8B5E3C" strokeWidth={sw(2.6)}/>
+<circle cx="32" cy="25" r="4.5" fill="#8B5E3C" strokeWidth={sw(2.6)}/>
+<ellipse cx="24" cy="32" rx="10" ry="9" fill="#8B5E3C" strokeWidth={sw(2.8)}/>
+<ellipse cx="24" cy="35" rx="5" ry="4" fill="#FAEDCD" stroke="none"/>
+<circle cx="20" cy="30" r="1.5" fill="#2A2A2A" stroke="none"/>
+<circle cx="28" cy="30" r="1.5" fill="#2A2A2A" stroke="none"/>
+<ellipse cx="24" cy="34" rx="2" ry="1.6" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

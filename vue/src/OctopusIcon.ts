@@ -11,12 +11,10 @@ export const OctopusIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 26 C 10 12 38 12 38 26 C 38 30 35 32 32 32 L16 32 C 13 32 10 30 10 26 Z', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M16 31 C 14 36 18 37 16 42', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M24 32 L24 42', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M32 31 C 34 36 30 37 32 42', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('circle', { cx: '18', cy: '20', r: '2', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '30', cy: '20', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M13 24C10 5 37 3 35 24Q36 32 41 24C46 34 36 36 32 32Q36 44 27 40L24 34Q20 44 15 39L16 32Q5 38 6 25Q10 31 13 24Z', fill: '#F4A6A4' }));
+      children.push(h('circle', { cx: '19', cy: '21', r: '2.1', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '29', cy: '21', r: '2.1', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M21 26Q24 29 27 26', fill: 'none', 'stroke-width': sw(2.4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

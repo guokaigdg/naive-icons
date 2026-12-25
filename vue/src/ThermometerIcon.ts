@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const ThermometerIcon = defineComponent({
   name: 'ThermometerIcon',
@@ -8,11 +8,16 @@ export const ThermometerIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 6 C 20 6 18 10 18 14 L18 32 C 14 36 16 42 24 42 C 32 42 34 36 30 32 L30 14 C 30 10 28 6 24 6 Z', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '24', cy: '36', r: '5', fill: '#E76F51' }));
-      children.push(h('rect', { x: '22', y: '18', width: '4', height: '14', fill: '#E76F51' }));
+      children.push(
+        h('g', { transform: 'rotate(18 24 24)' }, [
+          h('path', { d: 'M19 29V11Q24 3 29 11V29C41 46 7 46 19 29Z', fill: '#FAEDCD' }),
+          h('circle', { cx: '24', cy: '34', r: '5', fill: '#E76F51', stroke: 'none' }),
+          h('path', { d: 'M24 18V34', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(5) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

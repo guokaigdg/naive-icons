@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const ArrowUpLeftIcon = defineComponent({
   name: 'ArrowUpLeftIcon',
@@ -8,11 +8,13 @@ export const ArrowUpLeftIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M37.44 37.44 L21.17 21.17', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M11.27 11.27 L27.54 14.81 L14.81 27.54 Z', fill: '#E76F51' }));
+      children.push(
+        h('g', { transform: 'rotate(225 24 24)' }, [
+          h('path', { d: 'M7 19H25V11L42 24L25 37V29H7Z', fill: '#E9C46A' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

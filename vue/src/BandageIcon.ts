@@ -10,12 +10,18 @@ export const BandageIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '18', width: '36', height: '12', rx: '6', fill: '#F4A6A4' }));
-      children.push(h('rect', { x: '18', y: '18', width: '12', height: '12', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '21', cy: '21', r: '1.1', fill: '#8B5E3C', stroke: 'none' }));
-      children.push(h('circle', { cx: '27', cy: '21', r: '1.1', fill: '#8B5E3C', stroke: 'none' }));
-      children.push(h('circle', { cx: '21', cy: '27', r: '1.1', fill: '#8B5E3C', stroke: 'none' }));
-      children.push(h('circle', { cx: '27', cy: '27', r: '1.1', fill: '#8B5E3C', stroke: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(42 24 24)' }, [
+          h('path', { d: 'M15 12C15 0 33 0 33 12V36C33 48 15 48 15 36Z', fill: '#FAEDCD' }),
+          h('rect', { x: '17', y: '17', width: '14', height: '14', rx: '3', fill: '#E76F51', stroke: 'none' }),
+          h('circle', { cx: '24', cy: '9', r: '1.45', fill: '#8B5E3C', stroke: 'none' }),
+          h('circle', { cx: '21', cy: '13', r: '1.45', fill: '#8B5E3C', stroke: 'none' }),
+          h('circle', { cx: '27', cy: '13', r: '1.45', fill: '#8B5E3C', stroke: 'none' }),
+          h('circle', { cx: '21', cy: '35', r: '1.45', fill: '#8B5E3C', stroke: 'none' }),
+          h('circle', { cx: '27', cy: '35', r: '1.45', fill: '#8B5E3C', stroke: 'none' }),
+          h('circle', { cx: '24', cy: '39', r: '1.45', fill: '#8B5E3C', stroke: 'none' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

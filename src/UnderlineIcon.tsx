@@ -19,7 +19,8 @@ export const UnderlineIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M17 10 L17 27 C 17 35 31 35 31 27 L31 10" stroke="#2A9D8F" strokeWidth={sw(4)} fill="none"/><path d="M8 40 L40 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4.5)} fill="none"/><circle cx="24" cy="19" r="2.5" fill="#E9C46A" stroke="none"/>
+<path d="M13 8V19C13 36 35 36 35 19V8" fill="none" strokeWidth={sw(4)}/>
+<path d="M10 39H38" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
 
     </svg>
   );

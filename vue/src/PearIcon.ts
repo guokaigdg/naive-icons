@@ -11,9 +11,10 @@ export const PearIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 9 C27 9 29 12 28 16 C27 20 33 24 33 31 C33 37 29 41 24 41 C19 41 15 37 15 31 C15 24 21 20 20 16 C19 12 21 9 24 9 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M24 9 L24 5.5', stroke: '#8B5E3C', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M25 8 C28 5 33 5 34 7 C32 11 27 11 25 8 Z', fill: '#588157', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 11C15 11 19 20 13 24C1 39 31 48 37 34C40 23 30 21 31 15Q30 11 24 11Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M24 12L21 6', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M24 11Q30 3 37 8Q32 14 24 11Z', fill: '#588157', stroke: 'none' }));
+      children.push(h('path', { d: 'M17 28L16 31', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,12 +19,15 @@ export const FireTruckIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 18 H30 V34 H8 Z" fill="#E76F51"/>
-<path d="M30 22 H36 L41 27 V34 H30 Z" fill="#E76F51"/>
-<path d="M10 12 H38" stroke="#264653" strokeWidth={sw(2.5)}/>
-<path d="M12 12 V18 M20 12 V18 M28 12 V18 M36 12 V18" stroke="#264653" strokeWidth={sw(2.5)}/>
-<circle cx="14" cy="36" r="4.5" fill="#264653"/>
-<circle cx="34" cy="36" r="4.5" fill="#264653"/>
+<path d="M8 7H35M12 7V15M21 7V15M30 7V15" fill="none" stroke="#264653" strokeWidth={sw(3)}/>
+<path d="M6 33V18Q6 15 10 15H32Q35 15 37 19L42 25V34H6Z" fill="#E76F51"/>
+<rect x="10" y="19" width="13" height="10" rx="2" fill="#FAEDCD" stroke="none"/>
+<path d="M29 19H33L38 25H29Z" fill="#FFFFFF" stroke="none"/>
+<path d="M13 24H20" fill="none" stroke="#8B5E3C" strokeWidth={sw(2.5)}/>
+<circle cx="14" cy="35" r="5.2" fill="#264653"/>
+<circle cx="34" cy="35" r="5.2" fill="#264653"/>
+<circle cx="14" cy="35" r="2" fill="#FAEDCD" stroke="none"/>
+<circle cx="34" cy="35" r="2" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

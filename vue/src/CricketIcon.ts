@@ -11,11 +11,14 @@ export const CricketIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12.8 37.1 L23 18.7 L33.4 24.6 L23.2 42.9 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M25.9 22.9 L30.7 11.7 L35.3 14.3 L30.5 20.4 Z', fill: '#8B5E3C' }));
-      children.push(h('path', { d: 'M29.3 14.3 L33.8 16.9 M27.8 16.9 L32.3 19.5', stroke: '#FAEDCD', 'stroke-width': sw(1.6), fill: 'none' }));
-      children.push(h('circle', { cx: '13', cy: '18', r: '6.5', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M13 11.8 C 9.5 15 9.5 21 13 24.2', stroke: '#FFFFFF', 'stroke-width': sw(1.8), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(29 24 24)' }, [
+          h('rect', { x: '21', y: '7', width: '8', height: '17', rx: '3', fill: '#8B5E3C' }),
+          h('rect', { x: '16', y: '16', width: '16', height: '25', rx: '3', fill: '#E9C46A' }),
+          h('path', { d: 'M17 23H30', fill: 'none', 'stroke-width': sw(3) }),
+          h('circle', { cx: '38', cy: '27', r: '5', fill: '#E76F51' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

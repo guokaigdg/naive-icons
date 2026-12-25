@@ -19,9 +19,8 @@ export const RelievedIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="16" fill="#E9C46A"/>
-<path d="M14 20 C16 17 19 17 21 20 M27 20 C29 17 32 17 34 20" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<path d="M17 29 C20 33 28 33 31 29" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<circle cx="24" cy="24" r="18" fill="#E9C46A"/>
+<path d="M13 19Q17 25 21 19M27 19Q31 25 35 19M17 29Q24 35 31 29" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

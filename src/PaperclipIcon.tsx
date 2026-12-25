@@ -19,7 +19,9 @@ export const PaperclipIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M17 31 L28 20 A 5 5 0 0 0 21 13 L 12 22 A 9 9 0 0 0 25 35 L 33 27" fill="none" stroke="#2A9D8F" strokeWidth={sw(4.5)}/>
+<g transform="rotate(34 24 24)">
+<path d="M35 20V30C35 45 12 45 12 30V15C12 3 30 3 30 15V30C30 37 20 37 20 30V17" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+</g>
 
     </svg>
   );

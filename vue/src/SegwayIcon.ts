@@ -11,11 +11,12 @@ export const SegwayIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '14', cy: '36', r: '5', fill: '#264653' }));
-      children.push(h('circle', { cx: '34', cy: '36', r: '5', fill: '#264653' }));
-      children.push(h('rect', { x: '11', y: '31', width: '26', height: '4', rx: '2', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M34 31 L34 18 L26 15', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M26 15 L32 15', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('circle', { cx: '31', cy: '32', r: '8', fill: '#264653' }));
+      children.push(h('path', { d: 'M15 9L28 30L18 33', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M10 11L21 6', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M14 31L28 27L33 32L18 37Z', fill: '#264653' }));
+      children.push(h('circle', { cx: '16', cy: '34', r: '8', fill: '#E9C46A' }));
+      children.push(h('circle', { cx: '16', cy: '34', r: '3', fill: '#264653', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,10 +19,13 @@ export const PickupTruckIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M6 34 L6 22 L16 22 L22 16 L30 16 L30 34 Z" fill="#E76F51"/>
-<path d="M30 22 L42 22 L42 34 L30 34 Z" fill="#E9C46A"/>
-<circle cx="13" cy="36" r="4" fill="#264653"/>
-<circle cx="35" cy="36" r="4" fill="#264653"/>
+<path d="M6 23H21V14H32L41 24V35H6Z" fill="#2A9D8F"/>
+<path d="M24 17H31L36 23H24Z" fill="#FAEDCD" stroke="none"/>
+<path d="M21 23V34" fill="none" strokeWidth={sw(3)}/>
+<circle cx="14" cy="36" r="5" fill="#264653"/>
+<circle cx="34" cy="36" r="5" fill="#264653"/>
+<circle cx="14" cy="36" r="2" fill="#FAEDCD" stroke="none"/>
+<circle cx="34" cy="36" r="2" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

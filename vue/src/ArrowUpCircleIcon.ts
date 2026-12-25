@@ -11,9 +11,12 @@ export const ArrowUpCircleIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('path', { d: 'M24 34 L24 21', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M24 12 L30.5 21 L17.5 21 Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(270 24 24)' }, [
+          h('circle', { cx: '24', cy: '24', r: '18', fill: '#FAEDCD' }),
+          h('path', { d: 'M13 24H33M24 15L33 24L24 33', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

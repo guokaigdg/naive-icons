@@ -10,8 +10,10 @@ export const RowsIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '9', y: '8', width: '30', height: '13', rx: '4', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '9', y: '27', width: '30', height: '13', rx: '4', fill: '#264653' }));
+      children.push(h('rect', { x: '6', y: '8', width: '36', height: '13', rx: '4.5', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '6', y: '27', width: '36', height: '13', rx: '4.5', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '11', y: '12', width: '8', height: '5', rx: '2', fill: '#264653', stroke: 'none' }));
+      children.push(h('rect', { x: '11', y: '31', width: '8', height: '5', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

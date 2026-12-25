@@ -19,11 +19,11 @@ export const ForkliftIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="10" y="22" width="14" height="12" rx="2" fill="#E9C46A"/>
-<circle cx="14" cy="35" r="4" fill="#264653"/>
-<circle cx="24" cy="35" r="4" fill="#264653"/>
-<path d="M32 10 L32 36 M32 30 L40 30 M32 36 L40 36" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
-<path d="M24 24 L32 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<path d="M12 31V21H17V12H29V31Z" fill="#E9C46A"/>
+<path d="M31 10V34H41M7 14V28" fill="none" strokeWidth={sw(4)}/>
+<rect x="20" y="28" width="7" height="5" rx="1" fill="#264653" stroke="none"/>
+<circle cx="13" cy="35" r="5" fill="#264653"/>
+<circle cx="26" cy="35" r="5" fill="#264653"/>
 
     </svg>
   );

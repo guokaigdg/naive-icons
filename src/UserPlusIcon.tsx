@@ -19,9 +19,9 @@ export const UserPlusIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="19" cy="16" r="8" fill="#E76F51"/>
-<path d="M5 42 C 5 33 11 29 19 29 C 26 29 31 31 34 36 L 34 42 Z" fill="#2A9D8F"/>
-<path d="M37 28 L37 38 M32 33 L42 33" stroke="#E76F51" strokeWidth={sw(4.5)}/>
+<circle cx="18" cy="14" r="8" fill="#E76F51"/>
+<path d="M6 39Q6 25 18 25Q30 25 30 39Z" fill="#2A9D8F"/>
+<path d="M36 16V30M29 23H43" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
 
     </svg>
   );

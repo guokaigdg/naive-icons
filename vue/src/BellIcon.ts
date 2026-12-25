@@ -11,11 +11,10 @@ export const BellIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 34 C 10 12 38 12 38 34 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M8 34 L40 34', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M20 38 C 20 42 28 42 28 38', fill: '#E76F51' }));
-      children.push(h('circle', { cx: '24', cy: '24', r: '1.5', fill: '#2A2A2A' }));
-      children.push(h('circle', { cx: '24', cy: '29', r: '1.5', fill: '#2A2A2A' }));
+      children.push(h('path', { d: 'M24 7V10', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '24', cy: '36', r: '6', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M11 35Q7 35 10 30L13 25V21C13 6 35 6 35 21V25L38 30Q41 35 37 35Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M19 22Q19 17 22 16', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

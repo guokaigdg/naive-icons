@@ -19,22 +19,16 @@ export const CornIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M 24 10 C 19.5 10 16.5 14 16.5 21 C 16.5 28 17.5 33 19.5 35.5 C 21.5 38 26.5 38 28.5 35.5 C 30.5 33 31.5 28 31.5 21 C 31.5 14 28.5 10 24 10 Z" fill="#E9C46A"/>
-<circle cx="20.7" cy="16" r="1.5" fill="#FAEDCD" stroke="none"/>
-<circle cx="24" cy="16" r="1.5" fill="#FAEDCD" stroke="none"/>
-<circle cx="27.3" cy="16" r="1.5" fill="#FAEDCD" stroke="none"/>
-<circle cx="20.2" cy="21.5" r="1.5" fill="#FAEDCD" stroke="none"/>
-<circle cx="23.6" cy="21.5" r="1.5" fill="#FAEDCD" stroke="none"/>
-<circle cx="27" cy="21.5" r="1.5" fill="#FAEDCD" stroke="none"/>
-<circle cx="20.2" cy="27" r="1.5" fill="#FAEDCD" stroke="none"/>
-<circle cx="23.6" cy="27" r="1.5" fill="#FAEDCD" stroke="none"/>
-<circle cx="27" cy="27" r="1.5" fill="#FAEDCD" stroke="none"/>
-<circle cx="20.7" cy="32" r="1.5" fill="#FAEDCD" stroke="none"/>
-<circle cx="24" cy="32" r="1.5" fill="#FAEDCD" stroke="none"/>
-<circle cx="27.3" cy="32" r="1.5" fill="#FAEDCD" stroke="none"/>
-<path d="M 22.5 10.5 C 22 8 22.5 6.5 23.5 5.5" stroke="#8B5E3C" strokeWidth={sw(2)} fill="none"/>
-<path d="M 24 9.8 C 24 7.2 24.3 6 25 5" stroke="#8B5E3C" strokeWidth={sw(2)} fill="none"/>
-<path d="M 25.5 10.5 C 26 8 26.5 6.6 27.5 5.5" stroke="#8B5E3C" strokeWidth={sw(2)} fill="none"/>
+<g transform="rotate(-14 24 24)">
+<path d="M13 30C13 14 16 5 24 5C33 5 35 18 35 30Q35 40 24 41Q13 40 13 30Z" fill="#E9C46A"/>
+<rect x="19" y="10" width="4" height="5" rx="2" fill="#FAEDCD" stroke="none"/>
+<rect x="25" y="10" width="4" height="5" rx="2" fill="#FAEDCD" stroke="none"/>
+<rect x="18" y="17" width="4" height="5" rx="2" fill="#FAEDCD" stroke="none"/>
+<rect x="25" y="17" width="4" height="5" rx="2" fill="#FAEDCD" stroke="none"/>
+<rect x="21" y="23.5" width="4" height="4" rx="2" fill="#FAEDCD" stroke="none"/>
+<path d="M26 41Q9 42 10 18Q17 21 21 30Q29 22 39 18Q38 38 26 41Z" fill="#588157"/>
+<path d="M21 30Q24 35 24 40" fill="none" strokeWidth={sw(2.5)}/>
+</g>
 
     </svg>
   );

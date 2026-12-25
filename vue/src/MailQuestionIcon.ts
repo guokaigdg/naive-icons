@@ -11,11 +11,11 @@ export const MailQuestionIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '11', width: '36', height: '23', rx: '3', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M6 14 L24 26 L42 14', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('circle', { cx: '35', cy: '34', r: '5.5', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M33 32.5 C33 30.5 37 30.5 37 32.5 C37 34 35 34 35 35', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('circle', { cx: '35', cy: '37', r: '1.2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('rect', { x: '7', y: '13', width: '32', height: '26', rx: '5', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M9 16L23 27L38 16', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '33', cy: '15', r: '9', fill: '#264653', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M30 12Q31 9 35 11Q37 13 33 15', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(2.5) }));
+      children.push(h('circle', { cx: '33', cy: '19', r: '2', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

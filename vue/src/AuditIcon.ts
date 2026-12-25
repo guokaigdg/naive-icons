@@ -11,10 +11,12 @@ export const AuditIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '5', width: '24', height: '30', rx: '3', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M13 13 L27 13 M13 20 L27 20 M13 27 L22 27', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('circle', { cx: '30', cy: '30', r: '7', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M35 35 L41 41', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
+      children.push(h('rect', { x: '9', y: '8', width: '27', height: '33', rx: '4', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '15', y: '6', width: '15', height: '8', rx: '3', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M15 21H26M15 28H21', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '31', cy: '29', r: '9', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M26 29L30 32L35 26', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M37 36L41 40', fill: 'none', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

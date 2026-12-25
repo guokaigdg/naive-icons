@@ -19,9 +19,10 @@ export const FlagOffIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M14 7.5 L14 41" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
-<path d="M14 10 C 20.5 6.4 27 13.5 33.5 10 L33.5 22.5 C 27 26 20.5 18.9 14 22.5 Z" fill="#FAEDCD"/>
-<path d="M9.5 38.5 L38.5 9.5" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.4)} fill="none"/>
+<path d="M11 8V41" fill="none" strokeWidth={sw(4)}/>
+<path d="M11 10C20 4 31 16 39 9V27C30 34 21 22 11 28Z" fill="#E76F51"/>
+<path d="M7 7L40 40" fill="none" stroke="#FAEDCD" strokeWidth={sw(7)}/>
+<path d="M7 7L40 40" fill="none" strokeWidth={sw(3.5)}/>
 
     </svg>
   );

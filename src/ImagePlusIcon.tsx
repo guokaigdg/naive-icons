@@ -19,11 +19,10 @@ export const ImagePlusIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="10" width="30" height="27" rx="3" fill="#FAEDCD"/>
-<circle cx="14" cy="18" r="2.4" fill="#E9C46A" stroke="none"/>
-<path d="M9 33 L16 24 L22 30 L27 25 L33 32" stroke="#2A9D8F" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="35" cy="35" r="8" fill="#FFFFFF"/>
-<path d="M35 31 L35 39 M31 35 L39 35" stroke="#E76F51" strokeWidth={sw(3)}/>
+<rect x="6" y="9" width="36" height="30" rx="5" fill="#FAEDCD"/>
+<path d="M7 33L17 20L26 30L32 25L41 36L38 39H10Z" fill="#588157"/>
+<circle cx="34" cy="13" r="8" fill="#E76F51"/>
+<path d="M29 13H39M34 8V18" fill="none" stroke="#FFFFFF" strokeWidth={sw(3)}/>
 
     </svg>
   );

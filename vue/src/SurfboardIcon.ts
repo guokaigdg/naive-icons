@@ -11,9 +11,14 @@ export const SurfboardIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('ellipse', { cx: '24', cy: '24', rx: '8', ry: '18', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M24 7 L24 41', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M19 29 L29 29', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(17 24 24)' }, [
+          h('path', { d: 'M24 4C38 12 36 30 31 41L24 38L17 41C12 30 10 12 24 4Z', fill: '#FAEDCD' }),
+          h('path', { d: 'M17 23L30 17', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(5) }),
+          h('path', { d: 'M17 30L32 24', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }),
+          h('path', { d: 'M24 10V16M24 31V37', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(2.6) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

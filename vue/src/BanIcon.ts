@@ -11,8 +11,8 @@ export const BanIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '24', cy: '24', r: '17', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M12 36 L36 12', stroke: '#E76F51', 'stroke-width': sw(5) }));
+      children.push(h('circle', { cx: '24', cy: '24', r: '16', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(6) }));
+      children.push(h('path', { d: 'M12 36L36 12', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(6) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

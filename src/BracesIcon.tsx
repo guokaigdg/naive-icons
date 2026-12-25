@@ -19,8 +19,8 @@ export const BracesIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M18 9 C13 9 14 18 12 24 C14 30 13 39 18 39"/>
-<path d="M30 9 C35 9 34 18 36 24 C34 30 35 39 30 39"/>
+<path d="M19 7Q13 7 14 15Q15 19 7 24Q15 25 14 33Q13 41 19 41" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<path d="M29 7Q35 7 34 15Q33 19 41 24Q33 25 34 33Q35 41 29 41" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

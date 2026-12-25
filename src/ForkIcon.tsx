@@ -19,10 +19,11 @@ export const ForkIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M15 8 V19 C15 24 19 27 24 27 C29 27 33 24 33 19 V8"/>
-<path d="M21 8 V21" strokeWidth={sw(2.5)}/>
-<path d="M27 8 V21" strokeWidth={sw(2.5)}/>
-<path d="M24 27 V40"/>
+<g transform="rotate(-35 24 24)">
+<path d="M14 9V17Q14 24 24 24Q34 24 34 17V9M24 9V28" fill="none" strokeWidth={sw(4)}/>
+<rect x="20" y="26" width="8" height="16" rx="4" fill="#8B5E3C"/>
+<circle cx="24" cy="32" r="2" fill="#E9C46A" stroke="none"/>
+</g>
 
     </svg>
   );

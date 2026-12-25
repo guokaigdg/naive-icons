@@ -19,12 +19,12 @@ export const BugIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M 24 17 C 31 17 35 23 35 29 C 35 37 30 41 24 41 C 18 41 13 37 13 29 C 13 23 17 17 24 17 Z" fill="#2A9D8F"/>
-<circle cx="24" cy="13" r="4" fill="#264653"/>
-<path d="M 24 17 L 24 41" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)} fill="none"/>
-<path d="M 15 25 L 8 22 M 14 31 L 7 30 M 15 36 L 9 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.2)} fill="none"/>
-<path d="M 33 25 L 40 22 M 34 31 L 41 30 M 33 36 L 39 40" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.2)} fill="none"/>
-<path d="M 21 10 C 19 7 17 6 15 6 M 27 10 C 29 7 31 6 33 6" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.2)} fill="none"/>
+<path d="M17 14L12 7M31 14L36 7M7 18L13 23M6 30H13M41 30H35M41 18L35 23" fill="none" strokeWidth={sw(3)}/>
+<circle cx="24" cy="15" r="8" fill="#264653"/>
+<ellipse cx="24" cy="29" rx="12" ry="11" fill="#588157"/>
+<path d="M24 18V40" fill="none" strokeWidth={sw(3)}/>
+<circle cx="18" cy="28" r="2" fill="#E9C46A" stroke="none"/>
+<circle cx="30" cy="28" r="2" fill="#E9C46A" stroke="none"/>
 
     </svg>
   );

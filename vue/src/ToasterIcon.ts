@@ -11,10 +11,12 @@ export const ToasterIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '20', width: '36', height: '19', rx: '5', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M14 20 L14 10 C14 7 20 7 20 10 L20 20 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M27 20 L27 8 C27 5 33 5 33 8 L33 20 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M12 34 L36 34', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M13 26V17C6 9 17 4 23 8C30 4 38 12 31 17V26Z', fill: '#E9C46A', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M11 26V21C5 15 14 10 21 14C28 10 39 14 32 21V26Z', fill: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M13 37V41M31 37V41M37 27H42', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('rect', { x: '6', y: '21', width: '31', height: '17', rx: '5', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M13 26H23', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '30', cy: '31', r: '2.5', fill: '#2A2A2A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,10 +19,10 @@ export const LockOpenIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M16 21 L 16 15 C 16 7 32 7 32 15 L 32 16" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(4)}/>
-<rect x="10" y="21" width="28" height="19" rx="3" fill="#E9C46A"/>
-<circle cx="24" cy="29" r="3" fill="#2A2A2A"/>
-<path d="M24 29 L 21.5 35 L 26.5 35 Z" fill="#2A2A2A"/>
+<path d="M15 22V16C15 4 33 4 33 15" fill="none" strokeWidth={sw(4)}/>
+<rect x="9" y="19" width="30" height="22" rx="5" fill="#2A9D8F"/>
+<circle cx="24" cy="28" r="4" fill="#FAEDCD" stroke="none"/>
+<path d="M24 28V35" fill="none" stroke="#FAEDCD" strokeWidth={sw(4)}/>
 
     </svg>
   );

@@ -11,12 +11,13 @@ export const BusStopIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 42 V16', stroke: '#8B5E3C', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('rect', { x: '6', y: '6', width: '36', height: '16', rx: '3', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '12', y: '10', width: '12', height: '8', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '15', cy: '19', r: '1.5', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('circle', { cx: '21', cy: '19', r: '1.5', fill: '#2A2A2A', stroke: 'none' }));
-      children.push(h('path', { d: 'M28 11 H37 M28 17 H37', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('path', { d: 'M36 13V40M31 40H41', fill: 'none', 'stroke-width': sw(3.5) }));
+      children.push(h('circle', { cx: '36', cy: '12', r: '6', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M6 35V19Q6 14 11 14H23Q28 14 28 19V35Z', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '10', y: '18', width: '14', height: '8', rx: '2', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M10 36V39M24 36V39', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '12', cy: '31', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '22', cy: '31', r: '2', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

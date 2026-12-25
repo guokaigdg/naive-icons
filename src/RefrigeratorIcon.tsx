@@ -19,9 +19,9 @@ export const RefrigeratorIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="13" y="6" width="22" height="36" rx="3" fill="#FFFFFF"/>
-<path d="M13 20 L35 20" stroke={props.color ?? '#2A2A2A'}/>
-<path d="M30 12 L30 17 M30 25 L30 31" stroke="#2A9D8F" strokeWidth={sw(3)} fill="none"/>
+<rect x="11" y="7" width="26" height="34" rx="5" fill="#2A9D8F"/>
+<path d="M12 19H36" fill="none" strokeWidth={sw(4)}/>
+<path d="M18 24V32M18 12V15" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

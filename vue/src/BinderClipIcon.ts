@@ -11,10 +11,10 @@ export const BinderClipIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 16 L34 16 L34 40 C34 41.4 33 42 31.5 42 L16.5 42 C15 42 14 41.4 14 40 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M18 16 L18 11 C18 8.5 22 8.5 22 11 L22 16', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M26 16 L26 11 C26 8.5 30 8.5 30 11 L30 16', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M17 23 L31 23', stroke: '#FAEDCD', 'stroke-width': sw(2) }));
+      children.push(h('path', { d: 'M13 24L19 17L17 11C16 4 32 4 31 11L29 17L35 24', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M8 21H40L36 35H12Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M6 22H12M36 22H42', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M13 23L19 28L17 36Q16 42 24 42Q32 42 31 36L29 28L35 23', fill: 'none', 'stroke-width': sw(2.7) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

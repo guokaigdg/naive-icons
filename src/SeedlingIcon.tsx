@@ -19,10 +19,10 @@ export const SeedlingIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 42 L24 25" stroke="#588157" strokeWidth={sw(4)} fill="none"/>
-<path d="M24 25 C 16 25 12 19 13 12 C 20 12 24 17 24 25 Z" fill="#588157"/>
-<path d="M24 27 C 32 27 37 22 37 15 C 30 15 25 20 24 27 Z" fill="#2A9D8F"/>
-<path d="M10 42 L38 42" stroke="#8B5E3C" strokeWidth={sw(4)} fill="none"/>
+<path d="M12 37Q16 29 24 35Q32 29 36 37Q25 47 12 37Z" fill="#8B5E3C"/>
+<path d="M24 35V20" fill="none" strokeWidth={sw(3)}/>
+<path d="M24 26Q9 27 7 14Q21 12 24 26Z" fill="#588157"/>
+<path d="M24 20Q23 6 40 6Q40 20 24 20Z" fill="#588157"/>
 
     </svg>
   );

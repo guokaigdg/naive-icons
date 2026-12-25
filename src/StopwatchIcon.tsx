@@ -19,10 +19,10 @@ export const StopwatchIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="20" y="7" width="8" height="6" rx="2" fill="#264653"/>
-<path d="M32 17 L36 14" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<circle cx="24" cy="27" r="12" fill="#2A9D8F"/>
-<path d="M24 19 L24 27 L30 31" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<path d="M24 7V12M19 7H29M35 17L39 13" fill="none" strokeWidth={sw(4)}/>
+<circle cx="24" cy="26" r="15" fill="#2A9D8F"/>
+<circle cx="24" cy="26" r="10" fill="#FAEDCD" stroke="none"/>
+<path d="M24 26L30 20" fill="none" strokeWidth={sw(4)}/>
 
     </svg>
   );

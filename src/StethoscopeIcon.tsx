@@ -19,12 +19,9 @@ export const StethoscopeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M12 13 V20 C12 27 18 30 24 30 C30 30 36 27 36 20 V13" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<circle cx="12" cy="11" r="2.8" fill="#2A9D8F" stroke="none"/>
-<circle cx="36" cy="11" r="2.8" fill="#2A9D8F" stroke="none"/>
-<path d="M24 30 V33" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<circle cx="24" cy="37" r="6" fill="#2A9D8F"/>
-<circle cx="24" cy="37" r="2.5" fill="#FAEDCD" stroke="none"/>
+<path d="M10 9V17Q10 26 20 26Q30 26 30 17V9M20 26V32Q20 40 29 40Q37 40 37 30" fill="none" strokeWidth={sw(4)}/>
+<path d="M10 9H14M26 9H30" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
+<circle cx="36" cy="26" r="6" fill="#E9C46A"/>
 
     </svg>
   );

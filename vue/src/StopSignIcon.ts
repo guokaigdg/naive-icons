@@ -11,8 +11,10 @@ export const StopSignIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M18 6 L30 6 L42 18 L42 30 L30 42 L18 42 L6 30 L6 18 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M14 24 L34 24', stroke: '#FFFFFF', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M24 30V41', fill: 'none', 'stroke-width': sw(5) }));
+      children.push(h('path', { d: 'M17 42H31', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M17 6H31L40 15V27L31 36H17L8 27V15Z', fill: '#E76F51' }));
+      children.push(h('rect', { x: '17', y: '14', width: '14', height: '14', rx: '2.5', fill: '#FFFFFF', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

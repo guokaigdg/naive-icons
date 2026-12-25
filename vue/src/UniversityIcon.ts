@@ -11,15 +11,10 @@ export const UniversityIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M5 20 L9 13 H39 L43 20 Z', fill: '#E76F51' }));
-      children.push(h('rect', { x: '9', y: '20', width: '30', height: '19', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '10', y: '23', width: '28', height: '16', fill: '#264653' }));
-      children.push(h('rect', { x: '12', y: '24', width: '4', height: '14', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '19', y: '24', width: '4', height: '14', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '26', y: '24', width: '4', height: '14', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '33', y: '24', width: '4', height: '14', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '24', cy: '16.5', r: '2.2', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M7 39 H41 M6 42 H42', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('rect', { x: '10', y: '25', width: '28', height: '16', rx: '1', fill: '#264653' }));
+      children.push(h('path', { d: 'M16 29V37M24 29V37M32 29V37', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M6 15L24 7L42 15L24 24Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M40 15V25', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

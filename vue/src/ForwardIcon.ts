@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const ForwardIcon = defineComponent({
   name: 'ForwardIcon',
@@ -8,11 +8,9 @@ export const ForwardIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 34 C 6 22 14 14 26 14 L36 14', stroke: '#2A9D8F', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M42 14 L33 9 L33 19 Z', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M8 37Q9 21 26 18V9L42 23L26 35V27Q16 27 8 37Z', fill: '#2A9D8F' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

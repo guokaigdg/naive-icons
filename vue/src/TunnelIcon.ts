@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const TunnelIcon = defineComponent({
   name: 'TunnelIcon',
@@ -8,10 +8,11 @@ export const TunnelIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 42 L10 24 C10 12 38 12 38 24 L38 42', fill: '#264653' }));
-      children.push(h('path', { d: 'M16 42 L16 26 C16 18 32 18 32 26 L32 42', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('path', { d: 'M7 40V24C7 1 41 1 41 24V40H33V24C33 12 15 12 15 24V40Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M24 37V42M24 26V29', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const PowerBankIcon = defineComponent({
   name: 'PowerBankIcon',
@@ -8,14 +8,17 @@ export const PowerBankIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '12', y: '8', width: '24', height: '34', rx: '3', fill: '#264653' }));
-      children.push(h('rect', { x: '17', y: '13', width: '14', height: '8', rx: '2', fill: '#2A9D8F', stroke: 'none' }));
-      children.push(h('rect', { x: '18', y: '28', width: '5', height: '6', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('rect', { x: '25', y: '28', width: '5', height: '6', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M20 38 L28 38', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(-15 24 24)' }, [
+          h('rect', { x: '13', y: '7', width: '22', height: '35', rx: '5', fill: '#264653' }),
+          h('path', { d: 'M26 15L18 25H23L21 32L31 21H25Z', fill: '#E9C46A', stroke: 'none' }),
+          h('circle', { cx: '19', cy: '37', r: '2', fill: '#FAEDCD', stroke: 'none' }),
+          h('circle', { cx: '24', cy: '37', r: '2', fill: '#FAEDCD', stroke: 'none' }),
+          h('circle', { cx: '29', cy: '37', r: '2', fill: '#FAEDCD', stroke: 'none' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

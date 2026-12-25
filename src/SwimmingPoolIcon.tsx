@@ -19,9 +19,10 @@ export const SwimmingPoolIcon = forwardRef<SVGSVGElement, IconProps>((props, ref
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="18" width="36" height="20" rx="4" fill="#2A9D8F"/>
-<path d="M6 26 H42 M6 32 H42" stroke="#FAEDCD" strokeWidth={sw(2)} fill="none"/>
-<path d="M16 18 V38 M32 18 V38" stroke="#FFFFFF" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M6 21H42" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+<path d="M6 28Q10 24 15 28Q20 32 25 28Q30 24 35 28L42 26V39H6Z" fill="#2A9D8F"/>
+<path d="M12 26V13Q12 6 19 8M26 26V13Q26 6 33 8M12 14H26" fill="none" strokeWidth={sw(3.5)}/>
+<path d="M12 34Q16 31 20 34T28 34T36 34" fill="none" stroke="#FAEDCD" strokeWidth={sw(2.5)}/>
 
     </svg>
   );

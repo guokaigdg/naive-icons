@@ -11,9 +11,9 @@ export const ArrowUpDownIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M16.5 19 L24 8 L31.5 19 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M24 15 L24 33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('path', { d: 'M31.5 29 L24 40 L16.5 29 Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M24 7V41', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M16 15L24 7L32 15', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M16 33L24 41L32 33', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

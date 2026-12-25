@@ -11,11 +11,10 @@ export const OxygenTankIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '16', y: '12', width: '16', height: '28', rx: '8', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '20', y: '6', width: '8', height: '6', rx: '2', fill: '#264653' }));
-      children.push(h('path', { d: 'M22 6 L22 4.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M24 9 L28 5', stroke: '#E9C46A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M18 22 L30 22', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('rect', { x: '13', y: '12', width: '22', height: '29', rx: '8', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '19', y: '6', width: '10', height: '10', rx: '2', fill: '#264653' }));
+      children.push(h('path', { d: 'M15 24H33', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '24', cy: '32', r: '6', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

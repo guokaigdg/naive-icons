@@ -19,9 +19,9 @@ export const HammerIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="8" y="8" width="18" height="10" rx="2" fill="#264653"/>
-<path d="M22 18 L38 36 L34 40 L18 22 Z" fill="#8B5E3C"/>
-<path d="M10 12 L24 12" stroke="#E9C46A" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M19 16H27L29 39Q24 44 17 40Z" fill="#8B5E3C"/>
+<path d="M6 8H15V11H19V8Q39 6 42 23Q35 16 28 19H18V16H15V20H6Z" fill="#264653"/>
+<path d="M21 27L20 35" fill="none" stroke="#E9C46A" strokeWidth={sw(3)}/>
 
     </svg>
   );

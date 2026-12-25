@@ -19,11 +19,10 @@ export const PortIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M14 40 V10 H36" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
-<path d="M36 10 V18" strokeWidth={sw(2)}/>
-<rect x="30" y="18" width="12" height="8" rx="1" fill="#E76F51"/>
-<rect x="8" y="32" width="12" height="8" rx="1" fill="#2A9D8F"/>
-<path d="M6 40 H42" strokeWidth={sw(3)}/>
+<path d="M11 8V38M7 12H34V20M17 12L11 19" fill="none" strokeWidth={sw(4)}/>
+<rect x="8" y="20" width="27" height="13" rx="1" fill="#E76F51"/>
+<path d="M6 28H41L35 37H15Z" fill="#264653"/>
+<path d="M8 41Q15 37 23 41Q31 37 39 41" fill="none" stroke="#2A9D8F" strokeWidth={sw(4)}/>
 
     </svg>
   );

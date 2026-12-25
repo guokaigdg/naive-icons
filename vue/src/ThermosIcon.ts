@@ -11,11 +11,11 @@ export const ThermosIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '15.5', y: '5', width: '17', height: '7.5', rx: '2.5', fill: '#E76F51' }));
-      children.push(h('rect', { x: '17.5', y: '12', width: '13', height: '3.5', fill: '#264653', 'stroke-width': sw(2.4) }));
-      children.push(h('rect', { x: '13.5', y: '14.5', width: '21', height: '28', rx: '5', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M34.5 20 C 39.5 20 39.5 30 34.5 30', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M14.5 36.5 H33.5', stroke: '#FAEDCD', 'stroke-width': sw(2.4), fill: 'none' }));
+      children.push(h('path', { d: 'M31 14Q43 12 40 24L37 29', fill: 'none', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M16 12H30V18Q34 20 34 26V38Q34 42 30 42H15Q11 42 11 38V26Q11 20 16 18Z', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '13', y: '6', width: '19', height: '10', rx: '3', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M17 25V34', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M14 36H31', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

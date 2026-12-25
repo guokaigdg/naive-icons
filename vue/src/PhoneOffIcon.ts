@@ -11,8 +11,9 @@ export const PhoneOffIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 8 L18 8 L22 18 L16 22 C 18 28 20 30 26 32 L30 26 L40 30 L40 38 C 40 40 38 42 36 42 C 22 42 6 26 6 12 C 6 10 8 8 10 8 Z', fill: '#588157' }));
-      children.push(h('path', { d: 'M8 40 L40 8', stroke: '#E76F51', 'stroke-width': sw(4.5), fill: 'none' }));
+      children.push(h('path', { d: 'M7 12Q7 10 15 7L21 16L15 22Q20 29 27 29L33 24L41 33Q39 45 27 39Q9 32 7 12Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M8 39L40 9', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(6) }));
+      children.push(h('path', { d: 'M8 39L40 9', fill: 'none', 'stroke-width': sw(3.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

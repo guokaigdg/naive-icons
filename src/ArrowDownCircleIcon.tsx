@@ -19,9 +19,10 @@ export const ArrowDownCircleIcon = forwardRef<SVGSVGElement, IconProps>((props, 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<path d="M24 14 L24 27" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)} fill="none"/>
-<path d="M24 36 L17.5 27 L30.5 27 Z" fill="#E76F51" stroke="none"/>
+<g transform="rotate(90 24 24)">
+<circle cx="24" cy="24" r="18" fill="#FAEDCD"/>
+<path d="M13 24H33M24 15L33 24L24 33" fill="none" stroke="#264653" strokeWidth={sw(4)}/>
+</g>
 
     </svg>
   );

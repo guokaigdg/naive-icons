@@ -19,11 +19,12 @@ export const CricketIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M12.8 37.1 L23 18.7 L33.4 24.6 L23.2 42.9 Z" fill="#E9C46A"/>
-<path d="M25.9 22.9 L30.7 11.7 L35.3 14.3 L30.5 20.4 Z" fill="#8B5E3C"/>
-<path d="M29.3 14.3 L33.8 16.9 M27.8 16.9 L32.3 19.5" stroke="#FAEDCD" strokeWidth={sw(1.6)} fill="none"/>
-<circle cx="13" cy="18" r="6.5" fill="#E76F51"/>
-<path d="M13 11.8 C 9.5 15 9.5 21 13 24.2" stroke="#FFFFFF" strokeWidth={sw(1.8)} fill="none"/>
+<g transform="rotate(29 24 24)">
+<rect x="21" y="7" width="8" height="17" rx="3" fill="#8B5E3C"/>
+<rect x="16" y="16" width="16" height="25" rx="3" fill="#E9C46A"/>
+<path d="M17 23H30" fill="none" strokeWidth={sw(3)}/>
+<circle cx="38" cy="27" r="5" fill="#E76F51"/>
+</g>
 
     </svg>
   );

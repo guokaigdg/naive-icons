@@ -19,9 +19,9 @@ export const MapPinPlusIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 7 C 16.5 7 11.5 13 11.5 19.5 C 11.5 27 24 36 24 36 C 24 36 36.5 27 36.5 19.5 C 36.5 13 31.5 7 24 7 Z" fill="#E76F51"/>
-<circle cx="24" cy="19.5" r="5.2" fill="#FAEDCD"/>
-<path d="M24 16.4 L24 22.6 M20.9 19.5 L27.1 19.5" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
+<path d="M24 42Q9 30 9 20C9 1 39 1 39 20Q39 30 24 42Z" fill="#E76F51"/>
+<circle cx="24" cy="20" r="10.5" fill="#FAEDCD" stroke="none"/>
+<path d="M18 20H30M24 14V26" fill="none" strokeWidth={sw(3.6)}/>
 
     </svg>
   );

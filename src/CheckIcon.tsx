@@ -19,8 +19,8 @@ export const CheckIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="#588157"/>
-<path d="M15 24.5 L21 30.5 L32 18.5" stroke="#FFFFFF" strokeWidth={sw(4.5)} fill="none"/>
+<circle cx="24" cy="24" r="18" fill="#2A9D8F"/>
+<path d="M14 24L21 31L35 16" fill="none" stroke="#FAEDCD" strokeWidth={sw(5)}/>
 
     </svg>
   );

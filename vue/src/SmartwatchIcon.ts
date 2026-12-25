@@ -11,10 +11,10 @@ export const SmartwatchIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '15', y: '15', width: '18', height: '18', rx: '5', fill: '#264653' }));
-      children.push(h('rect', { x: '19', y: '19', width: '10', height: '10', rx: '2', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M19 15 L19 8 L29 8 L29 15', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M19 33 L19 40 L29 40 L29 33', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M16 14V8Q16 5 20 5H28Q32 5 32 8V40Q32 43 28 43H20Q16 43 16 40Z', fill: '#264653' }));
+      children.push(h('rect', { x: '10', y: '12', width: '28', height: '24', rx: '7', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M15 25H20L23 19L27 29L30 24H33', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M40 20V25', fill: 'none', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

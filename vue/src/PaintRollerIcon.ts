@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const PaintRollerIcon = defineComponent({
   name: 'PaintRollerIcon',
@@ -8,11 +8,13 @@ export const PaintRollerIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '10', y: '8', width: '22', height: '10', rx: '3', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M32 13 L38 13 L38 28 L26 28 L26 34', fill: 'none', stroke: props.color ?? '#2A2A2A' }));
-      children.push(h('rect', { x: '22', y: '32', width: '8', height: '10', rx: '2', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M36 14H41V23L22 27V34', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('rect', { x: '7', y: '10', width: '27', height: '11', rx: '4', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '17', y: '30', width: '10', height: '12', rx: '3', fill: '#8B5E3C' }));
+      children.push(h('path', { d: 'M13 15H21', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

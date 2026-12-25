@@ -19,11 +19,10 @@ export const FileCabinetIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="11" y="5" width="26" height="38" rx="3" fill="#264653"/>
-<rect x="15" y="9" width="18" height="9" rx="2" fill="#FAEDCD" stroke="none"/>
-<rect x="15" y="20" width="18" height="9" rx="2" fill="#FAEDCD" stroke="none"/>
-<rect x="15" y="31" width="18" height="9" rx="2" fill="#FAEDCD" stroke="none"/>
-<path d="M21 13 L27 13 M21 24 L27 24 M21 35 L27 35" stroke="#264653" strokeWidth={sw(2)} fill="none"/>
+<rect x="10" y="6" width="28" height="36" rx="3" fill="#2A9D8F"/>
+<path d="M11 24H37" fill="none" strokeWidth={sw(3)}/>
+<rect x="18" y="12" width="12" height="7" rx="2" fill="#FAEDCD" stroke="none"/>
+<rect x="18" y="29" width="12" height="7" rx="2" fill="#FAEDCD" stroke="none"/>
 
     </svg>
   );

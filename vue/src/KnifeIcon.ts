@@ -11,15 +11,10 @@ export const KnifeIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(
-        h('g', { transform: 'rotate(-32 24 24)' }, [
-          h('rect', { x: '6', y: '20', width: '12', height: '8', rx: '4', fill: '#8B5E3C' }),
-          h('path', { d: 'M16 18.5 L34 20 C 38 21 40 23 40.5 25.5 C 39.5 27.5 36.5 28.5 33 28.5 L16 28.5 Z', fill: '#FFFFFF', 'stroke-width': sw(3) }),
-          h('path', { d: 'M16 18.5 L16 28.5', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }),
-          h('circle', { cx: '9.5', cy: '24', r: '1.2', fill: '#FAEDCD', stroke: 'none' }),
-          h('circle', { cx: '12.5', cy: '24', r: '1.2', fill: '#FAEDCD', stroke: 'none' }),
-        ]),
-      );
+      children.push(h('path', { d: 'M6 35L16 25L23 32L12 42Q5 43 6 35Z', fill: '#8B5E3C' }));
+      children.push(h('path', { d: 'M14 24L41 6Q41 22 24 33Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M26 27Q32 23 35 18', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(2.6) }));
+      children.push(h('circle', { cx: '12', cy: '35', r: '2', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

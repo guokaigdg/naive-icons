@@ -19,10 +19,10 @@ export const GraduationCapIcon = forwardRef<SVGSVGElement, IconProps>((props, re
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M24 8 L42 16 L24 24 L6 16 Z" fill="#264653"/>
-<path d="M13 20 V30 C13 34 19 37 24 37 C29 37 35 34 35 30 V20" fill="#264653"/>
-<path d="M41 16 V27" stroke="#E9C46A" strokeWidth={sw(3)}/>
-<circle cx="41" cy="30" r="3" fill="#E9C46A" stroke="none"/>
+<path d="M14 20H34V34Q24 39 14 34Z" fill="#264653"/>
+<path d="M6 20L24 10L42 20L24 28Z" fill="#2A9D8F"/>
+<path d="M24 19L40 21V32" fill="none" stroke="#E76F51" strokeWidth={sw(3)}/>
+<circle cx="40" cy="34" r="3" fill="#E76F51" stroke="none"/>
 
     </svg>
   );

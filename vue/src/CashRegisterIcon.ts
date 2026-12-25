@@ -11,11 +11,15 @@ export const CashRegisterIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '12', y: '8', width: '20', height: '10', rx: '2', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M9 18 H35 L37 32 H7 Z', fill: '#264653' }));
-      children.push(h('path', { d: 'M13 24 H31', stroke: '#FAEDCD', 'stroke-width': sw(2) }));
-      children.push(h('path', { d: 'M14 29 H30', stroke: '#FAEDCD', 'stroke-width': sw(2) }));
-      children.push(h('rect', { x: '7', y: '34', width: '32', height: '7', rx: '2', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M10 21V7L14 9L17 6L21 9V21Z', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '26', y: '8', width: '12', height: '12', rx: '2', fill: '#264653' }));
+      children.push(h('rect', { x: '29', y: '11', width: '6', height: '4', rx: '1', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M6 31L10 18H38L42 31Z', fill: '#2A9D8F' }));
+      children.push(h('circle', { cx: '15', cy: '25', r: '2.2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '23', cy: '25', r: '2.2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '31', cy: '25', r: '2.2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('rect', { x: '6', y: '31', width: '36', height: '10', rx: '2', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M20 36H28', fill: 'none', 'stroke-width': sw(2.8) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

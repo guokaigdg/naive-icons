@@ -19,16 +19,11 @@ export const BicycleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="13" cy="33" r="8" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)}/>
-<circle cx="35" cy="33" r="8" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)}/>
-<path d="M13 33 L 20 21 L 31 21" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M20 21 L 26 33 L 13 33" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M26 33 L 35 33 L 31 21" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M31 21 L 33 14 L 38 14" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<path d="M20 21 L 19 15 L 24 15" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<circle cx="26" cy="33" r="2.5" fill="#E76F51" stroke="none"/>
-<circle cx="13" cy="33" r="2" fill="#2A9D8F" stroke="none"/>
-<circle cx="35" cy="33" r="2" fill="#2A9D8F" stroke="none"/>
+<circle cx="13" cy="31" r="8" fill="none" strokeWidth={sw(3)}/>
+<circle cx="35" cy="31" r="8" fill="none" strokeWidth={sw(3)}/>
+<path d="M13 31L19 19H30L24 31H13M24 31L17 14" fill="none" stroke="#2A9D8F" strokeWidth={sw(3.5)}/>
+<path d="M35 31L28 10H35M12 14H21" fill="none" strokeWidth={sw(3.3)}/>
+<circle cx="24" cy="31" r="3" fill="#E76F51" stroke="none"/>
 
     </svg>
   );

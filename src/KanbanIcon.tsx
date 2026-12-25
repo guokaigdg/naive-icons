@@ -19,9 +19,10 @@ export const KanbanIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="8" width="10" height="32" rx="2" fill="#FAEDCD"/>
-<rect x="19" y="8" width="10" height="22" rx="2" fill="#E9C46A"/>
-<rect x="31" y="8" width="10" height="27" rx="2" fill="#2A9D8F"/>
+<rect x="6" y="8" width="36" height="32" rx="5" fill="#FAEDCD"/>
+<rect x="11" y="14" width="8" height="18" rx="3" fill="#2A9D8F" stroke="none"/>
+<rect x="21" y="15" width="8" height="11" rx="3" fill="#E76F51" stroke="none"/>
+<rect x="31" y="14" width="8" height="22" rx="3" fill="#264653" stroke="none"/>
 
     </svg>
   );

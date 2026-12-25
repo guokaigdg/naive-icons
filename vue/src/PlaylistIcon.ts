@@ -11,9 +11,9 @@ export const PlaylistIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M8 13 L28 13 M8 21 L28 21 M8 29 L22 29', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('circle', { cx: '34', cy: '34', r: '4', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M38 34 L38 22 L43 24', stroke: '#E76F51', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M8 9H37M8 18H24M8 27H19', fill: 'none', stroke: '#264653', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M33 8V32M33 9L41 15', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
+      children.push(h('ellipse', { cx: '28', cy: '35', rx: '7', ry: '5', fill: '#E76F51' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

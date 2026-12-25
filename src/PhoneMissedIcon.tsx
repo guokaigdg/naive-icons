@@ -19,9 +19,8 @@ export const PhoneMissedIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M9 17 L14 17 L17 24 L13 27 C15 32 19 36 24 38 L27 33 L34 36 L34 40 C34 42 32 42 30 42 C17 42 6 31 6 18 C6 16 7 17 9 17 Z" fill="#588157"/>
-<circle cx="37" cy="11.5" r="5.5" fill="#E76F51"/>
-<path d="M34.5 9 L39.5 14 M39.5 9 L34.5 14" stroke="#FFFFFF" strokeWidth={sw(2)} fill="none"/>
+<path d="M7 12Q7 10 15 7L21 16L15 22Q20 29 27 29L33 24L41 33Q39 45 27 39Q9 32 7 12Z" fill="#2A9D8F"/>
+<path d="M28 8L40 19M28 19L40 8" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

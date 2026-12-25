@@ -11,10 +11,10 @@ export const FileSearchIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 6 L12 42 L36 42 L36 18 L24 6 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M24 6 L24 18 L36 18', fill: '#F4A6A4' }));
-      children.push(h('circle', { cx: '27', cy: '30', r: '6.5', fill: '#FFFFFF', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
-      children.push(h('path', { d: 'M32 35 L38 41', stroke: '#2A9D8F', 'stroke-width': sw(3.5) }));
+      children.push(h('path', { d: 'M10 9Q10 6 14 6H28L39 17V39Q39 42 35 42H14Q10 42 10 38Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M28 6V17H39Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M27 32L32 37', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '22', cy: '27', r: '6', fill: '#2A9D8F' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

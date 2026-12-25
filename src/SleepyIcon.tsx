@@ -19,11 +19,10 @@ export const SleepyIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="22" cy="28" r="14" fill="#E9C46A"/>
-<path d="M14 26 C16 29 19 29 21 26 M23 26 C25 29 28 29 30 26" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
-<path d="M30 16 L38 16 L30 24 L38 24" stroke="#2A9D8F" strokeWidth={sw(3)} fill="none"/>
-<path d="M34 8 L39 8 L34 13 L39 13" stroke="#2A9D8F" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M19 34 C21 36 25 36 27 34" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<circle cx="21" cy="25" r="16" fill="#E9C46A"/>
+<path d="M10 23Q14 27 18 23M24 23Q28 27 32 23" fill="none" strokeWidth={sw(3)}/>
+<ellipse cx="21" cy="30" rx="3" ry="4" fill="#2A2A2A" stroke="none"/>
+<path d="M30 9H40L30 17H40" fill="none" stroke="#2A9D8F" strokeWidth={sw(3)}/>
 
     </svg>
   );

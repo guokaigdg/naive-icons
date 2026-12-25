@@ -11,11 +11,11 @@ export const PrinterIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M17 6 L31 6 L31 15 L17 15 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M6 18 C 6 14.5 8.5 12 12 12 L36 12 C 39.5 12 42 14.5 42 18 L42 32 L6 32 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M17 27 L31 27 L31 42 L17 42 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M9 22 L14 22', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
-      children.push(h('circle', { cx: '36', cy: '22', r: '1.6', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('rect', { x: '13', y: '8', width: '22', height: '24', rx: '2', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '6', y: '17', width: '36', height: '17', rx: '5', fill: '#264653' }));
+      children.push(h('circle', { cx: '35', cy: '15', r: '3', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('rect', { x: '12', y: '26', width: '24', height: '15', rx: '1', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M18 32H30M18 37H26', fill: 'none', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -11,7 +11,11 @@ export const ChevronDownIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 19 L 24 31 L 36 19', fill: 'none', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
+      children.push(
+        h('g', { transform: 'rotate(90 24 24)' }, [
+          h('path', { d: 'M17 10L31 24L17 38', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(6) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

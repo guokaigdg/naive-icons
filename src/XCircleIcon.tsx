@@ -19,9 +19,8 @@ export const XCircleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<path d="M17 17 L31 31" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
-<path d="M31 17 L17 31" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
+<circle cx="24" cy="24" r="18" fill="#FAEDCD"/>
+<path d="M16 16L32 32M16 32L32 16" fill="none" stroke="#E76F51" strokeWidth={sw(5)}/>
 
     </svg>
   );

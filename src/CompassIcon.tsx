@@ -19,9 +19,11 @@ export const CompassIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="18" fill="#264653"/>
-<path d="M24 10 L29 24 L24 38 L19 24 Z" fill="#E76F51"/>
-<path d="M24 10 L24 24" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)}/>
+<circle cx="24" cy="24" r="18" fill="#FAEDCD"/>
+<path d="M24 7V11M24 37V41M7 24H11M37 24H41" fill="none" strokeWidth={sw(2.6)}/>
+<path d="M14 14L29 19L19 29Z" fill="#E76F51" stroke="none"/>
+<path d="M34 34L19 29L29 19Z" fill="#264653" stroke="none"/>
+<circle cx="24" cy="24" r="2.3" fill="#FFFFFF" stroke="none"/>
 
     </svg>
   );

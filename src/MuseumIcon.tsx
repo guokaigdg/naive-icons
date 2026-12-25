@@ -19,11 +19,10 @@ export const MuseumIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M16 20 C16 12 32 12 32 20" fill="#E76F51"/>
-<rect x="10" y="20" width="28" height="18" fill="#FAEDCD"/>
-<path d="M10 38 H38" strokeWidth={sw(3)}/>
-<rect x="18" y="26" width="12" height="12" fill="#264653" stroke="none"/>
-<path d="M13 22 V34 M35 22 V34" strokeWidth={sw(2)} fill="none"/>
+<path d="M7 18L24 6L41 18Z" fill="#E9C46A"/>
+<rect x="8" y="20" width="32" height="20" rx="2" fill="#264653"/>
+<path d="M15 25V34M24 25V34M33 25V34" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M6 40H42" fill="none" strokeWidth={sw(4)}/>
 
     </svg>
   );

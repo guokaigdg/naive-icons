@@ -19,10 +19,10 @@ export const RubberStampIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="9" y="26" width="30" height="10" rx="2" fill="#E76F51"/>
-<path d="M16 26 L18 18 L30 18 L32 26 Z" fill="#264653"/>
-<path d="M20 18 C20 12 28 12 28 18" fill="#264653"/>
-<path d="M15 33 L33 33" stroke="#FAEDCD" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M8 31H40V36C40 43 8 43 8 36Z" fill="#E76F51"/>
+<ellipse cx="24" cy="30" rx="16" ry="6" fill="#FAEDCD"/>
+<path d="M16 30Q21 24 17 19C5 2 43 2 31 19Q27 24 32 30Q24 33 16 30Z" fill="#8B5E3C"/>
+<path d="M20 14Q20 11 24 11" fill="none" stroke="#E9C46A" strokeWidth={sw(3)}/>
 
     </svg>
   );

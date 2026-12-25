@@ -11,10 +11,10 @@ export const FilePdfIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M12 6 L12 42 L36 42 L36 18 L24 6 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M24 6 L24 18 L36 18', fill: '#F4A6A4' }));
-      children.push(h('rect', { x: '16', y: '23', width: '16', height: '13', rx: '2', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M20 33 L20 25.5 L25 25.5 C28.2 25.5 28.2 30 25 30 L20 30', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M10 9Q10 6 14 6H28L39 17V39Q39 42 35 42H14Q10 42 10 38Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M28 6V17H39Z', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '6', y: '22', width: '34', height: '17', rx: '3', fill: '#E76F51', stroke: 'none' }));
+      children.push(h('path', { d: 'M10 35V26H13Q19 29 13 31H10M20 35V26H22C29 26 29 35 22 35ZM31 35V26H36M31 31H35', fill: 'none', stroke: '#FFFFFF', 'stroke-width': sw(2.3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

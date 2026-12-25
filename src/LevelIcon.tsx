@@ -19,9 +19,11 @@ export const LevelIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="20" width="36" height="8" rx="2" fill="#E9C46A"/>
-<rect x="20" y="22" width="10" height="4" rx="2" fill="#FFFFFF" stroke="none"/>
-<circle cx="25" cy="24" r="1.5" fill="#2A9D8F" stroke="none"/>
+<path d="M6 14H42V34H6Z" fill="#2A9D8F"/>
+<rect x="10" y="20" width="18" height="8" rx="4" fill="#E9C46A"/>
+<rect x="32" y="18" width="6" height="12" rx="3" fill="#FAEDCD"/>
+<circle cx="19" cy="24" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="35" cy="24" r="1.7" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

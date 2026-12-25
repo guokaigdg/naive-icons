@@ -11,8 +11,9 @@ export const FolderIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 16 L6 38 L42 38 L42 18 L22 18 L18 12 L6 12 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M6 18 L42 18', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2) }));
+      children.push(h('path', { d: 'M7 15Q7 10 12 10H21L26 15H38Q42 15 42 19V35Q42 39 38 39H11Q6 39 6 35Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M7 19H41', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M14 26H23', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

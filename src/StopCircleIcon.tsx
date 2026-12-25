@@ -19,8 +19,8 @@ export const StopCircleIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="17" fill="none" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3.5)}/>
-<rect x="16.5" y="16.5" width="15" height="15" rx="2" fill="none" stroke="#E76F51" strokeWidth={sw(4.5)}/>
+<circle cx="24" cy="24" r="17" fill="none" strokeWidth={sw(3.5)}/>
+<rect x="16" y="16" width="16" height="16" rx="3" fill="#E76F51"/>
 
     </svg>
   );

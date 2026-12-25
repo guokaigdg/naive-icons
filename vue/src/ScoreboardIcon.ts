@@ -11,12 +11,10 @@ export const ScoreboardIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '6', y: '9', width: '36', height: '21', rx: '3', fill: '#264653' }));
-      children.push(h('path', { d: 'M24 9 L24 30', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('circle', { cx: '14', cy: '19', r: '3', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('circle', { cx: '19', cy: '19', r: '3', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('circle', { cx: '30', cy: '19', r: '3', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M14 30 L12 40 M34 30 L36 40', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M16 13V7M32 13V7', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('rect', { x: '7', y: '13', width: '34', height: '25', rx: '4', fill: '#2A9D8F' }));
+      children.push(h('rect', { x: '24', y: '13', width: '17', height: '25', rx: '4', fill: '#264653' }));
+      children.push(h('path', { d: 'M12 19H19V31H12ZM30 31H36V19H30M30 25H35', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,8 +19,8 @@ export const EarIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M13.5 21a12.25 12.25 0 1 1 22.75 6.3a17.5 17.5 0 0 1-3.5 3.5a14 14 0 0 0-3.5 5.25a7.875 7.875 0 0 1-11.9 2.45" strokeWidth={sw(3.4)}/>
-<path d="M20.5 21a5.25 5.25 0 1 1 8.75 3.85" stroke="#F4A6A4" strokeWidth={sw(3.4)}/>
+<path d="M11 21C8 1 40 1 38 21Q38 28 30 31C25 35 27 45 16 40Q11 37 13 31Z" fill="#E9C46A"/>
+<path d="M18 21C17 12 31 12 30 20Q30 23 24 26Q20 28 21 32" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

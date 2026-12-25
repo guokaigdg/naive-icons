@@ -19,13 +19,8 @@ export const ListPlusIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M22 14 H39"/>
-<path d="M22 26 H39"/>
-<path d="M22 38 H39"/>
-<path d="M11 7 V15"/>
-<path d="M7 11 H15"/>
-<circle cx="11" cy="26" r="2" fill="#264653" stroke="none"/>
-<circle cx="11" cy="38" r="2" fill="#264653" stroke="none"/>
+<path d="M9 11H39M9 23H20M9 35H20" fill="none" strokeWidth={sw(4)}/>
+<path d="M26 29H42M34 21V37" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
 
     </svg>
   );

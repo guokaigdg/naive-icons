@@ -11,8 +11,9 @@ export const KettlebellIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M16 20 C16 12 19 8 24 8 C29 8 32 12 32 20', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M13 28 C13 22 17 19 24 19 C31 19 35 22 35 28 L35 35 C35 38 13 38 13 35 Z', fill: '#264653' }));
+      children.push(h('path', { d: 'M15 18Q11 6 24 7Q37 6 33 18', fill: 'none', 'stroke-width': sw(5) }));
+      children.push(h('path', { d: 'M14 17Q24 14 34 17Q45 28 35 40H13Q3 29 14 17Z', fill: '#2A9D8F' }));
+      children.push(h('circle', { cx: '24', cy: '28', r: '6', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

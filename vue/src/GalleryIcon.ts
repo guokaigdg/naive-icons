@@ -10,12 +10,10 @@ export const GalleryIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '14', width: '32', height: '27', rx: '2', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '12', y: '17', width: '24', height: '16', fill: '#E9C46A' }));
-      children.push(h('rect', { x: '15', y: '20', width: '18', height: '10', fill: '#264653', stroke: 'none' }));
-      children.push(h('circle', { cx: '20', cy: '24', r: '2.1', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M15 30 C 18.5 25.5 22.5 25.5 25.5 29.5 L33 30 Z', fill: '#2A9D8F', stroke: 'none' }));
-      children.push(h('rect', { x: '20', y: '34', width: '8', height: '7', fill: '#E76F51' }));
+      children.push(h('rect', { x: '7', y: '7', width: '34', height: '34', rx: '2', fill: '#8B5E3C' }));
+      children.push(h('rect', { x: '11', y: '11', width: '26', height: '26', rx: '1', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '18', cy: '18', r: '4', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M11 36L22 22L27 27L32 21L37 26V37H11Z', fill: '#588157', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

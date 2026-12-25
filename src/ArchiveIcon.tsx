@@ -19,9 +19,9 @@ export const ArchiveIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="12" width="34" height="10" rx="3" fill="#E9C46A"/>
-<path d="M9 22 L9 40 L39 40 L39 22" fill="#2A9D8F"/>
-<rect x="19" y="28" width="10" height="6" rx="2" fill="#FAEDCD" stroke="none"/>
+<rect x="9" y="14" width="30" height="27" rx="4" fill="#2A9D8F"/>
+<rect x="6" y="9" width="35" height="10" rx="3" fill="#E9C46A"/>
+<path d="M19 26H29" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

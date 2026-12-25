@@ -19,9 +19,9 @@ export const MedicalMaskIcon = forwardRef<SVGSVGElement, IconProps>((props, ref)
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M10 20 C14 16 34 16 38 20 L38 30 C34 36 14 36 10 30 Z" fill="#FFFFFF"/>
-<path d="M13 25 L35 25 M13 30 L35 30" stroke="#264653" strokeWidth={sw(2)} fill="none"/>
-<path d="M10 22 L6 20 M38 22 L42 20" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
+<path d="M12 15Q1 14 9 27L15 32M36 15Q47 14 39 27L33 32" fill="none" strokeWidth={sw(3)}/>
+<path d="M11 13Q24 8 37 13V30Q24 42 11 30Z" fill="#2A9D8F"/>
+<path d="M17 19H31M17 26H31" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

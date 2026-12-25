@@ -19,10 +19,11 @@ export const RangeHoodIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M8 14 L40 14 L36 30 L12 30 Z" fill="#264653"/>
-<path d="M6 34 L42 34" stroke="#264653" strokeWidth={sw(3)} fill="none"/>
-<path d="M18 30 L18 34 M24 30 L24 34 M30 30 L30 34" stroke="#2A9D8F" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="24" cy="22" r="2" fill="#E9C46A" stroke="none"/>
+<rect x="17" y="8" width="14" height="15" rx="2" fill="#264653"/>
+<path d="M16 20H32L41 29V34H7V29Z" fill="#2A9D8F"/>
+<path d="M9 28H39" fill="none" strokeWidth={sw(3)}/>
+<path d="M20 20V13" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
+<path d="M15 39V41M33 39V41" fill="none" stroke="#E9C46A" strokeWidth={sw(4)}/>
 
     </svg>
   );

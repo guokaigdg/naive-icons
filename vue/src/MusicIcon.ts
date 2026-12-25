@@ -11,10 +11,10 @@ export const MusicIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('ellipse', { cx: '14', cy: '34', rx: '6.5', ry: '4.5', transform: 'rotate(-20 14 34)', fill: '#E76F51' }));
-      children.push(h('ellipse', { cx: '30', cy: '29', rx: '6.5', ry: '4.5', transform: 'rotate(-20 30 29)', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M19 33 V10 L35 6 V28', stroke: '#264653', 'stroke-width': sw(3.5), fill: 'none' }));
-      children.push(h('path', { d: 'M19 10 H35', stroke: '#264653', 'stroke-width': sw(5), fill: 'none' }));
+      children.push(h('path', { d: 'M16 29V12L38 7V28', fill: 'none', stroke: '#264653', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '12', cy: '35', r: '7', fill: '#E76F51' }));
+      children.push(h('circle', { cx: '34', cy: '32', r: '7', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M16 18L37 13', fill: 'none', stroke: '#264653', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

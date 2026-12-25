@@ -11,9 +11,10 @@ export const TableTennisIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('ellipse', { cx: '19', cy: '20', rx: '10', ry: '11', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M26 28 L38 40', stroke: '#8B5E3C', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('circle', { cx: '34', cy: '11', r: '3.5', fill: '#FFFFFF' }));
+      children.push(h('rect', { x: '19', y: '26', width: '11', height: '16', rx: '3', fill: '#8B5E3C', transform: 'rotate(38 24 24)' }));
+      children.push(h('circle', { cx: '28', cy: '22', r: '14', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M15 28L28 35', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '11', cy: '11', r: '5', fill: '#FAEDCD' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

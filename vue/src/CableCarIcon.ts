@@ -11,11 +11,10 @@ export const CableCarIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 10 L42 16', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M24 13 L24 18', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('rect', { x: '16', y: '18', width: '16', height: '14', rx: '3', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M19 24 L29 24', stroke: '#FAEDCD', 'stroke-width': sw(2), fill: 'none' }));
-      children.push(h('path', { d: 'M12 38 L36 38', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M6 12L42 6M24 9V18', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('rect', { x: '8', y: '16', width: '32', height: '23', rx: '7', fill: '#E76F51' }));
+      children.push(h('rect', { x: '12', y: '20', width: '24', height: '10', rx: '2', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 21V29', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -11,9 +11,9 @@ export const RefrigeratorIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '13', y: '6', width: '22', height: '36', rx: '3', fill: '#FFFFFF' }));
-      children.push(h('path', { d: 'M13 20 L35 20', stroke: props.color ?? '#2A2A2A' }));
-      children.push(h('path', { d: 'M30 12 L30 17 M30 25 L30 31', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('rect', { x: '11', y: '7', width: '26', height: '34', rx: '5', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M12 19H36', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M18 24V32M18 12V15', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

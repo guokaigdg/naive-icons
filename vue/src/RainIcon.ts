@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const RainIcon = defineComponent({
   name: 'RainIcon',
@@ -8,15 +8,11 @@ export const RainIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M13 22 C 7 22 5 15 11 13 C 11 7 19 5 23 9 C 27 3 37 7 35 15 C 41 15 41 22 35 22 Z', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M16 28 L14 34', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M24 28 L22 34', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M32 28 L30 34', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M20 37 L18 42', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M28 37 L26 42', stroke: '#2A9D8F', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M13 9Q1 26 13 26Q25 26 13 9Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M30 20Q16 39 30 39Q44 39 30 20Z', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M34 6Q25 19 34 19Q43 19 34 6Z', fill: '#2A9D8F', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

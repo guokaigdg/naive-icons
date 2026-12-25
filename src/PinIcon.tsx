@@ -19,9 +19,11 @@ export const PinIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="13" r="6" fill="#E9C46A"/>
-<path d="M14 20 L34 20 L30 27 L31 33 L17 33 L18 27 Z" fill="#E76F51"/>
-<path d="M24 33 L24 42" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
+<g transform="rotate(36 24 24)">
+<path d="M24 29V43" fill="none" strokeWidth={sw(3.3)}/>
+<path d="M15 8Q24 6 33 8V13L30 15V22Q37 25 37 30H11Q11 25 18 22V15L15 13Z" fill="#E76F51"/>
+<path d="M21 12H27" fill="none" stroke="#FAEDCD" strokeWidth={sw(2.8)}/>
+</g>
 
     </svg>
   );

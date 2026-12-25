@@ -11,10 +11,10 @@ export const CouponIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M7 14 H41 V21.5 C 38 21.5 38 26.5 41 26.5 V34 H7 V26.5 C 10 26.5 10 21.5 7 21.5 Z', fill: '#F4A6A4' }));
-      children.push(h('circle', { cx: '18', cy: '20', r: '2.2', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('circle', { cx: '30', cy: '28', r: '2.2', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M17.5 30 L30.5 18', stroke: '#E76F51', 'stroke-width': sw(2.4), fill: 'none' }));
+      children.push(h('path', { d: 'M7 12H41V19Q32 24 41 29V36H7V29Q16 24 7 19Z', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M19 29L29 19', fill: 'none', stroke: '#E76F51', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '19', cy: '19', r: '2', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '29', cy: '29', r: '2', fill: '#2A2A2A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

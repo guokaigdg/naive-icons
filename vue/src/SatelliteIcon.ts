@@ -11,11 +11,16 @@ export const SatelliteIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '18', y: '18', width: '12', height: '12', rx: '2', fill: '#264653' }));
-      children.push(h('rect', { x: '6', y: '22', width: '10', height: '4', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '32', y: '22', width: '10', height: '4', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M24 18 L24 12', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('path', { d: 'M20 8 C22 6 26 6 28 8', stroke: '#E76F51', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(-30 28 27)' }, [
+          h('rect', { x: '6', y: '18', width: '36', height: '14', rx: '1.5', fill: '#2A9D8F', 'stroke-width': sw(2.8) }),
+          h('path', { d: 'M11 20V30M37 20V30', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(2) }),
+          h('rect', { x: '17', y: '16', width: '14', height: '19', rx: '3', fill: '#E9C46A' }),
+          h('path', { d: 'M24 16V11', fill: 'none', 'stroke-width': sw(3) }),
+          h('path', { d: 'M15 9H33Q32 15 24 15Q16 15 15 9Z', fill: '#E76F51', 'stroke-width': sw(2.5) }),
+          h('circle', { cx: '24', cy: '5', r: '1.8', fill: '#2A2A2A', stroke: 'none' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

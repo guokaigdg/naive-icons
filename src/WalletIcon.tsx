@@ -19,9 +19,10 @@ export const WalletIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="12" y="8" width="20" height="12" rx="3" fill="#FAEDCD"/>
-<rect x="6" y="16" width="36" height="22" rx="4" fill="#8B5E3C"/>
-<rect x="29" y="23" width="13" height="8" rx="3" fill="#E9C46A"/>
+<path d="M8 14L36 7V19Z" fill="#8B5E3C"/>
+<rect x="7" y="15" width="34" height="23" rx="4" fill="#2A9D8F"/>
+<rect x="27" y="23" width="15" height="10" rx="3" fill="#E9C46A"/>
+<circle cx="33" cy="28" r="2" fill="#2A2A2A" stroke="none"/>
 
     </svg>
   );

@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const SockIcon = defineComponent({
   name: 'SockIcon',
@@ -8,12 +8,15 @@ export const SockIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M18 8 H30 V25 C 30 29 32 31 36 33 C 40 35 40 41 35 42 C 28 43 22 39 19.5 33 C 18.5 30 18 27 18 24 Z', fill: '#F4A6A4' }));
-      children.push(h('rect', { x: '15.5', y: '5', width: '17', height: '8', rx: '2.5', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M15.5 9.5 H32.5', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(
+        h('g', { transform: 'rotate(-10 24 24)' }, [
+          h('path', { d: 'M13 11H33V26Q33 32 27 35L16 40C6 44 2 31 10 27L15 25Z', fill: '#F4A6A4' }),
+          h('path', { d: 'M9 30Q13 28 18 35L14 39Q6 41 9 30M31 24V27Q31 31 26 33Q21 24 31 24Z', fill: '#E76F51', stroke: 'none' }),
+          h('rect', { x: '11', y: '6', width: '23', height: '9', rx: '3', fill: '#E9C46A' }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

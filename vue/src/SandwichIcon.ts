@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const SandwichIcon = defineComponent({
   name: 'SandwichIcon',
@@ -8,12 +8,13 @@ export const SandwichIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M7 15 C7 8 41 8 41 15 L41 19 L7 19 Z', fill: '#E9C46A' }));
-      children.push(h('path', { d: 'M7 19 C13 23 19 17 25 21 C31 25 37 19 41 21 L41 25 L7 25 Z', fill: '#588157' }));
-      children.push(h('rect', { x: '7', y: '25', width: '34', height: '6', rx: '2', fill: '#E76F51' }));
-      children.push(h('rect', { x: '8', y: '31', width: '32', height: '9', rx: '3', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M7 28L33 13L41 32L12 38Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M8 26L14 31L39 30', fill: 'none', stroke: '#588157', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M7 22L32 8L41 26L12 31Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M21 20L27 17', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

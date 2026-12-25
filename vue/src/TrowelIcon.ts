@@ -11,9 +11,15 @@ export const TrowelIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M9 26 C 9 22.5 39 22.5 39 26 L26 39.5 C 25 40.8 23 40.8 22 39.5 Z', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '20', y: '7', width: '8', height: '17', rx: '4', fill: '#8B5E3C' }));
-      children.push(h('rect', { x: '18.5', y: '18.5', width: '11', height: '4.5', rx: '1.5', fill: '#264653', 'stroke-width': sw(2.2) }));
+      children.push(
+        h('g', { transform: 'rotate(-43 24 24)' }, [
+          h('path', { d: 'M24 15V25', fill: 'none', 'stroke-width': sw(4) }),
+          h('rect', { x: '19', y: '2', width: '10', height: '13', rx: '5', fill: '#8B5E3C' }),
+          h('path', { d: 'M23 7V10', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(2.5) }),
+          h('path', { d: 'M14 30C10 19 38 19 34 30Q31 39 24 46Q17 39 14 29Z', fill: '#2A9D8F' }),
+          h('path', { d: 'M19 30Q19 32 23 37', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps } from './iconProps';
+import { normalizeIconProps, scaledStroke } from './iconProps';
 
 export const MosqueIcon = defineComponent({
   name: 'MosqueIcon',
@@ -8,15 +8,13 @@ export const MosqueIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
+      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M16 24 C16 14 32 14 32 24', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '14', y: '24', width: '20', height: '16', fill: '#FAEDCD' }));
-      children.push(h('rect', { x: '6', y: '14', width: '5', height: '26', fill: '#E76F51' }));
-      children.push(h('rect', { x: '37', y: '14', width: '5', height: '26', fill: '#E76F51' }));
-      children.push(h('circle', { cx: '8.5', cy: '12', r: '2.5', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('circle', { cx: '39.5', cy: '12', r: '2.5', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('path', { d: 'M20 40 V32 C20 28 28 28 28 32 V40', fill: '#264653', stroke: 'none' }));
+      children.push(h('rect', { x: '9', y: '19', width: '29', height: '21', rx: '2', fill: '#2A9D8F' }));
+      children.push(h('path', { d: 'M11 21Q10 14 22 8Q36 14 33 21Z', fill: '#E9C46A' }));
+      children.push(h('path', { d: 'M39 7V40M36 11H42', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M17 38V29Q22 22 27 29V38Z', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -11,9 +11,10 @@ export const BlanketIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '14', width: '32', height: '22', rx: '3', fill: '#2A9D8F' }));
-      children.push(h('rect', { x: '8', y: '14', width: '32', height: '7', rx: '3', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M14 21 L14 36 M24 21 L24 36 M34 21 L34 36', stroke: '#264653', 'stroke-width': sw(2), fill: 'none' }));
+      children.push(h('rect', { x: '7', y: '9', width: '33', height: '30', rx: '5', fill: '#F4A6A4' }));
+      children.push(h('path', { d: 'M7 26H39V37Q39 39 36 39H12Q7 39 7 35Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M8 16H39', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M14 29V34M21 29V34M28 29V34M35 29V34', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

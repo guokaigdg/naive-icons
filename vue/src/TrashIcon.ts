@@ -11,11 +11,9 @@ export const TrashIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 16 L38 16 L36 42 L12 42 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M18 16 L18 10 L30 10 L30 16', fill: '#F4A6A4' }));
-      children.push(h('path', { d: 'M6 16 L42 16', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3.5) }));
-      children.push(h('path', { d: 'M19 22 L19 36', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5) }));
-      children.push(h('path', { d: 'M29 22 L29 36', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M10 14H38L35 38Q34 42 30 42H18Q14 42 13 38Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M7 14H41M18 13V7H30V13', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M20 21V34M28 21V34', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -11,15 +11,12 @@ export const CarWashIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M6 27 L11 27 L15 20 H29 L33 27 H40 L40 33 H6 Z', fill: '#2A9D8F' }));
-      children.push(h('path', { d: 'M16.5 26 L18 22 H25.5 L29.5 26 Z', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '14', cy: '34', r: '4', fill: '#264653' }));
-      children.push(h('circle', { cx: '33', cy: '34', r: '4', fill: '#264653' }));
-      children.push(h('circle', { cx: '14', cy: '34', r: '1.4', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '33', cy: '34', r: '1.4', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '11.5', cy: '15', r: '2.6', fill: '#FAEDCD', 'stroke-width': sw(2.4) }));
-      children.push(h('circle', { cx: '18.5', cy: '10.5', r: '3', fill: '#FAEDCD', 'stroke-width': sw(2.4) }));
-      children.push(h('circle', { cx: '26', cy: '7.5', r: '2.4', fill: '#FAEDCD', 'stroke-width': sw(2.4) }));
+      children.push(h('path', { d: 'M11 11V15M19 7V13M29 7V13M37 11V15', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M10 29L15 20H33L38 29Z', fill: '#FAEDCD' }));
+      children.push(h('rect', { x: '7', y: '28', width: '34', height: '11', rx: '4', fill: '#E9C46A' }));
+      children.push(h('circle', { cx: '13', cy: '33', r: '3', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('circle', { cx: '35', cy: '33', r: '3', fill: '#2A2A2A', stroke: 'none' }));
+      children.push(h('path', { d: 'M12 39V41M36 39V41', fill: 'none', 'stroke-width': sw(4) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -10,7 +10,7 @@ export const PuzzleIcon = defineComponent({
     return () => {
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 12 H18 C 18 6.5 28 6.5 28 12 H36 V20 C 41.5 20 41.5 28 36 28 V38 H10 Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M7 14H18C10 3 33 3 26 14H35V22C45 15 45 37 35 31V40H7V32C20 36 20 16 7 22Z', fill: '#2A9D8F' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,10 +19,11 @@ export const SmirkIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="16" fill="#E9C46A"/>
-<circle cx="18" cy="21" r="1.8" fill="#2A2A2A" stroke="none"/>
-<circle cx="30" cy="21" r="1.8" fill="#2A2A2A" stroke="none"/>
-<path d="M17 30 C23 34 30 33 34 28" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2.5)} fill="none"/>
+<circle cx="24" cy="24" r="17" fill="#E9C46A"/>
+<path d="M13 22H20M27 20H34M26 15Q30 11 35 15" fill="none" strokeWidth={sw(2.6)}/>
+<circle cx="18" cy="23" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="32" cy="21" r="2" fill="#2A2A2A" stroke="none"/>
+<path d="M18 31Q28 34 33 26" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

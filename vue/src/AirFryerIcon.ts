@@ -11,10 +11,10 @@ export const AirFryerIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '12', y: '8', width: '24', height: '34', rx: '6', fill: '#264653' }));
-      children.push(h('rect', { x: '17', y: '14', width: '14', height: '9', rx: '2', fill: '#E9C46A', stroke: 'none' }));
-      children.push(h('rect', { x: '16', y: '28', width: '16', height: '10', rx: '2', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M21 33 H27', stroke: '#FAEDCD', 'stroke-width': sw(2) }));
+      children.push(h('path', { d: 'M10 35V19Q10 6 24 7Q38 6 38 19V35Q38 41 32 41H16Q10 41 10 35Z', fill: '#264653' }));
+      children.push(h('rect', { x: '13', y: '25', width: '22', height: '12', rx: '3', fill: '#2A9D8F', stroke: 'none' }));
+      children.push(h('circle', { cx: '24', cy: '16', r: '6', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M24 25V32', fill: 'none', stroke: '#264653', 'stroke-width': sw(5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

@@ -19,10 +19,10 @@ export const MailCheckIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="13" width="36" height="24" rx="3" fill="#F4A6A4"/>
-<path d="M8 15 L24 28 L40 15" stroke={props.color ?? '#2A2A2A'} fill="none"/>
-<circle cx="37" cy="11" r="5.5" fill="#588157"/>
-<path d="M34 11 L36 13 L40 8" stroke="#FFFFFF" strokeWidth={sw(2)} fill="none"/>
+<rect x="7" y="13" width="32" height="26" rx="5" fill="#E9C46A"/>
+<path d="M9 16L23 27L38 16" fill="none" strokeWidth={sw(3)}/>
+<circle cx="34" cy="15" r="8" fill="#2A9D8F" strokeWidth={sw(2.5)}/>
+<path d="M29 15L33 18L39 12" fill="none" stroke="#FFFFFF" strokeWidth={sw(3)}/>
 
     </svg>
   );

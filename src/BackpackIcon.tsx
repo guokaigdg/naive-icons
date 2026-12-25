@@ -19,11 +19,10 @@ export const BackpackIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="9" y="14" width="30" height="26" rx="7" fill="#2A9D8F"/>
-<path d="M18 14 C 18 8 30 8 30 14" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
-<rect x="16" y="27" width="16" height="9" rx="3" fill="#E9C46A"/>
-<path d="M20 27 L28 27" stroke="#8B5E3C" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="24" cy="32" r="1.6" fill="#8B5E3C" stroke="none"/>
+<path d="M17 13Q24 1 31 13" fill="none" strokeWidth={sw(4)}/>
+<path d="M8 37V23C8 5 40 5 40 23V37Q40 41 35 41H13Q8 41 8 37Z" fill="#E76F51"/>
+<rect x="13" y="26" width="22" height="12" rx="4" fill="#E9C46A"/>
+<path d="M16 20H30M28 27V31" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

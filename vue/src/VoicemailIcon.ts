@@ -11,9 +11,11 @@ export const VoicemailIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M14 26 L34 26', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(4), fill: 'none' }));
-      children.push(h('circle', { cx: '14', cy: '26', r: '7', fill: '#2A9D8F' }));
-      children.push(h('circle', { cx: '34', cy: '26', r: '7', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M14 33H34', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('circle', { cx: '14', cy: '25', r: '8.5', fill: '#2A9D8F' }));
+      children.push(h('circle', { cx: '34', cy: '25', r: '8.5', fill: '#E76F51' }));
+      children.push(h('circle', { cx: '14', cy: '25', r: '3.8', fill: '#FFFFFF', stroke: 'none' }));
+      children.push(h('circle', { cx: '34', cy: '25', r: '3.8', fill: '#FFFFFF', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

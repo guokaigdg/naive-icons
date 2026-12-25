@@ -19,13 +19,10 @@ export const KnifeIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<g transform="rotate(-32 24 24)">
-<rect x="6" y="20" width="12" height="8" rx="4" fill="#8B5E3C"/>
-<path d="M16 18.5 L34 20 C 38 21 40 23 40.5 25.5 C 39.5 27.5 36.5 28.5 33 28.5 L16 28.5 Z" fill="#FFFFFF" strokeWidth={sw(3)}/>
-<path d="M16 18.5 L16 28.5" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(2)}/>
-<circle cx="9.5" cy="24" r="1.2" fill="#FAEDCD" stroke="none"/>
-<circle cx="12.5" cy="24" r="1.2" fill="#FAEDCD" stroke="none"/>
-</g>
+<path d="M6 35L16 25L23 32L12 42Q5 43 6 35Z" fill="#8B5E3C"/>
+<path d="M14 24L41 6Q41 22 24 33Z" fill="#FAEDCD"/>
+<path d="M26 27Q32 23 35 18" fill="none" stroke="#2A9D8F" strokeWidth={sw(2.6)}/>
+<circle cx="12" cy="35" r="2" fill="#E9C46A" stroke="none"/>
 
     </svg>
   );

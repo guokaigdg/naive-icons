@@ -19,10 +19,10 @@ export const PodiumIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="6" y="27" width="11" height="14" fill="#264653"/>
-<rect x="18" y="16" width="12" height="25" fill="#E9C46A"/>
-<rect x="31" y="22" width="11" height="19" fill="#E76F51"/>
-<path d="M6 41 L42 41" stroke={props.color ?? '#2A2A2A'} strokeWidth={sw(3)} fill="none"/>
+<path d="M6 25H18V16H30V30H42V41H6Z" fill="#2A9D8F"/>
+<path d="M18 25V40M30 30V40" fill="none" strokeWidth={sw(3)}/>
+<path d="M20 9L24 6V11" fill="none" stroke="#E9C46A" strokeWidth={sw(4)}/>
+<path d="M24 23V30" fill="none" stroke="#FAEDCD" strokeWidth={sw(3)}/>
 
     </svg>
   );

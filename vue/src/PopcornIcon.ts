@@ -1,6 +1,6 @@
 import { defineComponent, h, type VNode } from 'vue';
 import { iconPropDefs } from './types';
-import { normalizeIconProps, scaledStroke } from './iconProps';
+import { normalizeIconProps } from './iconProps';
 
 export const PopcornIcon = defineComponent({
   name: 'PopcornIcon',
@@ -8,16 +8,14 @@ export const PopcornIcon = defineComponent({
   props: iconPropDefs,
   setup(props, { attrs }) {
     return () => {
-      const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M10 24 L38 24 L34 42 L14 42 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M17 24 L15 42 M24 24 L24 42 M31 24 L33 42', stroke: '#FAEDCD', 'stroke-width': sw(2.5), fill: 'none' }));
-      children.push(h('circle', { cx: '14', cy: '17', r: '4', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '21', cy: '12', r: '4.5', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '28', cy: '15', r: '4', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '34', cy: '18', r: '3.5', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '24', cy: '20', r: '3.5', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M9 23C3 21 5 12 12 12Q14 4 23 9Q32 3 35 13C43 11 45 23 37 24Z', fill: '#FAEDCD' }));
+      children.push(h('path', { d: 'M8 21H40L35 41H13Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M14 23H19L21 39H17Z', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('path', { d: 'M28 23H34L31 39H27Z', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '16', cy: '15', r: '3', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('circle', { cx: '29', cy: '14', r: '3', fill: '#E9C46A', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

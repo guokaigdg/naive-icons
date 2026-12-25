@@ -19,11 +19,11 @@ export const DishwasherIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<rect x="7" y="6" width="34" height="36" rx="4" fill="#FFFFFF"/>
-<path d="M7 16 L41 16" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M12 23 L12 35 M36 23 L36 35" stroke="#2A9D8F" strokeWidth={sw(2)} fill="none"/>
-<path d="M13 24 L35 24 M13 30 L35 30 M13 36 L35 36" stroke="#2A9D8F" strokeWidth={sw(2.5)} fill="none"/>
-<circle cx="34" cy="11" r="2" fill="#E76F51" stroke="none"/>
+<rect x="9" y="7" width="29" height="34" rx="4" fill="#FAEDCD"/>
+<path d="M12 17H35" fill="none" stroke="#2A9D8F" strokeWidth={sw(5)}/>
+<circle cx="31" cy="12" r="2" fill="#2A2A2A" stroke="none"/>
+<path d="M13 25V35H34V25" fill="none" strokeWidth={sw(3)}/>
+<path d="M18 24V31M24 23V31M30 25V31" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

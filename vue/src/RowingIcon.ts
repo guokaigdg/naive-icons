@@ -11,10 +11,10 @@ export const RowingIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M7 25 L41 25 L35 34 L13 34 Z', fill: '#E76F51' }));
-      children.push(h('path', { d: 'M12 10 L30 27', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M36 10 L18 27', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M8 39 L40 39', stroke: '#2A9D8F', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('path', { d: 'M6 19Q24 22 42 19L36 30Q34 33 30 33H17Q14 33 12 30Z', fill: '#E76F51' }));
+      children.push(h('path', { d: 'M34 7L19 25', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M20 21L24 25L17 34Q14 38 9 32Q7 30 11 27Z', fill: '#E9C46A', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M7 40Q11 37 16 40T26 40T36 40L41 39', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

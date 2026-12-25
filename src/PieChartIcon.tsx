@@ -19,8 +19,8 @@ export const PieChartIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) =>
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="24" r="16" fill="#2A9D8F"/>
-<path d="M24 24 L24 8 A 16 16 0 0 1 39.31 16 Z" fill="#E76F51"/>
+<path d="M21.5 11V26.5H37A15.5 15.5 0 1 1 21.5 11Z" fill="#2A9D8F"/>
+<path d="M28 6A14 14 0 0 1 42 20H28Z" fill="#E76F51"/>
 
     </svg>
   );

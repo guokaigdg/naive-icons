@@ -19,13 +19,14 @@ export const ClownIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => {
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<circle cx="24" cy="26" r="12.5" fill="#FFFFFF"/>
-<path d="M17.5 12 C 17.5 7.5 20.5 5.5 24 5.5 C 27.5 5.5 30.5 7.5 30.5 12 Z" fill="#2A9D8F"/>
-<rect x="14" y="10.5" width="20" height="4" rx="2" fill="#2A9D8F"/>
-<circle cx="24" cy="27" r="3.4" fill="#E76F51"/>
-<circle cx="19" cy="22" r="1.8" fill="#2A2A2A" stroke="none"/>
-<circle cx="29" cy="22" r="1.8" fill="#2A2A2A" stroke="none"/>
-<path d="M16.5 30.5 C 19 37 29 37 31.5 30.5" stroke="#E76F51" strokeWidth={sw(3.2)} fill="none"/>
+<path d="M13 14C5 12 3 20 7 24Q0 33 13 36H35Q48 33 41 24C45 20 43 12 35 14Z" fill="#E76F51" stroke="none"/>
+<path d="M10 26C10 5 38 5 38 26C38 46 10 46 10 26Z" fill="#FAEDCD"/>
+<rect x="15" y="6" width="14" height="8" rx="3" fill="#2A9D8F" strokeWidth={sw(3)} transform="rotate(-12 22 10)"/>
+<path d="M12 16L33 12" fill="none" strokeWidth={sw(3)}/>
+<circle cx="18" cy="22" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="30" cy="22" r="2" fill="#2A2A2A" stroke="none"/>
+<circle cx="24" cy="27" r="4.5" fill="#E76F51" stroke="none"/>
+<path d="M18 33Q24 38 30 33" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );

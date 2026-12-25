@@ -11,9 +11,10 @@ export const PedestrianCrossingIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 6 L42 24 L24 42 L6 24 Z', fill: '#E9C46A' }));
-      children.push(h('circle', { cx: '24', cy: '15', r: '3', fill: '#264653', stroke: 'none' }));
-      children.push(h('path', { d: 'M24 19 L24 27 M24 22 L19 25 M24 22 L29 25 M24 27 L20 34 M24 27 L28 34', stroke: '#264653', 'stroke-width': sw(2.5), fill: 'none' }));
+      children.push(h('rect', { x: '7', y: '6', width: '34', height: '36', rx: '5', fill: '#264653' }));
+      children.push(h('circle', { cx: '27', cy: '13', r: '3', fill: '#E9C46A', stroke: 'none' }));
+      children.push(h('path', { d: 'M15 24L19 19L25 19L30 24H34M25 19L21 26L15 32M21 26L27 28L29 33', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3.2) }));
+      children.push(h('path', { d: 'M13 37H17M22 37H26M31 37H35', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(2.5) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

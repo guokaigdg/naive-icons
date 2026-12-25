@@ -11,10 +11,10 @@ export const GlassesIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '15', cy: '25', r: '8', fill: '#FAEDCD' }));
-      children.push(h('circle', { cx: '33', cy: '25', r: '8', fill: '#FAEDCD' }));
-      children.push(h('path', { d: 'M23 24 C 24 21 24 21 25 24', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('path', { d: 'M7 23 L7 19 M41 23 L41 19', stroke: props.color ?? '#2A2A2A', 'stroke-width': sw(3), fill: 'none' }));
+      children.push(h('path', { d: 'M7 23L5 18M20 24Q24 19 28 24M41 23L43 18', fill: 'none', 'stroke-width': sw(3.4) }));
+      children.push(h('path', { d: 'M6 20Q13 17 21 20L20 27C19 36 6 35 6 25Z', fill: '#FAEDCD', 'stroke-width': sw(3.1) }));
+      children.push(h('path', { d: 'M27 20Q34 17 42 20V25C42 35 29 36 28 27Z', fill: '#FAEDCD', 'stroke-width': sw(3.1) }));
+      children.push(h('path', { d: 'M10 23H14M32 23H36', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(2.3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

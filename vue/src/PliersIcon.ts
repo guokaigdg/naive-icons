@@ -11,9 +11,13 @@ export const PliersIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('path', { d: 'M24 22 L19 9 M24 22 L29 9', stroke: '#264653', 'stroke-width': sw(4.5), fill: 'none' }));
-      children.push(h('path', { d: 'M24 22 L16 40 M24 22 L32 40', stroke: '#E76F51', 'stroke-width': sw(5), fill: 'none' }));
-      children.push(h('circle', { cx: '24', cy: '22', r: '3.5', fill: '#E9C46A' }));
+      children.push(
+        h('g', { transform: 'rotate(-33 24 24)' }, [
+          h('path', { d: 'M21 8Q13 14 22 20Q33 29 33 40M27 8Q35 14 26 20Q15 29 15 38', fill: 'none', 'stroke-width': sw(5) }),
+          h('path', { d: 'M17 30L15 38M31 30L33 40', fill: 'none', stroke: '#2A9D8F', 'stroke-width': sw(7) }),
+          h('circle', { cx: '24', cy: '21', r: '5', fill: '#E9C46A', 'stroke-width': sw(3) }),
+        ]),
+      );
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

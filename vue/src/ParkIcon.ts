@@ -11,12 +11,11 @@ export const ParkIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('circle', { cx: '18', cy: '16', r: '9', fill: '#588157' }));
-      children.push(h('rect', { x: '15', y: '24', width: '5', height: '14', fill: '#8B5E3C', stroke: 'none' }));
-      children.push(h('rect', { x: '28', y: '30', width: '12', height: '4', rx: '1', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('rect', { x: '28', y: '35', width: '12', height: '3', rx: '1', fill: '#E76F51', stroke: 'none' }));
-      children.push(h('path', { d: 'M30 38 V41 M38 38 V41', 'stroke-width': sw(2) }));
-      children.push(h('path', { d: 'M6 41 H42', 'stroke-width': sw(2.5) }));
+      children.push(h('path', { d: 'M8 28Q4 24 8 18Q11 6 16 6Q22 6 25 18Q32 29 18 30Q12 30 8 28Z', fill: '#588157' }));
+      children.push(h('path', { d: 'M16 21V40M25 33V39M38 33V39', fill: 'none', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M23 22L25 32H41M37 23L38 32', fill: 'none', stroke: '#8B5E3C', 'stroke-width': sw(4) }));
+      children.push(h('path', { d: 'M23 23H38', fill: 'none', stroke: '#E9C46A', 'stroke-width': sw(5) }));
+      children.push(h('path', { d: 'M6 41H42', fill: 'none', stroke: '#588157', 'stroke-width': sw(3) }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

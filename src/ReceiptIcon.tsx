@@ -19,9 +19,9 @@ export const ReceiptIcon = forwardRef<SVGSVGElement, IconProps>((props, ref) => 
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M12 6 L36 6 L36 38 L32 41 L28 38 L24 41 L20 38 L16 41 L12 38 Z" fill="#FAEDCD"/>
-<path d="M17 14 L31 14 M17 20 L31 20 M17 26 L26 26" stroke="#264653" strokeWidth={sw(2.5)} fill="none"/>
-<path d="M18 32 L30 32" stroke="#E76F51" strokeWidth={sw(3)} fill="none"/>
+<path d="M11 7H37V41L31 37L27 41L22 37L16 41L11 37Z" fill="#FAEDCD"/>
+<path d="M17 15H30M17 22H30" fill="none" strokeWidth={sw(3)}/>
+<path d="M17 29H25" fill="none" stroke="#E76F51" strokeWidth={sw(4)}/>
 
     </svg>
   );

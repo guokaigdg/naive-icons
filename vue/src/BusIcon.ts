@@ -11,13 +11,14 @@ export const BusIcon = defineComponent({
       const sw = scaledStroke(props.strokeWidth);
       const children: VNode[] = [];
       if (props.title) children.push(h('title', null, props.title));
-      children.push(h('rect', { x: '8', y: '8', width: '32', height: '28', rx: '5', fill: '#E76F51' }));
-      children.push(h('rect', { x: '12', y: '13', width: '24', height: '10', rx: '2', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('path', { d: 'M12 27 L36 27', stroke: '#264653', 'stroke-width': sw(3), fill: 'none' }));
-      children.push(h('circle', { cx: '16', cy: '38', r: '4', fill: '#264653' }));
-      children.push(h('circle', { cx: '32', cy: '38', r: '4', fill: '#264653' }));
-      children.push(h('circle', { cx: '16', cy: '38', r: '1.4', fill: '#FAEDCD', stroke: 'none' }));
-      children.push(h('circle', { cx: '32', cy: '38', r: '1.4', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('rect', { x: '7', y: '10', width: '34', height: '25', rx: '5', fill: '#E9C46A' }));
+      children.push(h('rect', { x: '11', y: '13', width: '24', height: '12', rx: '2', fill: '#264653', stroke: 'none' }));
+      children.push(h('path', { d: 'M19 25V15M28 25V15', fill: 'none', stroke: '#FAEDCD', 'stroke-width': sw(3) }));
+      children.push(h('path', { d: 'M36 30H39', fill: 'none', 'stroke-width': sw(3) }));
+      children.push(h('circle', { cx: '14', cy: '36', r: '5', fill: '#264653' }));
+      children.push(h('circle', { cx: '34', cy: '36', r: '5', fill: '#264653' }));
+      children.push(h('circle', { cx: '14', cy: '36', r: '2', fill: '#FAEDCD', stroke: 'none' }));
+      children.push(h('circle', { cx: '34', cy: '36', r: '2', fill: '#FAEDCD', stroke: 'none' }));
       const labelled = Boolean(props.title || attrs['aria-label'] || attrs['aria-labelledby'] || attrs.role);
       return h(
         'svg',

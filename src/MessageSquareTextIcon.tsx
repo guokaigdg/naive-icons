@@ -19,8 +19,8 @@ export const MessageSquareTextIcon = forwardRef<SVGSVGElement, IconProps>((props
     >
       {props.title ? <title>{props.title}</title> : null}
 
-<path d="M7 10 L41 10 L41 32 L26 32 L20 40 L20 32 L7 32 Z" fill="#E9C46A"/>
-<path d="M14 17 H34 M14 23 H34 M14 29 H27" stroke="#264653" strokeWidth={sw(2.6)} fill="none"/>
+<path d="M7 13Q7 9 13 9H35Q41 9 41 15V31Q41 35 35 35H24L15 41V35H12Q7 35 7 29Z" fill="#E9C46A"/>
+<path d="M15 18H33M15 26H28" fill="none" strokeWidth={sw(3)}/>
 
     </svg>
   );
