@@ -11,6 +11,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
@@ -28,6 +30,13 @@ jobs:
       # 体积回归测试要读 dist/，所以必须排在 build 之后
       - name: Test
         run: npm test
+
+      - name: Check design feedback and selected versions
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          python3 -m unittest discover -s tests -p 'test_design_feedback.py'
+          npm run design -- check --base "$BASE_SHA"
 
       # 派生产物（官网数据、skill 目录与 icons.json、React 与 Vue 组件）必须与 svg/ 同源。
       # 不一致说明有人加了图标但忘了重跑生成脚本。

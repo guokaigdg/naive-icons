@@ -108,37 +108,15 @@ python3 scripts/emit.py users --out src/icons --format tsx  # 批量落盘
 
 ## 三、改图标 / 加图标时
 
-只有用户明确要求改库内图标时才走这节。**改动必须三处同步**：
+每次生成新图标或重绘，都按下列步骤对照并更新设计风格。
 
-```
-<仓库根>/svg/<id>.svg                    SVG 源
-<仓库根>/src/<Name>Icon.tsx              React 组件
-<仓库根>/vue/src/<Name>Icon.ts           Vue 3 组件
-<仓库根>/scripts/generate_icons_add.py   NEW_ICONS 里的同名条目
-```
+1. 先读[设计者画像](reference/designer-profile.md)、[分类风格](reference/category-styles.md)的对应章节和[设计规范第 10 节](reference/design-spec.md)。在图标库仓库中另运行 `npm run design -- brief <ID或中文分类>`，查阅同题材的取舍和退回意见。
+2. 读 [风格锚点](reference/style-anchors.md)，先看设计者最近的选择，再找相应的同类对照。保留原版的图标也可作为范例。
+3. 找 2–3 枚同类图标，至少选一枚容易混淆的近邻。仓库中读 `svg/<id>.svg`，独立使用时运行 `python3 scripts/emit.py airport airplane -f svg`，将示例 ID 换成所选图标。
+4. 先画能辨认用途的轮廓，保留必要的结构、空隙和点缀。按 16 / 24 / 48px 与近邻并排渲染，逐项核对锚点第四节。
+5. **每次补充后更新风格记忆。** 在 Naive Icons 源仓库中按 `docs/design-review.md` 登记候选和选版。设计者用自然语言回复时，由助手录入，保留原版也记。用明确意见修正同范围规则，单次推断不当作设计者要求。独立安装使用时只读取附带参考，项目反馈留在该项目内。
 
-同步完刷新派生数据——官网一份，Agent Skill 一份，漏了后者 skill 里会缺这枚图标：
-
-```bash
-python3 <仓库根>/scripts/build_website.py        # 官网
-python3 <仓库根>/scripts/build_skill_assets.py    # skill 的 catalog.md 与 icons.json
-python3 <仓库根>/scripts/generate_vue.py         # vue/src 的 945 枚组件
-```
-
-> 注意路径：`scripts/search.py` 和 `scripts/emit.py` 是**本 skill 自带的**，
-> 而 `generate_icons_add.py` / `build_website.py` 在 **naive-icons 仓库根的 `scripts/`**，
-> 只有在 clone 了仓库时才存在。
-
-**每次生成或重绘图标，动手前必须先学习采纳的风格（不可跳过）**，顺序固定：
-
-1. 读 `reference/design-spec.md` 第 10 节「全库风格基线 · AI 生成手册」——
-   量化基线（形状数、配色频次、描边宽度）+ 6 步生成决策树。
-2. 读 `reference/style-anchors.md`——用户采纳的 9 枚标杆源码逐枚解读 + 硬数值 + 自问清单。
-3. 在 `reference/catalog.md` 找 2–3 枚语义相近的已入库图标，读它们的 `svg/*.svg`。
-4. 画完与标杆并排对照，过一遍 `style-anchors.md` 第四节的自问清单。
-
-不要凭记忆画，不要照搬 emoji 或旧图。核心是：
-**1–3 块主形、1 块大实色主体、最多 1 处对比色、最多 2 条墨色细节线；物品写实、不画人物。**
+用户要求修改图标库时，仅编辑 `svg/<id>.svg` 作为图形源。按 `reference/design-spec.md` 第 10.8 节的顺序重新生成和校验 React、Vue、官网与 skill 数据。新增 ID 时按仓库 `AGENTS.md` 登记分类、中文名和检索词。
 
 硬约束（违反就是破坏风格，详见 `reference/design-spec.md`）：
 
@@ -149,14 +127,13 @@ python3 <仓库根>/scripts/generate_vue.py         # vue/src 的 945 枚组件
 | 边距 | 主体距边缘 ≥3 单位，**按描边外缘算**（中心线要留到 4.75） |
 | 色板 | 只用 ink/navy/orange/yellow/pink/green/teal/brown/cream/white 十色 |
 | 禁用 | 渐变、滤镜、opacity、虚线、mask、clipPath、pattern |
-| 构图 | 大实心主形体 + 一处对比色点缀 + 墨色细节 |
+| 构图 | 具象物用饱满主形和少量对比色，方向与连接符号可以用线条表达 |
 
-两个必踩的坑：
+绘制时注意两点
 
 1. **填充形状会继承根节点的 3.5 墨色描边**。不要描边就显式 `stroke="none"`；
    小面积彩色填充（如三角箭头）会被 3.5 描边整个包住而显不出来，要显式收窄到 `stroke-width="3"` 或放大图形。
-2. **成对图标要镜像对称**。`lock`/`lock-open`、`volume`/`volume-x`、`undo`/`redo` 这类
-   必须形状可辨地成对，改一枚就要检查另一枚。
+2. **成对检查相近图标**。方向相反可以镜像。状态变化要让人看清差异，如 `link` 的相扣圆环与 `unlink` 的断口。
 
 ---
 
@@ -165,8 +142,10 @@ python3 <仓库根>/scripts/generate_vue.py         # vue/src 的 945 枚组件
 | 文件 | 内容 | 什么时候读 |
 |---|---|---|
 | `reference/catalog.md` | 全部 945 枚：id、中文名、组件名、什么时候用 | 检索脚本没命中，或要给用户列选项 |
-| `reference/design-spec.md` | 完整设计规范、构图公式、继承规则、尺寸可辨性；第 10 节是全库风格基线与 AI 生成决策树（含 936 枚统计） | 画新图标、改现有图标（必读第 10 节） |
-| `reference/style-anchors.md` | 采纳标杆 9 枚的源码逐枚解读、历史典型、硬数值表、自问清单 | 每次生成或重绘前必读（必读） |
+| `reference/design-spec.md` | 完整设计规范、构图公式、继承规则、尺寸可辨性；第 10 节是全库风格基线与生成步骤（含全库与重绘样本的对照统计） | 画新图标、改现有图标（必读第 10 节） |
+| `reference/style-anchors.md` | 设计者反馈、同类图标对照、九枚标杆源码与自问清单 | 每次绘制前读，补充图标或收到反馈后更新 |
+| `reference/designer-profile.md` | 明确要求、选版证据、统计口径 | 每次绘制前先读 |
+| `reference/category-styles.md` | 各类参考、分类反馈与候选差异 | 按题材查阅 |
 | `reference/patterns.md` | React/SVG 用法、属性默认值、尺寸选择、无障碍、深色模式、避坑表 | 写调用代码 |
 | `scripts/icons.json` | 全部 SVG 源码 | 不要直接读，由 `emit.py` 取用 |
 

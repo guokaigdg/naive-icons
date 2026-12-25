@@ -5,38 +5,12 @@
 ## 新增图标的流程
 
 1. Fork 本仓库并新建分支，分支名建议用 `icon/your-icon-name`。
-2. 在 `scripts/` 对应的图标定义中追加新图标的 SVG 内容。
-3. 运行生成脚本，产出 SVG 与 React 组件：
-
-   ```bash
-   python3 scripts/generate_icons_add.py
-   ```
-
-4. 重新生成官网数据，确保新图标出现在文档中：
-
-   ```bash
-   python3 scripts/build_website.py
-   ```
-
-5. 刷新 Agent Skill 的派生产物。`skills/naive-icons/reference/catalog.md` 和
-   `skills/naive-icons/scripts/icons.json` 都是从 `svg/` 生成的，不重跑的话不会自动更新：
-
-   ```bash
-   python3 scripts/build_skill_assets.py
-   ```
-
-   该脚本会先校验 `svg/`、`ICON_CATEGORY`、`ZH_NAMES` 三者数量一致，再重建两个产物。
-   想在 CI 里只做校验（不写文件）就用 `--check`，内容过期时返回非零。
-
-6. 重新生成 Vue 包的组件。`vue/src/` 下的 945 枚组件同样是从 `svg/` 生成的，
-   忘了重跑的话 CI 的 `icons:vue:check` 会失败：
-
-   ```bash
-   python3 scripts/generate_vue.py
-   ```
-
-7. 本地打开 `website/index.html` 预览，确认在 16、24、48 三个尺寸下都清晰可辨。
-8. 跑测试：
+2. 阅读[设计者画像](skills/naive-icons/reference/designer-profile.md)、[设计规范](skills/naive-icons/reference/design-spec.md)第 10 节和[风格锚点](skills/naive-icons/reference/style-anchors.md)。用 `npm run design -- brief <ID或中文分类>` 查找同类参考和既往反馈。
+3. 按[评审指南](docs/design-review.md)准备候选并记录选择。把定稿写入 `svg/<id>.svg`。新增 ID 时在 `scripts/build_website.py` 登记分类和中文名，在 `skills/naive-icons/scripts/search.py` 登记图标和同义词。
+4. 按 [AGENTS.md](AGENTS.md) 的图标工作流依次生成 Skill 数据、React 组件、Vue 组件、官网和目录。运行 `python3 scripts/build_skill_assets.py --check` 可检查 Skill 数据是否同步。
+5. 在 `website/index.html` 中和同类图标并排预览。16px 看辨识度，24px 看体量和重心，48px 看细节和遮挡。
+6. **每次新增、重绘或收到反馈后更新设计记忆**。按设计规范第 10.9 节核对选版和适用范围。同步图形后执行 `npm run design -- build` 和 `npm run design -- check`，确保画像和选版一致。
+7. 跑测试：
 
    ```bash
    npm ci && npm test
@@ -49,7 +23,7 @@
 
    Vue 侧 `vue/tests/` 另有一组：渲染语义、props 归一化、逐属性比对 `svg/` 源文件的
    图形保真测试，以及同样的体积预算。
-9. 提交 Pull Request，说明图标用途与命名理由。
+8. 提交 Pull Request，说明图标用途与命名理由。
 
 ## 设计规范
 
@@ -57,17 +31,17 @@
 
 - 画布为 48x48，主体与画布边缘至少留出 3 个单位（按描边外缘算，不是中心线）
 - 描边宽度 3.5，`stroke-linecap` 与 `stroke-linejoin` 均为 round
-- 内层元素若自带 `stroke-width`，必须是刻意的粗细层次（细节 1.5–2、主体 3.5、强调 4–5）。
+- 内层元素若自带 `stroke-width`，应体现粗细层次（细节可从 2.5–3 试起，主体 3.5、强调 4–5）。
   组件里它会写成 `strokeWidth={sw(设计值)}` 跟着 `strokeWidth` 属性等比缩放，
   不要图省事改成固定值——那样 `strokeWidth` 就管不到内层了
 - SVG 里 `stroke-width` 是合法 kebab-case，**转 TSX 时必须转成 `strokeWidth` / `strokeLinecap`**，
   否则 React 会报 `Invalid DOM property`。生成器已自动处理，手写组件时注意。
   转 Vue 组件时**保持 kebab-case 不变**——Vue 的 `h()` 直接 `setAttribute`，不需要转换
 - 不使用虚线、渐变、阴影与半透明叠加
-- 以调色板的 9 色为默认基调；确有必要时可用其他实色（如品牌色），一律扁平填充
+- 新图标只用设计规范第 3 节的 10 色，采用实色平涂
 - 不使用外部字体、图片与滤镜，SVG 必须自包含
 - 允许线条轻微不对称，这是手绘风格的一部分；但整体重心要稳
-- 有生命的图形鼓励加上圆点眼睛与微笑
+- 表情和动物按需保留五官。用户头像不画五官，运动、医疗和无障碍图标用器材或物件表达
 
 ## 命名规范
 
@@ -79,14 +53,12 @@
 ## SVG 输出格式
 
 ```html
-<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" fill="none"
-     stroke="#2A2A2A" stroke-width="3.5"
-     stroke-linecap="round" stroke-linejoin="round">
-  <!-- 内容 -->
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#2A2A2A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<!-- 内容 -->
 </svg>
 ```
 
-根节点不要写死 width 与 height，尺寸由使用方通过 size 属性控制。
+根节点沿用库内原文，尺寸由使用方通过 size 属性控制。内部图形顶格书写，`</svg>` 独占末行，文件末尾不留换行。
 
 ## 发版流程
 

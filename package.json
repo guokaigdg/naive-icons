@@ -36,6 +36,8 @@
     "svg",
     "assets",
     "skills",
+    "!skills/naive-icons/reference/design-history.json",
+    "!skills/naive-icons/scripts/design_*.py",
     "README.md",
     "README.zh-CN.md",
     "CHANGELOG.md",
@@ -43,6 +45,7 @@
     "!dist/**/*.map"
   ],
   "scripts": {
+    "design": "python3 skills/naive-icons/scripts/design_feedback.py",
     "build": "tsup",
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",

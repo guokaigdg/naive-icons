@@ -17,7 +17,7 @@ from collections import defaultdict
 PALETTE = {
     'ink': '#2A2A2A', 'navy': '#264653', 'orange': '#E76F51',
     'yellow': '#E9C46A', 'pink': '#F4A6A4', 'green': '#588157',
-    'teal': '#2A9D8F', 'brown': '#8B5E3C', 'cream': '#FAEDCD'
+    'teal': '#2A9D8F', 'brown': '#8B5E3C', 'cream': '#FAEDCD', 'white': '#FFFFFF'
 }
 # ── 分类 ──────────────────────────────────────────────────────────────
 CATEGORIES = {

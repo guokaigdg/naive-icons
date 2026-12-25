@@ -43,6 +43,21 @@ Naive Icons — 手绘 naive folk art 风格的 SVG 图标库，同一套图形�
    `skills/naive-icons/scripts/search.py`（`ICONS` 表 + 同义词）登记，否则官网和检索会缺项。
 5. 两个包**永远同版本发布**（`tests/version-sync.test.ts` 会断言）。
 
+## 图标设计风格记忆
+
+**每次新增、重绘或收到反馈，都要在本次任务内更新设计记忆。** 按[评审指南](docs/design-review.md)操作。
+
+1. 绘制前读 `skills/naive-icons/reference/` 下的 `designer-profile.md`、`category-styles.md` 对应分类、
+   `design-spec.md` 第 10 节和 `style-anchors.md`。用 `npm run design -- brief <ID或中文分类>` 查历次反馈。
+   选 2–3 枚已定稿的同类 SVG，包含一枚容易混淆的近邻。16px 看辨识度，24px 看体量，48px 看结构和遮挡。
+2. 入库前在独立目录准备 A、可选 B/C，优先让方案只改变一个因素。用 `npm run design -- prepare <批次> <目录>`
+   登记候选，提供 `docs/design-review.html`。设计者可直接回复选择，助手负责按指南录入，无需设计者维护文档。
+3. 用 `npm run design -- import <反馈.json>` 或本机评审页写入。只记录真实反馈，未选稿保持待选。保留原版也要记录。
+   明确要求用 `rule` 按范围登记。优先遵循最新明确意见，推断不升级为硬规则。
+4. 只把定稿应用到 `svg/`，按上方工作流同步。再运行 `npm run design -- build`、`npm run design -- check`。
+   设计历史在 `skills/naive-icons/reference/design-history.json`。画像、分类、锚点摘要和离线页由工具生成。
+   若标杆变化，同步修改锚点示例和过时规范。CI 核对新增、修改的 SVG 与选定版本。
+
 ## 图标设计红线
 
 - 48×48 画布；根节点必须与全库**逐字节一致**（`fill="none" stroke="#2A2A2A" stroke-width="3.5"` 等）
