@@ -29,14 +29,15 @@ describe('TSX 里的 SVG 属性名', () => {
   });
 
   it('内层描边写成按比例缩放，而不是写死的字面量', () => {
-    // 只转 camelCase 不够：子元素自带值会挡住继承，内层必须写成 sw(设计值) 跟着缩放
-    const body = jsxBody('AlertCircleIcon.tsx');
-    expect(body).toContain('strokeWidth={sw(3.5)}');
-    expect(body).toContain('strokeWidth={sw(4)}');
-    expect(body).not.toMatch(KEBAB);
-    // 组件里必须有 sw 的声明
-    expect(readFileSync('src/AlertCircleIcon.tsx', 'utf8'))
-      .toContain('const sw = scaledStroke(props.strokeWidth)');
+    for (const svg of readdirSync('svg').filter((name) => name.endsWith('.svg'))) {
+      const file = svg.slice(0, -4).split('-').map((s) => s[0].toUpperCase() + s.slice(1)).join('') + 'Icon.tsx';
+      const body = readFileSync(`svg/${svg}`, 'utf8').split('\n').slice(1).join('\n');
+      const expected = [...body.matchAll(/stroke-width="([\d.]+)"/g)].map((m) => `strokeWidth={sw(${m[1]})}`);
+      expect(jsxBody(file).match(/strokeWidth=\S+?(?=\s|\/?>)/g) ?? [], file).toEqual(expected);
+      if (expected.length) {
+        expect(readFileSync(`src/${file}`, 'utf8')).toContain('const sw = scaledStroke(props.strokeWidth)');
+      }
+    }
   });
 
   it('内层不带描边的图标不该凭空多出 sw 调用', () => {

@@ -1,9 +1,27 @@
 import { execFileSync } from 'node:child_process';
-import { expect, it } from 'vitest';
+import { copyFileSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { afterAll, beforeAll, expect, it } from 'vitest';
+
+// 独立样本始终同时覆盖根描边、显式墨色描边和不同宽度的彩色描边。
+const dir = mkdtempSync(join(tmpdir(), 'naive-emit-'));
+const script = join(dir, 'emit.py');
+beforeAll(() => {
+  copyFileSync('skills/naive-icons/scripts/emit.py', script);
+  const sample = [
+    '<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#2A2A2A" stroke-width="3.5">',
+    '<circle cx="24" cy="24" r="16" stroke="#2A2A2A" stroke-width="3.5"/>',
+    '<path d="M16 24H32" stroke="#E76F51" stroke-width="4"/>',
+    '</svg>',
+  ].join('\n');
+  writeFileSync(join(dir, 'icons.json'), JSON.stringify({ sample }));
+});
+afterAll(() => rmSync(dir, { recursive: true, force: true }));
 
 function emit(format: string, ...args: string[]) {
   return execFileSync('python3', [
-    'skills/naive-icons/scripts/emit.py', 'alert-circle', '-f', format, ...args,
+    script, 'sample', '-f', format, ...args,
   ], { encoding: 'utf8' });
 }
 

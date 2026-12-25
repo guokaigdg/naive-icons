@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { createSSRApp, h } from 'vue';
 import { renderToString } from '@vue/server-renderer';
@@ -94,20 +95,25 @@ describe('无障碍标记', () => {
 });
 
 describe('描边缩放', () => {
+  function innerWidths(svg: string) {
+    return [...svg.slice(svg.indexOf('>') + 1).matchAll(/stroke-width="([\d.]+)"/g)].map((m) => Number(m[1]));
+  }
+  const widths = innerWidths(readFileSync('../svg/wifi.svg', 'utf8'));
+
   it('根节点 strokeWidth 生效', async () => {
     const attrs = rootAttrs(await render(WifiIcon, { strokeWidth: 7 }));
     expect(attrs['stroke-width']).toBe('7');
   });
 
   it('内层自带描边宽度的元素跟着一起缩放', async () => {
-    // WifiIcon 内层两道弧线的设计值是 4，基准 3.5 → 传 7 时整体加倍成 8
+    expect(widths.length).toBeGreaterThan(0);
     const html = await render(WifiIcon, { strokeWidth: 7 });
-    expect(html).toContain('stroke-width="8"');
+    expect(innerWidths(html)).toEqual(widths.map((width) => width * 2));
   });
 
   it('默认 3.5 时内层描边与设计值一致', async () => {
     const html = await render(WifiIcon);
-    expect(html).toContain('stroke-width="4"');
+    expect(innerWidths(html)).toEqual(widths);
   });
 });
 
@@ -121,9 +127,11 @@ describe('图形结构', () => {
     expect(g![1].match(/<(path|circle|rect|ellipse)\b/g)?.length).toBe(2);
   });
 
-  it('每个图标都渲染出图形，不止根节点', async () => {
-    const html = await render(HomeIcon);
-    expect(html.match(/<(path|circle|rect|ellipse|line)\b/g)?.length).toBe(5);
+  it('HomeIcon 的图形数量与源文件一致', async () => {
+    const count = (svg: string) => svg.match(/<(path|circle|rect|ellipse|line)\b/g)?.length ?? 0;
+    const expected = count(readFileSync('../svg/home.svg', 'utf8'));
+    expect(expected).toBeGreaterThan(0);
+    expect(count(await render(HomeIcon))).toBe(expected);
   });
 });
 
