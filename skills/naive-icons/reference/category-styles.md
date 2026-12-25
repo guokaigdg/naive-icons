@@ -80,11 +80,14 @@
 
 66 枚，图形元素中位数 4，填充色种类中位数 2。
 可以先试 · 靠果颈、凹口和外形区分品种，保留自然起伏。  对照 `apple`、`peach`、`pear`。
-- 重绘 · 首轮采纳 32.1%（25/78） · 最终采纳 65.4%（51/78） · 待选 0 · 待重绘 0
+- 明确要求 · sandwich · 采用五版中的 A，上层吐司改为三角形，三个边角稍微圆润一点。
+- 重绘 · 首轮采纳 34.6%（28/81） · 最终采纳 66.7%（54/81） · 待选 0 · 待重绘 0
 - 新增 · 首轮采纳 — · 最终采纳 — · 待选 0 · 待重绘 0
 - 采用候选 · `dumpling`、`pie`、`apple`、`tomato`、`avocado`、`banana`、`beer`、`bell-pepper`、`bread`、`broccoli`、`burger`、`carrot`、`cherry`、`cocktail`、`coffee`、`cookie`、`corn`、`cupcake`、`egg`、`fork`、`fried-egg`、`fries`、`honey`、`hotdog`、`icecream`、`juice`、`kebab`、`lollipop`、`milk`、`orange`、`pancake`、`pear`、`pizza`、`popcorn`、`potato`、`raspberry`、`salad`、`sandwich`、`soup`、`spoon`、`strawberry`、`wine`
 - 保留原版 · `eggplant`、`rice`、`hotpot`、`noodle`、`grape`、`steak`、`chopsticks`、`bacon`、`bubble-tea`、`cake`、`candy`、`chocolate`、`coffee-cup`、`donut`、`lemon`、`macaron`、`mango`、`peach`、`pumpkin`、`soda`、`tea`、`waffle`、`water-cup`、`watermelon`
-- 版本差异 · 图形元素 19/19/28、填充色种类 18/28/20（比同轮其他版本少 / 相同 / 多）
+- 版本差异 · 图形元素 19/19/28、填充色种类 17/29/20（比同轮其他版本少 / 相同 / 多）
+- 备注 · `sandwich` · sandwich-triangle 第 1 轮 A · 方案 A（1） sandwich 上面换成三角形
+- 备注 · `sandwich` · sandwich-rounded 第 1 轮 A · 三角边角圆润一点
 
 ## 金融
 

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 57,
+  "revision": 65,
   "rules": [
     {
       "scope": "全库",
@@ -72,6 +72,18 @@
       "scope": "lantern",
       "key": "中心图案",
       "text": "采用第十八轮 A 版灯笼，中间增加一个“福”字。",
+      "source": "设计者明确要求"
+    },
+    {
+      "scope": "sandwich",
+      "key": "上层吐司",
+      "text": "采用五版中的 A，将上层吐司改为三角形。",
+      "source": "设计者明确要求"
+    },
+    {
+      "scope": "sandwich",
+      "key": "上层吐司",
+      "text": "采用五版中的 A，上层吐司改为三角形，三个边角稍微圆润一点。",
       "source": "设计者明确要求"
     }
   ],
@@ -38915,6 +38927,94 @@
         }
       ],
       "revision": 57
+    },
+    {
+      "id": "sandwich-study",
+      "title": "三明治 · 五版重绘",
+      "items": [
+        {
+          "id": "sandwich",
+          "rounds": [
+            {
+              "options": {
+                "A": "<svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#2A2A2A\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M8.5 22L39.7 20L42 30Q42 33 39 34L13 39Q9 40 8.5 36Z\" fill=\"#E9C46A\"/>\n<path d=\"M10 26L38.3 20L39.8 28.5L10.25 34Z\" fill=\"#E76F51\" stroke=\"none\"/>\n<path d=\"M7 27Q10 31 15 28T23 27T31 25.5T40.8 23\" fill=\"none\" stroke=\"#588157\" stroke-width=\"4\"/>\n<path d=\"M6 22Q5 20 8 18L28 8Q31 6 33 9L42 21L10 26Z\" fill=\"#FAEDCD\"/>\n<path d=\"M19 18.5L24 15.5M28 18L31 16\" fill=\"none\" stroke=\"#8B5E3C\" stroke-width=\"2.8\"/>\n</svg>",
+                "B": "<svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#2A2A2A\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<g transform=\"rotate(-9 24 24)\">\n<path d=\"M8 26H40V34Q40 39 35 39H13Q8 39 8 34Z\" fill=\"#FAEDCD\"/>\n<path d=\"M9 19H39V31H9Z\" fill=\"#E76F51\"/>\n<path d=\"M12 22H35L29.5 33.8Q28.5 35.7 26 33.8Z\" fill=\"#E9C46A\" stroke=\"none\"/>\n<path d=\"M6 18L11 11Q13 9 18 9H34Q38 9 39 12L42 18Q43 23 38 23H10Q5 23 6 18Z\" fill=\"#E9C46A\"/>\n<path d=\"M15 18L19 14M23 18L27 14M31 18L34 15\" fill=\"none\" stroke=\"#8B5E3C\" stroke-width=\"2.8\"/>\n</g>\n</svg>",
+                "C": "<svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#2A2A2A\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M7 21L25 29L41 20V32L25 42.5L7 34Z\" fill=\"#FAEDCD\"/>\n<path d=\"M8.8 25L25 32L39.2 23V29L25 36.5L8.8 30Z\" fill=\"#E76F51\" stroke=\"none\"/>\n<path d=\"M6 24.3L12 28L17 26L25 31L31 26.5L36 27L42 23\" fill=\"none\" stroke=\"#588157\" stroke-width=\"4\"/>\n<path d=\"M6 21L34 13L42 21L25 29Z\" fill=\"#E9C46A\"/>\n<path d=\"M24 21L26 7\" fill=\"none\" stroke=\"#8B5E3C\" stroke-width=\"3\"/>\n<ellipse cx=\"25\" cy=\"11\" rx=\"6\" ry=\"4.8\" fill=\"#588157\" stroke-width=\"2.8\" transform=\"rotate(-12 25 11)\"/>\n<circle cx=\"23\" cy=\"10.6\" r=\"1.5\" fill=\"#FAEDCD\" stroke=\"none\"/>\n</svg>",
+                "D": "<svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#2A2A2A\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<g transform=\"rotate(-30 24 24)\">\n<path d=\"M6 21H42V26Q42 35 34 35H14Q6 35 6 28Z\" fill=\"#E9C46A\"/>\n<path d=\"M7.9 21H40.1V26Q40 29 36 29H12Q8 29 7.9 26Z\" fill=\"#E76F51\" stroke=\"none\"/>\n<path d=\"M6.7 22Q10 19.6 15 22.5T24 22.5T33 22.5T41.3 22.5\" fill=\"none\" stroke=\"#588157\" stroke-width=\"4.3\"/>\n<path d=\"M7 20.5Q7 9.5 16 9.5H32Q41.5 9.5 41.5 20.5Z\" fill=\"#E9C46A\"/>\n<path d=\"M14 13L17 16M22 13L25 16M30 13L33 16\" fill=\"none\" stroke=\"#8B5E3C\" stroke-width=\"2.7\"/>\n</g>\n</svg>",
+                "E": "<svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#2A2A2A\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<g transform=\"rotate(10 24 24)\">\n<path d=\"M7 20H41V34Q41 39 36 39H12Q7 39 7 34Z\" fill=\"#FAEDCD\"/>\n<path d=\"M8.8 20H39.2V32H8.8Z\" fill=\"#588157\" stroke=\"none\"/>\n<path d=\"M12 32C12 17 36 17 36 32Z\" fill=\"#FFFFFF\" stroke=\"none\"/>\n<circle cx=\"24\" cy=\"28\" r=\"4\" fill=\"#E9C46A\" stroke=\"none\"/>\n<path d=\"M8 32H40\" fill=\"none\" stroke-width=\"2.6\"/>\n<path d=\"M6 20L17 9Q19 7 22 8L39 15Q43 16.5 42 20Z\" fill=\"#E9C46A\"/>\n<path d=\"M16.5 15.5L20 13\" fill=\"none\" stroke=\"#FAEDCD\" stroke-width=\"3\"/>\n</g>\n</svg>"
+              },
+              "focus": "对比五种切面和夹馅。A 经典三角、B 烤芝士吐司、C 橄榄签总汇、D 法棍三明治、E 鸡蛋三明治。留意缩到 16 px 后能否分清面包和夹层。",
+              "feedback": {
+                "choice": "A",
+                "note": "",
+                "tags": [],
+                "repeat": null
+              }
+            }
+          ],
+          "kind": "redraw",
+          "zh": "三明治",
+          "category": "食物饮品",
+          "original": "<svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#2A2A2A\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M7 28L33 13L41 32L12 38Z\" fill=\"#E9C46A\"/>\n<path d=\"M8 26L14 31L39 30\" fill=\"none\" stroke=\"#588157\" stroke-width=\"4\"/>\n<path d=\"M7 22L32 8L41 26L12 31Z\" fill=\"#FAEDCD\"/>\n<path d=\"M21 20L27 17\" fill=\"none\" stroke=\"#8B5E3C\" stroke-width=\"3\"/>\n</svg>"
+        }
+      ],
+      "revision": 59
+    },
+    {
+      "id": "sandwich-triangle",
+      "title": "三明治 · A 版上层改成三角形",
+      "items": [
+        {
+          "id": "sandwich",
+          "rounds": [
+            {
+              "options": {
+                "A": "<svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#2A2A2A\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M8.5 25L39.7 20L42 30Q42 33 39 34L13 39Q9 40 8.5 36Z\" fill=\"#E9C46A\"/>\n<path d=\"M10 26L38.3 20L39.8 28.5L10.25 34Z\" fill=\"#E76F51\" stroke=\"none\"/>\n<path d=\"M7 27Q10 30.75 15 27.75T23 26.75T31 25.25T40.8 23\" fill=\"none\" stroke=\"#588157\" stroke-width=\"4\"/>\n<path d=\"M6 26.5L26 6L42 21.5Z\" fill=\"#FAEDCD\"/>\n<path d=\"M19 18.5L23.5 15M27 18L29.5 16\" fill=\"none\" stroke=\"#8B5E3C\" stroke-width=\"2.8\"/>\n</svg>"
+              },
+              "focus": "以五版中的 A 为底稿，将上层吐司改为三角形。保留两道烤痕、波浪生菜、橙红色夹馅和金黄色底片。",
+              "feedback": {
+                "choice": "A",
+                "note": "方案 A（1） sandwich 上面换成三角形",
+                "tags": [],
+                "repeat": null
+              }
+            }
+          ],
+          "kind": "redraw",
+          "zh": "三明治",
+          "category": "食物饮品",
+          "original": "<svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#2A2A2A\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M8.5 22L39.7 20L42 30Q42 33 39 34L13 39Q9 40 8.5 36Z\" fill=\"#E9C46A\"/>\n<path d=\"M10 26L38.3 20L39.8 28.5L10.25 34Z\" fill=\"#E76F51\" stroke=\"none\"/>\n<path d=\"M7 27Q10 31 15 28T23 27T31 25.5T40.8 23\" fill=\"none\" stroke=\"#588157\" stroke-width=\"4\"/>\n<path d=\"M6 22Q5 20 8 18L28 8Q31 6 33 9L42 21L10 26Z\" fill=\"#FAEDCD\"/>\n<path d=\"M19 18.5L24 15.5M28 18L31 16\" fill=\"none\" stroke=\"#8B5E3C\" stroke-width=\"2.8\"/>\n</svg>"
+        }
+      ],
+      "revision": 62
+    },
+    {
+      "id": "sandwich-rounded",
+      "title": "三明治 · 三角吐司圆角微调",
+      "items": [
+        {
+          "id": "sandwich",
+          "rounds": [
+            {
+              "options": {
+                "A": "<svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#2A2A2A\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M8.5 25L39.7 20L42 30Q42 33 39 34L13 39Q9 40 8.5 36Z\" fill=\"#E9C46A\"/>\n<path d=\"M10 26L38.3 20L39.8 28.5L10.25 34Z\" fill=\"#E76F51\" stroke=\"none\"/>\n<path d=\"M7 27Q10 30.75 15 27.75T23 26.75T31 25.25T40.8 23\" fill=\"none\" stroke=\"#588157\" stroke-width=\"4\"/>\n<path d=\"M24.28 6.63A2.65 2.65 0 0 1 27.64 6.57L40.99 17.11A2.65 2.65 0 0 1 39.71 21.82L9.01 26.08A2.65 2.65 0 0 1 6.93 21.44Z\" fill=\"#FAEDCD\"/>\n<path d=\"M19 18.5L23.5 15M27 18L29.5 16\" fill=\"none\" stroke=\"#8B5E3C\" stroke-width=\"2.8\"/>\n</svg>"
+              },
+              "focus": "沿用已选 A 版的三角形上片，只把三个角改成小圆弧，保持直边、烤痕、夹馅和配色。",
+              "feedback": {
+                "choice": "A",
+                "note": "三角边角圆润一点",
+                "tags": [],
+                "repeat": null
+              }
+            }
+          ],
+          "kind": "redraw",
+          "zh": "三明治",
+          "category": "食物饮品",
+          "original": "<svg viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"#2A2A2A\" stroke-width=\"3.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n<path d=\"M8.5 25L39.7 20L42 30Q42 33 39 34L13 39Q9 40 8.5 36Z\" fill=\"#E9C46A\"/>\n<path d=\"M10 26L38.3 20L39.8 28.5L10.25 34Z\" fill=\"#E76F51\" stroke=\"none\"/>\n<path d=\"M7 27Q10 30.75 15 27.75T23 26.75T31 25.25T40.8 23\" fill=\"none\" stroke=\"#588157\" stroke-width=\"4\"/>\n<path d=\"M6 26.5L26 6L42 21.5Z\" fill=\"#FAEDCD\"/>\n<path d=\"M19 18.5L23.5 15M27 18L29.5 16\" fill=\"none\" stroke=\"#8B5E3C\" stroke-width=\"2.8\"/>\n</svg>"
+        }
+      ],
+      "revision": 65
     }
   ]
 }
