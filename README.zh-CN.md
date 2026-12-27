@@ -260,6 +260,8 @@ npm run website    # 本地浏览图标（端口 8080）
 
 直接打开 [`website/index.html`](./website/index.html) 即可浏览、搜索、预览全部图标，无需构建。
 
+维护者可参考[发版流程](./CONTRIBUTING.md#发版流程)。推送一个 `vX.Y.Z` 标签即可发布 React 和 Vue 两个包，并在核验通过后更新官网。
+
 <h2>
     <img src="./svg/shield.svg" width="18" alt="" />
     许可证

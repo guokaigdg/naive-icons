@@ -86,6 +86,7 @@ Naive Icons — 手绘 naive folk art 风格的 SVG 图标库，同一套图形�
 - **提交前必须先经维护者确认**：先把完整的 commit message 与文件清单贴出来，得到明确同意再执行。
   方案讨论、「按你的建议来」都不等于提交许可
 - `push` / `amend` / `reset` / `rebase` / 打 tag / `npm publish` / 建 GitHub Release 各自单独确认
+- 推送 `vX.Y.Z` 标签会自动发布 React、Vue 两个 npm 包并部署官网。推送前须已取得打标签、推送和 npm 发布各自的确认。重试发布沿用原标签，详见 [发版流程](CONTRIBUTING.md#发版流程)。
 - commit message 用 Conventional Commits，英文、尽量少：`feat(icons):` / `fix(icons):` / `chore(release): X.Y.Z`
 - 提交用显式 pathspec（`git commit -- <paths>`），提交前先 `git status` 核对
 

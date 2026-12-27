@@ -268,6 +268,9 @@ npm run website    # browse icons at localhost:8080
 Open [`website/index.html`](./website/index.html) to browse, search and preview every icon
 without building.
 
+Maintainers can follow the [release guide](./CONTRIBUTING.md#发版流程). Pushing a `vX.Y.Z` tag publishes
+both the React and Vue packages and deploys the website once both packages are verified.
+
 <h2>
     <img src="./svg/shield.svg" width="18" alt="" />
     License
