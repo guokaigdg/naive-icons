@@ -1,0 +1,62 @@
+name: Publish to npm
+
+on:
+  push:
+    tags: ['v*']
+  # 重试时选择原标签，或使用 gh workflow run publish.yml --ref vX.Y.Z。
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Check tag, package names and versions
+        run: python3 scripts/publish_npm.py --check
+
+  check:
+    needs: validate
+    uses: ./.github/workflows/ci.yml
+    with:
+      pack: true
+
+  publish:
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Install npm with Trusted Publishing support
+        run: npm install --global npm@11 --ignore-scripts
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: npm-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/packages
+      - name: Publish React and Vue with provenance
+        run: python3 scripts/publish_npm.py --publish "$RUNNER_TEMP/packages"
+
+  website:
+    needs: publish
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/deploy-website.yml

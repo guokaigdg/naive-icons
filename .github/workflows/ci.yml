@@ -5,21 +5,33 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_call:
+    inputs:
+      pack:
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
 
 jobs:
   verify:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
+          persist-credentials: false
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
           cache: npm
 
       - run: npm ci
+
+      - name: Test release checks
+        run: python3 -m unittest discover -s tests -p 'test_publish_npm.py'
 
       - name: Typecheck
         run: npm run typecheck
@@ -48,15 +60,29 @@ jobs:
           python3 scripts/generate_vue.py --check
           git diff --exit-code
 
+      - name: Pack tested React build
+        if: inputs.pack
+        run: npm pack --ignore-scripts --pack-destination "$RUNNER_TEMP" --silent
+
+      - uses: actions/upload-artifact@v6
+        if: inputs.pack
+        with:
+          name: npm-react
+          path: ${{ runner.temp }}/naive-icons-*.tgz
+          if-no-files-found: error
+          retention-days: 7
+
   vue:
     runs-on: ubuntu-latest
     defaults:
       run:
         working-directory: vue
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
           cache: npm
@@ -73,3 +99,17 @@ jobs:
       # 体积回归测试要读 dist/，所以必须排在 build 之后
       - name: Test
         run: npm test
+
+      - name: Pack tested Vue build with SVG sources
+        if: inputs.pack
+        run: |
+          npm run assets:copy
+          npm pack --ignore-scripts --pack-destination "$RUNNER_TEMP" --silent
+
+      - uses: actions/upload-artifact@v6
+        if: inputs.pack
+        with:
+          name: npm-vue
+          path: ${{ runner.temp }}/naive-icons-vue-*.tgz
+          if-no-files-found: error
+          retention-days: 7
